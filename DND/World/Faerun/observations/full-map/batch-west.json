@@ -1,0 +1,745 @@
+{
+  "tiles": [
+    {
+      "tile_id": "r000c000",
+      "reviewed": true,
+      "unresolved": [],
+      "observations": [
+        {
+          "name": "Uttersea",
+          "kind": "settlement",
+          "xy": [
+            1122,
+            464
+          ],
+          "anchor": "point",
+          "confidence": "high"
+        },
+        {
+          "name": "Tuern",
+          "kind": "island",
+          "xy": [
+            1115,
+            550
+          ],
+          "anchor": "label",
+          "confidence": "high"
+        },
+        {
+          "name": "Ruins of Ascarl",
+          "kind": "named-site",
+          "xy": [
+            1485,
+            1116
+          ],
+          "anchor": "point",
+          "confidence": "high"
+        },
+        {
+          "name": "Trisk",
+          "kind": "island",
+          "xy": [
+            1398,
+            1145
+          ],
+          "anchor": "label",
+          "confidence": "high"
+        },
+        {
+          "name": "The Purple Rocks",
+          "kind": "island-group-label",
+          "xy": [
+            1767,
+            1156
+          ],
+          "anchor": "label",
+          "confidence": "high"
+        },
+        {
+          "name": "Ulf of Thuger",
+          "kind": "settlement",
+          "xy": [
+            1462,
+            1212
+          ],
+          "anchor": "point",
+          "confidence": "high"
+        },
+        {
+          "name": "Utherall",
+          "kind": "island",
+          "xy": [
+            1534,
+            1314
+          ],
+          "anchor": "label",
+          "confidence": "high"
+        },
+        {
+          "name": "Vilkstead",
+          "kind": "settlement",
+          "xy": [
+            1677,
+            1294
+          ],
+          "anchor": "point",
+          "confidence": "high"
+        },
+        {
+          "name": "Trackless Sea",
+          "kind": "sea",
+          "xy": [
+            1728,
+            1926
+          ],
+          "anchor": "label",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "tile_id": "r000c001",
+      "reviewed": true,
+      "unresolved": [
+        "Clipped eastern-edge labels (Morgur's Mound, Neverwinter Wood, Sword Mountains, Mirabar, River …); review in adjacent r000c002. Clipped Purple Rocks label at western edge is fully recorded in r000c000."
+      ],
+      "observations": [
+        {
+          "name": "Sea of Moving Ice",
+          "kind": "sea",
+          "xy": [
+            1316,
+            369
+          ],
+          "anchor": "label",
+          "confidence": "high"
+        },
+        {
+          "name": "Icewind Dale",
+          "kind": "region-label",
+          "xy": [
+            1634,
+            323
+          ],
+          "anchor": "label",
+          "confidence": "high"
+        },
+        {
+          "name": "Kelvin's Cairn",
+          "kind": "landmark",
+          "xy": [
+            1810,
+            357
+          ],
+          "anchor": "label",
+          "confidence": "high"
+        },
+        {
+          "name": "Reghed Glacier",
+          "kind": "region-label",
+          "xy": [
+            2165,
+            274
+          ],
+          "anchor": "label",
+          "confidence": "high"
+        },
+        {
+          "name": "Ten-Towns",
+          "kind": "region-label",
+          "xy": [
+            1750,
+            515
+          ],
+          "anchor": "label",
+          "confidence": "high"
+        },
+        {
+          "name": "Ironmaster",
+          "kind": "settlement",
+          "xy": [
+            1594,
+            520
+          ],
+          "anchor": "point",
+          "confidence": "high"
+        },
+        {
+          "name": "Fireshear",
+          "kind": "settlement",
+          "xy": [
+            1608,
+            768
+          ],
+          "anchor": "point",
+          "confidence": "high"
+        },
+        {
+          "name": "Raven Rock",
+          "kind": "named-site",
+          "xy": [
+            2169,
+            584
+          ],
+          "anchor": "point",
+          "confidence": "high"
+        },
+        {
+          "name": "Blackford Road",
+          "kind": "route-label",
+          "xy": [
+            2090,
+            794
+          ],
+          "anchor": "label",
+          "confidence": "high"
+        },
+        {
+          "name": "Luskan",
+          "kind": "settlement",
+          "xy": [
+            1993,
+            896
+          ],
+          "anchor": "point",
+          "confidence": "high"
+        },
+        {
+          "name": "Blackford Crossing",
+          "kind": "named-point",
+          "xy": [
+            2059,
+            889
+          ],
+          "anchor": "point",
+          "confidence": "high"
+        },
+        {
+          "name": "Gauntlgrym",
+          "kind": "settlement",
+          "xy": [
+            2235,
+            1122
+          ],
+          "anchor": "point",
+          "confidence": "high"
+        },
+        {
+          "name": "Mount Hotenow",
+          "kind": "landmark",
+          "xy": [
+            2198,
+            1144
+          ],
+          "anchor": "point",
+          "confidence": "high"
+        },
+        {
+          "name": "Gundbarg",
+          "kind": "settlement",
+          "xy": [
+            813,
+            1328
+          ],
+          "anchor": "point",
+          "confidence": "high"
+        },
+        {
+          "name": "Gundarlun",
+          "kind": "island",
+          "xy": [
+            743,
+            1429
+          ],
+          "anchor": "label",
+          "confidence": "high"
+        },
+        {
+          "name": "Neverwinter",
+          "kind": "settlement",
+          "xy": [
+            2115,
+            1358
+          ],
+          "anchor": "point",
+          "confidence": "high"
+        },
+        {
+          "name": "Helm's Hold",
+          "kind": "settlement",
+          "xy": [
+            2224,
+            1416
+          ],
+          "anchor": "point",
+          "confidence": "high"
+        },
+        {
+          "name": "High Road",
+          "kind": "route-label",
+          "xy": [
+            2261,
+            1517
+          ],
+          "anchor": "label",
+          "confidence": "high"
+        },
+        {
+          "name": "Mere of Dead Men",
+          "kind": "region-label",
+          "xy": [
+            2128,
+            1864
+          ],
+          "anchor": "label",
+          "confidence": "high"
+        },
+        {
+          "name": "Thornhold",
+          "kind": "fortification",
+          "xy": [
+            2352,
+            2084
+          ],
+          "anchor": "point",
+          "confidence": "high"
+        }
+      ],
+      "relations": [
+        {
+          "name": "High Road",
+          "from": "Luskan",
+          "to": "Neverwinter",
+          "evidence": "Continuous dashed red road drawn from Luskan via the coast to Neverwinter; labelled High Road farther south."
+        }
+      ]
+    },
+    {
+      "tile_id": "r001c000",
+      "reviewed": true,
+      "unresolved": [],
+      "observations": [
+        {
+          "name": "Trackless Sea",
+          "kind": "sea",
+          "xy": [
+            1728,
+            276
+          ],
+          "anchor": "label",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "tile_id": "r001c001",
+      "reviewed": true,
+      "unresolved": [
+        "Eastern-edge cropped labels Sword Mountains and Waterdeep fully visible in adjacent r001c002."
+      ],
+      "observations": [
+        {
+          "name": "Mere of Dead Men",
+          "kind": "region-label",
+          "xy": [
+            2128,
+            214
+          ],
+          "anchor": "label",
+          "confidence": "high"
+        },
+        {
+          "name": "Thornhold",
+          "kind": "fortification",
+          "xy": [
+            2352,
+            434
+          ],
+          "anchor": "point",
+          "confidence": "high"
+        },
+        {
+          "name": "Ruathym",
+          "kind": "island",
+          "xy": [
+            808,
+            764
+          ],
+          "anchor": "label",
+          "confidence": "high"
+        },
+        {
+          "name": "Ruathym",
+          "kind": "settlement",
+          "xy": [
+            654,
+            811
+          ],
+          "anchor": "point",
+          "confidence": "high"
+        },
+        {
+          "name": "The Whale Bones",
+          "kind": "island-group-label",
+          "xy": [
+            1533,
+            723
+          ],
+          "anchor": "label",
+          "confidence": "high"
+        },
+        {
+          "name": "Finback",
+          "kind": "island",
+          "xy": [
+            1446,
+            861
+          ],
+          "anchor": "label",
+          "confidence": "high"
+        },
+        {
+          "name": "Northlander Isles",
+          "kind": "island-group-label",
+          "xy": [
+            1289,
+            998
+          ],
+          "anchor": "label",
+          "confidence": "high"
+        },
+        {
+          "name": "Korinn Archipelago",
+          "kind": "archipelago",
+          "xy": [
+            1674,
+            1111
+          ],
+          "anchor": "label",
+          "confidence": "high"
+        },
+        {
+          "name": "Skadaurak",
+          "kind": "island",
+          "xy": [
+            2055,
+            1549
+          ],
+          "anchor": "label",
+          "confidence": "high"
+        },
+        {
+          "name": "Mintarn",
+          "kind": "island",
+          "xy": [
+            2293,
+            1848
+          ],
+          "anchor": "label",
+          "confidence": "high"
+        },
+        {
+          "name": "Moonshae Isles",
+          "kind": "archipelago",
+          "xy": [
+            1181,
+            1876
+          ],
+          "anchor": "label",
+          "confidence": "high"
+        },
+        {
+          "name": "Sea of Moonshae",
+          "kind": "sea",
+          "xy": [
+            1188,
+            2017
+          ],
+          "anchor": "label",
+          "confidence": "high"
+        },
+        {
+          "name": "Fairheight Range",
+          "kind": "mountain-range",
+          "xy": [
+            1763,
+            1983
+          ],
+          "anchor": "label",
+          "confidence": "high"
+        },
+        {
+          "name": "Rogarsheim",
+          "kind": "settlement",
+          "xy": [
+            966,
+            2061
+          ],
+          "anchor": "point",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "tile_id": "r002c000",
+      "reviewed": true,
+      "unresolved": [
+        "Evermeet is a westward off-map directional label; no in-frame feature geometry or location."
+      ],
+      "observations": [
+        {
+          "name": "Evermeet",
+          "kind": "directional-reference",
+          "xy": [
+            1550,
+            919
+          ],
+          "anchor": "label",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "tile_id": "r002c001",
+      "reviewed": true,
+      "unresolved": [],
+      "observations": [
+        {
+          "name": "Moonshae Isles",
+          "kind": "archipelago",
+          "xy": [
+            1181,
+            226
+          ],
+          "anchor": "label",
+          "confidence": "high"
+        },
+        {
+          "name": "Sea of Moonshae",
+          "kind": "sea",
+          "xy": [
+            1188,
+            367
+          ],
+          "anchor": "label",
+          "confidence": "high"
+        },
+        {
+          "name": "Mintarn",
+          "kind": "island",
+          "xy": [
+            2293,
+            198
+          ],
+          "anchor": "label",
+          "confidence": "high"
+        },
+        {
+          "name": "Norland",
+          "kind": "island",
+          "xy": [
+            830,
+            485
+          ],
+          "anchor": "label",
+          "confidence": "high"
+        },
+        {
+          "name": "Rogarsheim",
+          "kind": "settlement",
+          "xy": [
+            966,
+            411
+          ],
+          "anchor": "point",
+          "confidence": "high"
+        },
+        {
+          "name": "Fairheight Range",
+          "kind": "mountain-range",
+          "xy": [
+            1763,
+            333
+          ],
+          "anchor": "label",
+          "confidence": "high"
+        },
+        {
+          "name": "Dernal Forest",
+          "kind": "forest",
+          "xy": [
+            1545,
+            505
+          ],
+          "anchor": "label",
+          "confidence": "high"
+        },
+        {
+          "name": "Iron Keep",
+          "kind": "fortification",
+          "xy": [
+            1187,
+            632
+          ],
+          "anchor": "point",
+          "confidence": "high"
+        },
+        {
+          "name": "Omans Isle",
+          "kind": "island",
+          "xy": [
+            1102,
+            727
+          ],
+          "anchor": "label",
+          "confidence": "high"
+        },
+        {
+          "name": "Alaron",
+          "kind": "island",
+          "xy": [
+            1680,
+            695
+          ],
+          "anchor": "label",
+          "confidence": "high"
+        },
+        {
+          "name": "Trollclaw Range",
+          "kind": "mountain-range",
+          "xy": [
+            648,
+            845
+          ],
+          "anchor": "label",
+          "confidence": "high"
+        },
+        {
+          "name": "Caer Moray",
+          "kind": "settlement",
+          "xy": [
+            890,
+            828
+          ],
+          "anchor": "point",
+          "confidence": "high"
+        },
+        {
+          "name": "Dynnegall",
+          "kind": "settlement",
+          "xy": [
+            910,
+            878
+          ],
+          "anchor": "point",
+          "confidence": "high"
+        },
+        {
+          "name": "Farview",
+          "kind": "settlement",
+          "xy": [
+            829,
+            950
+          ],
+          "anchor": "point",
+          "confidence": "high"
+        },
+        {
+          "name": "Moray",
+          "kind": "island",
+          "xy": [
+            850,
+            1012
+          ],
+          "anchor": "label",
+          "confidence": "high"
+        },
+        {
+          "name": "Gwynneth",
+          "kind": "island",
+          "xy": [
+            1364,
+            891
+          ],
+          "anchor": "label",
+          "confidence": "high"
+        },
+        {
+          "name": "Myrloch Vale",
+          "kind": "vale",
+          "xy": [
+            1280,
+            1000
+          ],
+          "anchor": "label",
+          "confidence": "high"
+        },
+        {
+          "name": "Caer Corwell",
+          "kind": "settlement",
+          "xy": [
+            1319,
+            1227
+          ],
+          "anchor": "point",
+          "confidence": "high"
+        },
+        {
+          "name": "Snowdown",
+          "kind": "island",
+          "xy": [
+            1783,
+            1157
+          ],
+          "anchor": "label",
+          "confidence": "high"
+        },
+        {
+          "name": "Caer Westphal",
+          "kind": "settlement",
+          "xy": [
+            1722,
+            1255
+          ],
+          "anchor": "point",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "tile_id": "r003c000",
+      "reviewed": true,
+      "unresolved": [],
+      "observations": []
+    },
+    {
+      "tile_id": "r003c001",
+      "reviewed": true,
+      "unresolved": [
+        "The Nelanther label clipped at eastern edge, fully visible in adjacent tile r003c002; Caer Corwell label cropped but confirmed in r002c001."
+      ],
+      "observations": [
+        {
+          "name": "Caer Westphal",
+          "kind": "settlement",
+          "xy": [
+            1722,
+            55
+          ],
+          "anchor": "point",
+          "confidence": "high"
+        },
+        {
+          "name": "Caer Corwell",
+          "kind": "settlement",
+          "xy": [
+            1319,
+            27
+          ],
+          "anchor": "point",
+          "confidence": "high"
+        }
+      ]
+    }
+  ]
+}

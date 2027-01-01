@@ -21,6 +21,10 @@ def search(root, term=None, region=None, category=None):
             if needle and not any(needle in text.casefold() for text in terms):
                 continue
             results.append({"region": entry["id"], **feature})
+    # A specific known name or ID wins over broader substring matches (e.g. Neverwinter versus Neverwinter Wood).
+    if needle:
+        exact=[f for f in results if any(needle==x.casefold() for x in [f["name"],f["id"],*f.get("aliases",[])])]
+        if exact: results=exact
     return {"dataset_status": manifest["status"], "coordinate_system": manifest["coordinate_system"], "results": results}
 
 def segment_distance(p, a, b):

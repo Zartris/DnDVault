@@ -488,6 +488,15 @@
           "items": {
             "$ref": "#/$defs/region_entry"
           }
+        },
+        "knowledge_graph_path": {
+          "const": "knowledge-graph.json"
+        },
+        "terrain_grid_path": {
+          "const": "observations/full-map/terrain-grid.json"
+        },
+        "coverage_report_path": {
+          "const": "observations/full-map/reconciliation.json"
         }
       }
     }

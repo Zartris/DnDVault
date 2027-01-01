@@ -1,0 +1,1209 @@
+{
+  "rivers": [
+    {
+      "name": "River Mirar",
+      "xy": [
+        [
+          3938,
+          905
+        ],
+        [
+          4018,
+          886
+        ],
+        [
+          4095,
+          837
+        ],
+        [
+          4172,
+          844
+        ],
+        [
+          4244,
+          819
+        ],
+        [
+          4321,
+          794
+        ],
+        [
+          4375,
+          751
+        ],
+        [
+          4429,
+          704
+        ]
+      ],
+      "tile_ids": [
+        "r000c002"
+      ],
+      "note": "Partial visible river between coastal outflow and Mirabar; upper tributaries not assigned. Schematic, rounded centerline."
+    },
+    {
+      "name": "River Surbrin",
+      "xy": [
+        [
+          5050,
+          1150
+        ],
+        [
+          4980,
+          1203
+        ],
+        [
+          4920,
+          1270
+        ],
+        [
+          4906,
+          1355
+        ],
+        [
+          4918,
+          1410
+        ],
+        [
+          4943,
+          1454
+        ]
+      ],
+      "tile_ids": [
+        "r000c002"
+      ],
+      "note": "Partial reach adjacent to lower printed River Surbrin label near Yartar; upstream assignment ambiguous among tributaries, omitted."
+    },
+    {
+      "name": "River Rauvin",
+      "xy": [
+        [
+          5637,
+          1050
+        ],
+        [
+          5640,
+          1110
+        ],
+        [
+          5693,
+          1152
+        ],
+        [
+          5786,
+          1132
+        ],
+        [
+          5887,
+          1122
+        ],
+        [
+          5982,
+          1092
+        ],
+        [
+          6042,
+          1040
+        ]
+      ],
+      "tile_ids": [
+        "r000c002"
+      ],
+      "note": "Partial visible reach east of Silverymoon beneath the printed Rauvin label. Schematic; tributaries omitted."
+    },
+    {
+      "name": "Dessarin River",
+      "xy": [
+        [
+          5548,
+          1525
+        ],
+        [
+          5490,
+          1471
+        ],
+        [
+          5434,
+          1490
+        ],
+        [
+          5390,
+          1470
+        ],
+        [
+          5318,
+          1470
+        ],
+        [
+          5277,
+          1433
+        ],
+        [
+          5210,
+          1481
+        ],
+        [
+          5120,
+          1478
+        ],
+        [
+          5030,
+          1469
+        ],
+        [
+          4950,
+          1478
+        ],
+        [
+          4930,
+          1530
+        ],
+        [
+          4933,
+          1590
+        ],
+        [
+          4903,
+          1650
+        ],
+        [
+          4916,
+          1737
+        ],
+        [
+          4894,
+          1822
+        ],
+        [
+          4912,
+          1930
+        ],
+        [
+          4902,
+          2052
+        ],
+        [
+          4850,
+          2105
+        ],
+        [
+          4838,
+          2173
+        ],
+        [
+          4808,
+          2216
+        ],
+        [
+          4804,
+          2317
+        ],
+        [
+          4768,
+          2384
+        ],
+        [
+          4719,
+          2415
+        ],
+        [
+          4686,
+          2466
+        ],
+        [
+          4666,
+          2518
+        ],
+        [
+          4705,
+          2535
+        ]
+      ],
+      "tile_ids": [
+        "r000c002",
+        "r001c002"
+      ],
+      "note": "Schematic visible main stem from western High Forest via Yartar south to coastal mouth; no exact cartographic alignment claimed. Only named stem, tributaries omitted."
+    },
+    {
+      "name": "Delimbiyr River",
+      "xy": [
+        [
+          6440,
+          1260
+        ],
+        [
+          6408,
+          1310
+        ],
+        [
+          6356,
+          1360
+        ],
+        [
+          6327,
+          1440
+        ],
+        [
+          6318,
+          1540
+        ],
+        [
+          6334,
+          1640
+        ],
+        [
+          6328,
+          1732
+        ],
+        [
+          6264,
+          1758
+        ],
+        [
+          6182,
+          1780
+        ],
+        [
+          6108,
+          1830
+        ],
+        [
+          6080,
+          1900
+        ],
+        [
+          6070,
+          1970
+        ],
+        [
+          6024,
+          2020
+        ],
+        [
+          5970,
+          2050
+        ],
+        [
+          5950,
+          2095
+        ],
+        [
+          5941,
+          2160
+        ],
+        [
+          5920,
+          2199
+        ],
+        [
+          5862,
+          2244
+        ],
+        [
+          5830,
+          2272
+        ],
+        [
+          5780,
+          2323
+        ],
+        [
+          5723,
+          2345
+        ],
+        [
+          5674,
+          2404
+        ],
+        [
+          5603,
+          2408
+        ],
+        [
+          5528,
+          2464
+        ],
+        [
+          5505,
+          2537
+        ],
+        [
+          5445,
+          2544
+        ],
+        [
+          5395,
+          2513
+        ],
+        [
+          5350,
+          2528
+        ],
+        [
+          5294,
+          2533
+        ],
+        [
+          5233,
+          2579
+        ],
+        [
+          5157,
+          2618
+        ],
+        [
+          5103,
+          2641
+        ],
+        [
+          5048,
+          2653
+        ],
+        [
+          4997,
+          2659
+        ],
+        [
+          4950,
+          2663
+        ],
+        [
+          4900,
+          2682
+        ],
+        [
+          4852,
+          2698
+        ],
+        [
+          4816,
+          2725
+        ]
+      ],
+      "tile_ids": [
+        "r000c003",
+        "r001c003",
+        "r001c002"
+      ],
+      "note": "Partial schematic named river from vicinity of Hellgate Dell through Secomber, extending past Daggerford toward the estuary. Branches omitted. Coarse approximation across overlapping tiles."
+    },
+    {
+      "name": "Unicorn Run",
+      "xy": [
+        [
+          5660,
+          1759
+        ],
+        [
+          5685,
+          1805
+        ],
+        [
+          5668,
+          1852
+        ],
+        [
+          5698,
+          1907
+        ],
+        [
+          5685,
+          1956
+        ],
+        [
+          5652,
+          2004
+        ],
+        [
+          5600,
+          2036
+        ],
+        [
+          5574,
+          2117
+        ],
+        [
+          5530,
+          2150
+        ],
+        [
+          5486,
+          2206
+        ],
+        [
+          5450,
+          2285
+        ],
+        [
+          5406,
+          2312
+        ],
+        [
+          5394,
+          2373
+        ],
+        [
+          5422,
+          2390
+        ],
+        [
+          5470,
+          2397
+        ],
+        [
+          5462,
+          2441
+        ],
+        [
+          5413,
+          2460
+        ],
+        [
+          5399,
+          2511
+        ]
+      ],
+      "tile_ids": [
+        "r001c002"
+      ],
+      "note": "Visible route from Star Mounts south to the confluence with Delimbiyr River by Secomber. Northern feeder partly obscured by mountain shading."
+    },
+    {
+      "name": "Winding Water",
+      "xy": [
+        [
+          4987,
+          3396
+        ],
+        [
+          5034,
+          3398
+        ],
+        [
+          5063,
+          3441
+        ],
+        [
+          5102,
+          3470
+        ],
+        [
+          5145,
+          3457
+        ],
+        [
+          5180,
+          3480
+        ],
+        [
+          5190,
+          3520
+        ],
+        [
+          5220,
+          3561
+        ],
+        [
+          5274,
+          3594
+        ],
+        [
+          5313,
+          3615
+        ],
+        [
+          5346,
+          3690
+        ],
+        [
+          5381,
+          3721
+        ],
+        [
+          5423,
+          3693
+        ],
+        [
+          5448,
+          3653
+        ],
+        [
+          5481,
+          3635
+        ],
+        [
+          5450,
+          3583
+        ],
+        [
+          5444,
+          3547
+        ],
+        [
+          5487,
+          3531
+        ],
+        [
+          5520,
+          3557
+        ],
+        [
+          5518,
+          3610
+        ],
+        [
+          5545,
+          3653
+        ],
+        [
+          5594,
+          3650
+        ],
+        [
+          5647,
+          3661
+        ],
+        [
+          5678,
+          3613
+        ],
+        [
+          5674,
+          3593
+        ],
+        [
+          5702,
+          3567
+        ],
+        [
+          5703,
+          3508
+        ],
+        [
+          5736,
+          3492
+        ],
+        [
+          5780,
+          3510
+        ],
+        [
+          5800,
+          3564
+        ],
+        [
+          5848,
+          3576
+        ],
+        [
+          5890,
+          3592
+        ],
+        [
+          5921,
+          3578
+        ],
+        [
+          5970,
+          3580
+        ],
+        [
+          5992,
+          3551
+        ],
+        [
+          5967,
+          3506
+        ],
+        [
+          5950,
+          3460
+        ],
+        [
+          5980,
+          3438
+        ],
+        [
+          6020,
+          3418
+        ]
+      ],
+      "tile_ids": [
+        "r001c002"
+      ],
+      "note": "Partial visible river from mouth near Warlock’s Crypt through Trollclaw Ford and Boareskyr Bridge; upper confluence/branches omitted. Rounded schematic centerline."
+    }
+  ],
+  "areas": [
+    {
+      "name": "Reghed Glacier",
+      "category": "glacier",
+      "bounds": [
+        3900,
+        218,
+        4615,
+        458
+      ],
+      "tile_ids": [
+        "r000c002"
+      ],
+      "note": "Partial glacial shading visible within assigned tile, clipped west and north by tile/map frame; approximate envelope only."
+    },
+    {
+      "name": "The Spine of the World",
+      "category": "mountain-range",
+      "bounds": [
+        3900,
+        275,
+        5400,
+        645
+      ],
+      "tile_ids": [
+        "r000c002"
+      ],
+      "note": "Partial mountain belt adjacent to label; western continuation beyond tile. Bounding envelope, not geological boundary."
+    },
+    {
+      "name": "The Lurkwood",
+      "category": "forest",
+      "bounds": [
+        4535,
+        565,
+        5220,
+        937
+      ],
+      "tile_ids": [
+        "r000c002"
+      ],
+      "note": "Approximate visible colored woodland patch envelope; not an exact perimeter."
+    },
+    {
+      "name": "Cold Wood",
+      "category": "forest",
+      "bounds": [
+        5454,
+        326,
+        6310,
+        937
+      ],
+      "tile_ids": [
+        "r000c002",
+        "r000c003"
+      ],
+      "note": "Approximate contiguous forest shading envelope including overlapping neighboring tile; not a perimeter."
+    },
+    {
+      "name": "Neverwinter Wood",
+      "category": "forest",
+      "bounds": [
+        4025,
+        913,
+        4565,
+        1540
+      ],
+      "tile_ids": [
+        "r000c002"
+      ],
+      "note": "Approximate extent of named contiguous dark-green woodland patch."
+    },
+    {
+      "name": "Sword Mountains",
+      "category": "mountain-range",
+      "bounds": [
+        4240,
+        1480,
+        4720,
+        1788
+      ],
+      "tile_ids": [
+        "r000c002"
+      ],
+      "note": "Approximate northern mountain-shading cluster envelope; distinct southern segment recorded separately."
+    },
+    {
+      "name": "Sword Mountains",
+      "category": "mountain-range",
+      "bounds": [
+        4320,
+        1954,
+        4600,
+        2371
+      ],
+      "tile_ids": [
+        "r001c002",
+        "r000c002"
+      ],
+      "note": "Approximate southern mountain-shading cluster envelope; not a contiguous polygon with northern cluster."
+    },
+    {
+      "name": "Mere of Dead Men",
+      "category": "wetland",
+      "bounds": [
+        4145,
+        1785,
+        4383,
+        2052
+      ],
+      "tile_ids": [
+        "r000c002",
+        "r001c002"
+      ],
+      "note": "Partial wetland patch, approximate extent; coastal border obscured by printed label."
+    },
+    {
+      "name": "The Evermoors",
+      "category": "wetland",
+      "bounds": [
+        4905,
+        990,
+        5595,
+        1348
+      ],
+      "tile_ids": [
+        "r000c002"
+      ],
+      "note": "Approximate wetland-symbol envelope visible; northern limits uncertain."
+    },
+    {
+      "name": "The High Forest",
+      "category": "forest",
+      "bounds": [
+        5130,
+        1110,
+        6350,
+        2345
+      ],
+      "tile_ids": [
+        "r000c002",
+        "r000c003",
+        "r001c002"
+      ],
+      "note": "Approximate contiguous named woodland envelope spanning three overlapping tiles; bbox includes mountain clearings."
+    },
+    {
+      "name": "Star Mounts",
+      "category": "mountain-range",
+      "bounds": [
+        5495,
+        1615,
+        5805,
+        1780
+      ],
+      "tile_ids": [
+        "r000c002",
+        "r001c002"
+      ],
+      "note": "Approximate envelope of main visible gray mountain cluster beneath label."
+    },
+    {
+      "name": "Ice Spires",
+      "category": "mountain-range",
+      "bounds": [
+        6275,
+        391,
+        6650,
+        606
+      ],
+      "tile_ids": [
+        "r000c003"
+      ],
+      "note": "Approximate main visible mountain-shading envelope; contiguous north slopes not separately claimed."
+    },
+    {
+      "name": "Nether Mountains",
+      "category": "mountain-range",
+      "bounds": [
+        6140,
+        879,
+        6785,
+        1230
+      ],
+      "tile_ids": [
+        "r000c003"
+      ],
+      "note": "Approximate segment of relief belt near printed label; other connected mountains omitted rather than infer limits."
+    },
+    {
+      "name": "Arn Forest",
+      "category": "forest",
+      "bounds": [
+        6604,
+        900,
+        6778,
+        1017
+      ],
+      "tile_ids": [
+        "r000c003"
+      ],
+      "note": "Approximate visible woodland patch envelope immediately beneath label."
+    },
+    {
+      "name": "The Far Forest",
+      "category": "forest",
+      "bounds": [
+        6430,
+        1210,
+        6680,
+        1590
+      ],
+      "tile_ids": [
+        "r000c003"
+      ],
+      "note": "Approximate envelope of narrow contiguous woodland patch."
+    },
+    {
+      "name": "The High Ice",
+      "category": "glacier",
+      "bounds": [
+        6960,
+        215,
+        8890,
+        1580
+      ],
+      "tile_ids": [
+        "r000c003",
+        "r000c004",
+        "r001c003",
+        "r001c004"
+      ],
+      "note": "Partial coarse envelope for main continuous glacial depiction in assigned northern tiles; clipped at map edge. Not canonical extent."
+    },
+    {
+      "name": "The Frozen Forest",
+      "category": "forest",
+      "bounds": [
+        8823,
+        868,
+        9586,
+        1476
+      ],
+      "tile_ids": [
+        "r000c004"
+      ],
+      "note": "Approximate envelope of continuous forest patch visible beside ice."
+    },
+    {
+      "name": "Turnback Mountains",
+      "category": "mountain-range",
+      "bounds": [
+        8720,
+        1430,
+        9190,
+        1810
+      ],
+      "tile_ids": [
+        "r000c004"
+      ],
+      "note": "Approximate visible mountain-shading envelope around label."
+    },
+    {
+      "name": "Southwood",
+      "category": "forest",
+      "bounds": [
+        5617,
+        2221,
+        6060,
+        2589
+      ],
+      "tile_ids": [
+        "r001c002"
+      ],
+      "note": "Approximate contiguous woodland patch envelope."
+    },
+    {
+      "name": "Misty Forest",
+      "category": "forest",
+      "bounds": [
+        5035,
+        2650,
+        5395,
+        3075
+      ],
+      "tile_ids": [
+        "r001c002"
+      ],
+      "note": "Approximate contiguous woodland patch envelope, upper edge near Delimbiyr."
+    },
+    {
+      "name": "Trollbark Forest",
+      "category": "forest",
+      "bounds": [
+        4942,
+        2978,
+        5320,
+        3384
+      ],
+      "tile_ids": [
+        "r001c002"
+      ],
+      "note": "Approximate envelope of main coastal woodland cluster; open gaps in bounding rectangle."
+    },
+    {
+      "name": "The High Moor",
+      "category": "moor",
+      "bounds": [
+        5250,
+        2522,
+        6150,
+        3473
+      ],
+      "tile_ids": [
+        "r001c002"
+      ],
+      "note": "Approximate visually patterned wetland/moor envelope; bbox not exact border."
+    },
+    {
+      "name": "The Trollclaws",
+      "category": "hill-range",
+      "bounds": [
+        5390,
+        3500,
+        5694,
+        3730
+      ],
+      "tile_ids": [
+        "r001c002"
+      ],
+      "note": "Approximate visible hill-symbol cluster envelope around printed name."
+    },
+    {
+      "name": "Greypeak Mountains",
+      "category": "mountain-range",
+      "bounds": [
+        5960,
+        1740,
+        6640,
+        2683
+      ],
+      "tile_ids": [
+        "r001c003"
+      ],
+      "note": "Approximate main visible north-south mountain belt envelope; nearby separate peaks not included."
+    },
+    {
+      "name": "Marsh of Chelimber",
+      "category": "wetland",
+      "bounds": [
+        6355,
+        2661,
+        6765,
+        3080
+      ],
+      "tile_ids": [
+        "r001c003"
+      ],
+      "note": "Approximate main marsh-symbol envelope around printed name."
+    },
+    {
+      "name": "Serpent Hills",
+      "category": "hill-range",
+      "bounds": [
+        6002,
+        2719,
+        6362,
+        3310
+      ],
+      "tile_ids": [
+        "r001c003"
+      ],
+      "note": "Approximate main hill-symbol cluster envelope."
+    },
+    {
+      "name": "Forest of Wyrms",
+      "category": "forest",
+      "bounds": [
+        5935,
+        3390,
+        6454,
+        3740
+      ],
+      "tile_ids": [
+        "r001c003"
+      ],
+      "note": "Approximate woodland envelope, southern edge close to crop boundary."
+    },
+    {
+      "name": "Northdark Wood",
+      "category": "forest",
+      "bounds": [
+        6580,
+        3600,
+        6775,
+        3750
+      ],
+      "tile_ids": [
+        "r001c003"
+      ],
+      "note": "Partial woodland envelope clipped by bottom crop boundary; southern continuation not estimated."
+    },
+    {
+      "name": "Greycloak Hills",
+      "category": "hill-range",
+      "bounds": [
+        6802,
+        2740,
+        7160,
+        3160
+      ],
+      "tile_ids": [
+        "r001c003"
+      ],
+      "note": "Approximate relief-envelope near printed name. Nearby mountains and political borders not assigned."
+    },
+    {
+      "name": "White Peaks",
+      "category": "mountain-range",
+      "bounds": [
+        8790,
+        2082,
+        9200,
+        2353
+      ],
+      "tile_ids": [
+        "r001c004"
+      ],
+      "note": "Approximate visible mountain-shading cluster envelope."
+    },
+    {
+      "name": "Border Forest",
+      "category": "forest",
+      "bounds": [
+        8598,
+        2475,
+        9150,
+        3060
+      ],
+      "tile_ids": [
+        "r001c004"
+      ],
+      "note": "Approximate contiguous northern woodland patch envelope."
+    },
+    {
+      "name": "Vercy Wood",
+      "category": "forest",
+      "bounds": [
+        9750,
+        2128,
+        9955,
+        2373
+      ],
+      "tile_ids": [
+        "r001c004"
+      ],
+      "note": "Approximate main woodland patch envelope, small separated patch not included."
+    },
+    {
+      "name": "Desertsmouth Mountains",
+      "category": "mountain-range",
+      "bounds": [
+        8025,
+        2880,
+        8670,
+        3660
+      ],
+      "tile_ids": [
+        "r001c004"
+      ],
+      "note": "Approximate relief belt envelope along edge of desert; exact mountain group limits not claimed."
+    },
+    {
+      "name": "Spiderhaunt Woods",
+      "category": "forest",
+      "bounds": [
+        8485,
+        3280,
+        8710,
+        3445
+      ],
+      "tile_ids": [
+        "r001c004"
+      ],
+      "note": "Approximate woodland patch envelope."
+    },
+    {
+      "name": "Cormanthor",
+      "category": "forest",
+      "bounds": [
+        8970,
+        3100,
+        9990,
+        3750
+      ],
+      "tile_ids": [
+        "r001c004"
+      ],
+      "note": "Partial visible woodland envelope clipped bottom by assigned tile; forest continues south."
+    },
+    {
+      "name": "Thar",
+      "category": "wetland",
+      "bounds": [
+        9550,
+        2555,
+        9980,
+        2875
+      ],
+      "tile_ids": [
+        "r001c004"
+      ],
+      "note": "Approximate main marsh-pattern envelope near Thar label; not political or regional territory."
+    },
+    {
+      "name": "Orlumbor",
+      "category": "island",
+      "bounds": [
+        4825,
+        3175,
+        4903,
+        3267
+      ],
+      "tile_ids": [
+        "r001c002"
+      ],
+      "note": "Approximate visible main named island envelope, not other nearby islands."
+    },
+    {
+      "name": "Skadaurak",
+      "category": "island",
+      "bounds": [
+        4045,
+        3170,
+        4105,
+        3250
+      ],
+      "tile_ids": [
+        "r001c002"
+      ],
+      "note": "Approximate visible named island envelope adjacent to label; other islands omitted."
+    },
+    {
+      "name": "Mintarn",
+      "category": "island",
+      "bounds": [
+        4119,
+        3378,
+        4250,
+        3469
+      ],
+      "tile_ids": [
+        "r001c002"
+      ],
+      "note": "Approximate visible main named island envelope; adjacent islands omitted."
+    }
+  ],
+  "reviewed_tile_ids": [
+    "r000c002",
+    "r000c003",
+    "r000c004",
+    "r001c002",
+    "r001c003",
+    "r001c004"
+  ],
+  "withheld": [
+    "Laughingflow: uncertain association of label with specific tributary; no centerline assigned.",
+    "Northern River Surbrin: label lies amid tributaries; only lower reach confidently associated.",
+    "Unlabelled rivers and lakes: no name inferred.",
+    "The Endless Ice Sea, The Frozen Sea, Anauroch, Hartsvale, The Tortured Land, Kingdom of Many Arrows, The Ride, Najara, The Plain of Standing Stones, and The Dalelands: canonical geographic/political boundaries not observed, so no extent inferred."
+  ]
+}

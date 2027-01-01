@@ -108,6 +108,8 @@ def main(root=ROOT):
     write(root/"manifest.json",manifest)
     write(root/"observations/import-report.json",{"status":"incomplete","partitions":counts,"conflicts":conflicts,"skipped":skipped})
     print(json.dumps(counts))
+    from full_map import merge
+    merge(root)
 
 if __name__=="__main__":
     main()

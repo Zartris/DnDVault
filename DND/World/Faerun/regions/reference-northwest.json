@@ -12,18 +12,19 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          3541.667,
-          6081.408
+          3544,
+          6080
         ]
       },
       "geometry_accuracy": "approximate",
       "provenance": {
         "method": "observed",
         "source_ids": [
-          "vault-lowres-map"
+          "vault-lowres-map",
+          "vault-medium-map"
         ],
         "confidence": null,
-        "locator": "observations/northwest.json#/observations/0; low-resolution pixel anchor [1250, 183]; observation confidence high; visual marker estimate"
+        "locator": "observations/northwest.json#/observations/0; low-resolution pixel anchor [1250, 183]; observation confidence high; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-west.json#r000c001/observations/5"
       }
     },
     {
@@ -34,18 +35,19 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          3558.667,
-          5832.031
+          3558,
+          5832
         ]
       },
       "geometry_accuracy": "approximate",
       "provenance": {
         "method": "observed",
         "source_ids": [
-          "vault-lowres-map"
+          "vault-lowres-map",
+          "vault-medium-map"
         ],
         "confidence": null,
-        "locator": "observations/northwest.json#/observations/1; low-resolution pixel anchor [1256, 271]; observation confidence high; visual marker estimate"
+        "locator": "observations/northwest.json#/observations/1; low-resolution pixel anchor [1256, 271]; observation confidence high; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-west.json#r000c001/observations/6"
       }
     },
     {
@@ -56,18 +58,19 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          4116.833,
-          6016.23
+          4118.5,
+          6017.0
         ]
       },
       "geometry_accuracy": "approximate",
       "provenance": {
         "method": "observed",
         "source_ids": [
-          "vault-lowres-map"
+          "vault-lowres-map",
+          "vault-medium-map"
         ],
         "confidence": null,
-        "locator": "observations/northwest.json#/observations/2; low-resolution pixel anchor [1453, 206]; observation confidence high; visual marker estimate"
+        "locator": "observations/northwest.json#/observations/2; low-resolution pixel anchor [1453, 206]; observation confidence high; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-west.json#r000c001/observations/7, observations/full-map/batch-north-east.json#r000c002/observations/4"
       }
     },
     {
@@ -78,18 +81,19 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          3941.167,
-          5701.675
+          3943.0,
+          5704.5
         ]
       },
       "geometry_accuracy": "approximate",
       "provenance": {
         "method": "observed",
         "source_ids": [
-          "vault-lowres-map"
+          "vault-lowres-map",
+          "vault-medium-map"
         ],
         "confidence": null,
-        "locator": "observations/northwest.json#/observations/3; low-resolution pixel anchor [1391, 317]; observation confidence high; visual marker estimate"
+        "locator": "observations/northwest.json#/observations/3; low-resolution pixel anchor [1391, 317]; observation confidence high; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-west.json#r000c001/observations/9, observations/full-map/batch-north-east.json#r000c002/observations/10"
       }
     },
     {
@@ -100,18 +104,19 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          4009.167,
-          5713.01
+          4008.5,
+          5711.0
         ]
       },
       "geometry_accuracy": "approximate",
       "provenance": {
         "method": "observed",
         "source_ids": [
-          "vault-lowres-map"
+          "vault-lowres-map",
+          "vault-medium-map"
         ],
         "confidence": null,
-        "locator": "observations/northwest.json#/observations/4; low-resolution pixel anchor [1415, 313]; observation confidence high; visual marker estimate"
+        "locator": "observations/northwest.json#/observations/4; low-resolution pixel anchor [1415, 313]; observation confidence high; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-west.json#r000c001/observations/10, observations/full-map/batch-north-east.json#r000c002/observations/11"
       }
     },
     {
@@ -122,18 +127,19 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          4431.333,
-          5925.547
+          4430,
+          5927
         ]
       },
       "geometry_accuracy": "approximate",
       "provenance": {
         "method": "observed",
         "source_ids": [
-          "vault-lowres-map"
+          "vault-lowres-map",
+          "vault-medium-map"
         ],
         "confidence": null,
-        "locator": "observations/northwest.json#/observations/5; low-resolution pixel anchor [1564, 238]; observation confidence high; visual marker estimate"
+        "locator": "observations/northwest.json#/observations/5; low-resolution pixel anchor [1564, 238]; observation confidence high; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-north-east.json#r000c002/observations/5"
       }
     },
     {
@@ -144,18 +150,19 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          4326.5,
-          5613.826
+          4328,
+          5615
         ]
       },
       "geometry_accuracy": "approximate",
       "provenance": {
         "method": "observed",
         "source_ids": [
-          "vault-lowres-map"
+          "vault-lowres-map",
+          "vault-medium-map"
         ],
         "confidence": null,
-        "locator": "observations/northwest.json#/observations/6; low-resolution pixel anchor [1527, 348]; observation confidence high; visual marker estimate"
+        "locator": "observations/northwest.json#/observations/6; low-resolution pixel anchor [1527, 348]; observation confidence high; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-north-east.json#r000c002/observations/12"
       }
     },
     {
@@ -166,7 +173,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          4186.0,
+          4185.5,
           5478.0
         ]
       },
@@ -178,7 +185,7 @@
           "vault-medium-map"
         ],
         "confidence": null,
-        "locator": "observations/northwest.json#/observations/7; observations/medium-checks.json#/observations/0; medium-resolution pixel anchor [4186, 1122]; observation confidence high; visual marker estimate"
+        "locator": "observations/northwest.json#/observations/7; observations/medium-checks.json#/observations/0; medium-resolution pixel anchor [4186, 1122]; observation confidence high; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-west.json#r000c001/observations/11, observations/full-map/batch-north-east.json#r000c002/observations/23"
       }
     },
     {
@@ -189,8 +196,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          4147.0,
-          5458.0
+          4148.5,
+          5456.5
         ]
       },
       "geometry_accuracy": "approximate",
@@ -201,7 +208,7 @@
           "vault-medium-map"
         ],
         "confidence": null,
-        "locator": "observations/northwest.json#/observations/8; observations/medium-checks.json#/observations/1; medium-resolution pixel anchor [4147, 1142]; observation confidence high; visual marker estimate"
+        "locator": "observations/northwest.json#/observations/8; observations/medium-checks.json#/observations/1; medium-resolution pixel anchor [4147, 1142]; observation confidence high; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-west.json#r000c001/observations/12, observations/full-map/batch-north-east.json#r000c002/observations/24"
       }
     },
     {
@@ -212,18 +219,19 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          4170.667,
-          5185.917
+          4174.0,
+          5183.5
         ]
       },
       "geometry_accuracy": "approximate",
       "provenance": {
         "method": "observed",
         "source_ids": [
-          "vault-lowres-map"
+          "vault-lowres-map",
+          "vault-medium-map"
         ],
         "confidence": null,
-        "locator": "observations/northwest.json#/observations/10; low-resolution pixel anchor [1472, 499]; observation confidence high; visual marker estimate"
+        "locator": "observations/northwest.json#/observations/10; low-resolution pixel anchor [1472, 499]; observation confidence high; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-west.json#r000c001/observations/16, observations/full-map/batch-north-east.json#r000c002/observations/28"
       }
     },
     {
@@ -234,18 +242,19 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          4618.333,
-          5443.796
+          4618,
+          5443
         ]
       },
       "geometry_accuracy": "approximate",
       "provenance": {
         "method": "observed",
         "source_ids": [
-          "vault-lowres-map"
+          "vault-lowres-map",
+          "vault-medium-map"
         ],
         "confidence": null,
-        "locator": "observations/northwest.json#/observations/11; low-resolution pixel anchor [1630, 408]; observation confidence high; visual marker estimate"
+        "locator": "observations/northwest.json#/observations/11; low-resolution pixel anchor [1630, 408]; observation confidence high; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-north-east.json#r000c002/observations/25"
       }
     },
     {
@@ -256,18 +265,19 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          4751.5,
-          5134.908
+          4753,
+          5136
         ]
       },
       "geometry_accuracy": "approximate",
       "provenance": {
         "method": "observed",
         "source_ids": [
-          "vault-lowres-map"
+          "vault-lowres-map",
+          "vault-medium-map"
         ],
         "confidence": null,
-        "locator": "observations/northwest.json#/observations/12; low-resolution pixel anchor [1677, 517]; observation confidence high; visual marker estimate"
+        "locator": "observations/northwest.json#/observations/12; low-resolution pixel anchor [1677, 517]; observation confidence high; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-north-east.json#r000c002/observations/31"
       }
     },
     {
@@ -278,18 +288,19 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          4961.167,
-          5112.237
+          4962,
+          5116
         ]
       },
       "geometry_accuracy": "approximate",
       "provenance": {
         "method": "observed",
         "source_ids": [
-          "vault-lowres-map"
+          "vault-lowres-map",
+          "vault-medium-map"
         ],
         "confidence": null,
-        "locator": "observations/northwest.json#/observations/13; low-resolution pixel anchor [1751, 525]; observation confidence high; visual marker estimate"
+        "locator": "observations/northwest.json#/observations/13; low-resolution pixel anchor [1751, 525]; observation confidence high; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-north-east.json#r000c002/observations/32"
       }
     },
     {
@@ -300,18 +311,19 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          5015.0,
-          5310.605
+          5016,
+          5260
         ]
       },
       "geometry_accuracy": "approximate",
       "provenance": {
         "method": "observed",
         "source_ids": [
-          "vault-lowres-map"
+          "vault-lowres-map",
+          "vault-medium-map"
         ],
         "confidence": null,
-        "locator": "observations/northwest.json#/observations/14; low-resolution pixel anchor [1770, 455]; observation confidence high; visual marker estimate"
+        "locator": "observations/northwest.json#/observations/14; low-resolution pixel anchor [1770, 455]; observation confidence high; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-north-east.json#r000c002/observations/30"
       }
     },
     {
@@ -322,18 +334,19 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          4301.0,
-          4517.132
+          4301.5,
+          4516.5
         ]
       },
       "geometry_accuracy": "approximate",
       "provenance": {
         "method": "observed",
         "source_ids": [
-          "vault-lowres-map"
+          "vault-lowres-map",
+          "vault-medium-map"
         ],
         "confidence": null,
-        "locator": "observations/northwest.json#/observations/15; low-resolution pixel anchor [1518, 735]; observation confidence high; visual marker estimate"
+        "locator": "observations/northwest.json#/observations/15; low-resolution pixel anchor [1518, 735]; observation confidence high; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-west.json#r000c001/observations/19, observations/full-map/batch-north-east.json#r000c002/observations/37, observations/full-map/batch-west.json#r001c001/observations/1, observations/full-map/batch-north-east.json#r001c002/observations/3"
       }
     },
     {
@@ -344,18 +357,19 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          4626.833,
-          4383.942
+          4627,
+          4384
         ]
       },
       "geometry_accuracy": "approximate",
       "provenance": {
         "method": "observed",
         "source_ids": [
-          "vault-lowres-map"
+          "vault-lowres-map",
+          "vault-medium-map"
         ],
         "confidence": null,
-        "locator": "observations/northwest.json#/observations/16; low-resolution pixel anchor [1633, 782]; observation confidence high; visual marker estimate"
+        "locator": "observations/northwest.json#/observations/16; low-resolution pixel anchor [1633, 782]; observation confidence high; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-north-east.json#r001c002/observations/5"
       }
     },
     {
@@ -366,18 +380,19 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          4607.0,
-          4148.733
+          4608,
+          4149
         ]
       },
       "geometry_accuracy": "approximate",
       "provenance": {
         "method": "observed",
         "source_ids": [
-          "vault-lowres-map"
+          "vault-lowres-map",
+          "vault-medium-map"
         ],
         "confidence": null,
-        "locator": "observations/northwest.json#/observations/17; low-resolution pixel anchor [1626, 865]; observation confidence high; visual marker estimate"
+        "locator": "observations/northwest.json#/observations/17; low-resolution pixel anchor [1626, 865]; observation confidence high; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-north-east.json#r001c002/observations/6"
       }
     },
     {
@@ -388,18 +403,19 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          4932.833,
-          3930.528
+          4936,
+          3928
         ]
       },
       "geometry_accuracy": "approximate",
       "provenance": {
         "method": "observed",
         "source_ids": [
-          "vault-lowres-map"
+          "vault-lowres-map",
+          "vault-medium-map"
         ],
         "confidence": null,
-        "locator": "observations/northwest.json#/observations/18; low-resolution pixel anchor [1741, 942]; observation confidence high; visual marker estimate"
+        "locator": "observations/northwest.json#/observations/18; low-resolution pixel anchor [1741, 942]; observation confidence high; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-north-east.json#r001c002/observations/7"
       }
     },
     {
@@ -410,18 +426,19 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          5352.167,
-          4094.891
+          5353,
+          4094
         ]
       },
       "geometry_accuracy": "approximate",
       "provenance": {
         "method": "observed",
         "source_ids": [
-          "vault-lowres-map"
+          "vault-lowres-map",
+          "vault-medium-map"
         ],
         "confidence": null,
-        "locator": "observations/northwest.json#/observations/19; observations/east.json#/15; low-resolution pixel anchor [1889, 884]; observation confidence high; visual marker estimate"
+        "locator": "observations/northwest.json#/observations/19; observations/east.json#/15; low-resolution pixel anchor [1889, 884]; observation confidence high; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-north-east.json#r001c002/observations/10"
       }
     },
     {
@@ -432,18 +449,19 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          5431.5,
-          5803.693
+          5425,
+          5806
         ]
       },
       "geometry_accuracy": "approximate",
       "provenance": {
         "method": "observed",
         "source_ids": [
-          "vault-lowres-map"
+          "vault-lowres-map",
+          "vault-medium-map"
         ],
         "confidence": null,
-        "locator": "observations/northwest.json#/observations/20; observations/east.json#/0; low-resolution pixel anchor [1917, 281]; observation confidence medium; visual marker estimate"
+        "locator": "observations/northwest.json#/observations/20; observations/east.json#/0; low-resolution pixel anchor [1917, 281]; observation confidence medium; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-north-east.json#r000c002/observations/16"
       }
     },
     {
@@ -454,18 +472,19 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          5411.667,
-          5778.188
+          5411,
+          5777
         ]
       },
       "geometry_accuracy": "approximate",
       "provenance": {
         "method": "observed",
         "source_ids": [
-          "vault-lowres-map"
+          "vault-lowres-map",
+          "vault-medium-map"
         ],
         "confidence": null,
-        "locator": "observations/northwest.json#/observations/21; observations/east.json#/1; low-resolution pixel anchor [1910, 290]; observation confidence medium; visual marker estimate"
+        "locator": "observations/northwest.json#/observations/21; observations/east.json#/1; low-resolution pixel anchor [1910, 290]; observation confidence medium; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-north-east.json#r000c002/observations/17"
       }
     },
     {
@@ -476,18 +495,19 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          5661.0,
-          5576.986
+          5663,
+          5577
         ]
       },
       "geometry_accuracy": "approximate",
       "provenance": {
         "method": "observed",
         "source_ids": [
-          "vault-lowres-map"
+          "vault-lowres-map",
+          "vault-medium-map"
         ],
         "confidence": null,
-        "locator": "observations/northwest.json#/observations/22; observations/east.json#/4; low-resolution pixel anchor [1998, 361]; observation confidence high; visual marker estimate"
+        "locator": "observations/northwest.json#/observations/22; observations/east.json#/4; low-resolution pixel anchor [1998, 361]; observation confidence high; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-north-east.json#r000c002/observations/21"
       }
     },
     {
@@ -498,18 +518,19 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6080.333,
-          5616.66
+          6080.0,
+          5616.0
         ]
       },
       "geometry_accuracy": "approximate",
       "provenance": {
         "method": "observed",
         "source_ids": [
-          "vault-lowres-map"
+          "vault-lowres-map",
+          "vault-medium-map"
         ],
         "confidence": null,
-        "locator": "observations/northwest.json#/observations/23; observations/east.json#/7; low-resolution pixel anchor [2146, 347]; observation confidence high; visual marker estimate"
+        "locator": "observations/northwest.json#/observations/23; observations/east.json#/7; low-resolution pixel anchor [2146, 347]; observation confidence high; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-north-east.json#r000c002/observations/22, observations/full-map/batch-north-east.json#r000c003/observations/8"
       }
     },
     {
@@ -520,18 +541,19 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          6006.667,
-          5415.457
+          6009.0,
+          5414.0
         ]
       },
       "geometry_accuracy": "approximate",
       "provenance": {
         "method": "observed",
         "source_ids": [
-          "vault-lowres-map"
+          "vault-lowres-map",
+          "vault-medium-map"
         ],
         "confidence": null,
-        "locator": "observations/northwest.json#/observations/24; observations/east.json#/8; low-resolution pixel anchor [2120, 418]; observation confidence high; visual marker estimate"
+        "locator": "observations/northwest.json#/observations/24; observations/east.json#/8; low-resolution pixel anchor [2120, 418]; observation confidence high; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-north-east.json#r000c002/observations/41, observations/full-map/batch-north-east.json#r000c003/observations/12"
       }
     }
   ]

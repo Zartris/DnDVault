@@ -1,0 +1,319 @@
+{
+  "rivers": [],
+  "areas": [
+    {
+      "name": "Tuern",
+      "category": "island",
+      "bounds": [
+        850,
+        345,
+        1300,
+        695
+      ],
+      "tile_ids": [
+        "r000c000"
+      ],
+      "note": "Main island enclosing box; nearby detached unlabeled islets excluded."
+    },
+    {
+      "name": "Trisk",
+      "category": "island",
+      "bounds": [
+        1430,
+        1095,
+        1540,
+        1245
+      ],
+      "tile_ids": [
+        "r000c000"
+      ],
+      "note": "Main named island only, excluding northern detached rocks."
+    },
+    {
+      "name": "Utherall",
+      "category": "island",
+      "bounds": [
+        1535,
+        1230,
+        1780,
+        1360
+      ],
+      "tile_ids": [
+        "r000c000"
+      ],
+      "note": "Main island plus immediately adjacent depicted skerries."
+    },
+    {
+      "name": "The Purple Rocks",
+      "category": "island-group-label",
+      "bounds": [
+        1390,
+        975,
+        1790,
+        1370
+      ],
+      "tile_ids": [
+        "r000c000"
+      ],
+      "note": "Bounds of visibly clustered islands and rocks, inclusive of sea gaps; not a legal boundary."
+    },
+    {
+      "name": "Gundarlun",
+      "category": "island",
+      "bounds": [
+        2470,
+        1260,
+        2800,
+        1400
+      ],
+      "tile_ids": [
+        "r000c001"
+      ],
+      "note": "Coarse enclosing box of pictured named landform, not a traced boundary."
+    },
+    {
+      "name": "Ruathym",
+      "category": "island",
+      "bounds": [
+        2485,
+        2260,
+        2810,
+        2695
+      ],
+      "tile_ids": [
+        "r001c001"
+      ],
+      "note": "Main named island only; detached unlabeled islands excluded."
+    },
+    {
+      "name": "The Whale Bones",
+      "category": "island-group-label",
+      "bounds": [
+        3350,
+        2410,
+        3580,
+        2510
+      ],
+      "tile_ids": [
+        "r001c001"
+      ],
+      "note": "Bounds of depicted cluster, inclusive of sea gaps."
+    },
+    {
+      "name": "Finback",
+      "category": "island",
+      "bounds": [
+        3405,
+        2465,
+        3455,
+        2505
+      ],
+      "tile_ids": [
+        "r001c001"
+      ],
+      "note": "Small isle immediately above the printed label; other Whale Bones islets excluded."
+    },
+    {
+      "name": "Korinn Archipelago",
+      "category": "archipelago",
+      "bounds": [
+        3285,
+        2800,
+        3785,
+        3300
+      ],
+      "tile_ids": [
+        "r001c001"
+      ],
+      "note": "Coarse visible northern cluster and adjacent westward chain; southern membership not explicitly bounded, extent partial."
+    },
+    {
+      "name": "Skadaurak",
+      "category": "island",
+      "bounds": [
+        4030,
+        3180,
+        4115,
+        3250
+      ],
+      "tile_ids": [
+        "r001c001"
+      ],
+      "note": "The upper island adjacent to the label. Detached island to the south excluded."
+    },
+    {
+      "name": "Mintarn",
+      "category": "island",
+      "bounds": [
+        4110,
+        3385,
+        4255,
+        3500
+      ],
+      "tile_ids": [
+        "r001c001",
+        "r002c001"
+      ],
+      "note": "Main island including immediate small offshore rocks; detached southern island cluster excluded."
+    },
+    {
+      "name": "Norland",
+      "category": "island",
+      "bounds": [
+        2605,
+        3345,
+        3000,
+        4020
+      ],
+      "tile_ids": [
+        "r001c001",
+        "r002c001"
+      ],
+      "note": "Coarse enclosing box of pictured named landform, not a traced boundary."
+    },
+    {
+      "name": "Omans Isle",
+      "category": "island",
+      "bounds": [
+        3005,
+        3815,
+        3295,
+        4135
+      ],
+      "tile_ids": [
+        "r002c001"
+      ],
+      "note": "Coarse enclosing box of pictured named landform, not a traced boundary."
+    },
+    {
+      "name": "Moray",
+      "category": "island",
+      "bounds": [
+        2660,
+        4035,
+        2950,
+        4485
+      ],
+      "tile_ids": [
+        "r002c001"
+      ],
+      "note": "Coarse enclosing box of pictured named landform, not a traced boundary."
+    },
+    {
+      "name": "Gwynneth",
+      "category": "island",
+      "bounds": [
+        2875,
+        3985,
+        3565,
+        4815
+      ],
+      "tile_ids": [
+        "r002c001",
+        "r003c001"
+      ],
+      "note": "Main island only; detached southwest islet excluded."
+    },
+    {
+      "name": "Alaron",
+      "category": "island",
+      "bounds": [
+        3250,
+        3190,
+        3795,
+        4325
+      ],
+      "tile_ids": [
+        "r001c001",
+        "r002c001"
+      ],
+      "note": "Coarse enclosing box of pictured named landform, not a traced boundary."
+    },
+    {
+      "name": "Snowdown",
+      "category": "island",
+      "bounds": [
+        3550,
+        4345,
+        3825,
+        4680
+      ],
+      "tile_ids": [
+        "r002c001",
+        "r003c001"
+      ],
+      "note": "Coarse enclosing box of pictured named landform, not a traced boundary."
+    },
+    {
+      "name": "Moonshae Isles",
+      "category": "archipelago",
+      "bounds": [
+        2500,
+        2970,
+        4055,
+        4820
+      ],
+      "tile_ids": [
+        "r001c001",
+        "r002c001",
+        "r003c001"
+      ],
+      "note": "Broad visible grouping of main Moonshae islands and northern island chain; sea gaps included and membership of outlying islands is not independently established."
+    },
+    {
+      "name": "Dernal Forest",
+      "category": "forest",
+      "bounds": [
+        3380,
+        3700,
+        3610,
+        3960
+      ],
+      "tile_ids": [
+        "r002c001"
+      ],
+      "note": "Green wooded patch adjacent to named forest text. Separate small green patches to the east and south excluded."
+    },
+    {
+      "name": "The Nelanther",
+      "category": "island-group-label",
+      "bounds": [
+        3575,
+        5250,
+        4350,
+        6385
+      ],
+      "tile_ids": [
+        "r003c001"
+      ],
+      "note": "Partial western portion of the depicted island group only; continuation and name are clipped at eastern edge of this tile and must be reconciled with r003c002."
+    },
+    {
+      "name": "Neverwinter Wood",
+      "category": "forest-label",
+      "bounds": [
+        4000,
+        905,
+        4350,
+        1570
+      ],
+      "tile_ids": [
+        "r000c001"
+      ],
+      "note": "Partial western portion of green forest texture only; extent clipped at eastern tile edge, to be reconciled with r000c002."
+    }
+  ],
+  "reviewed_tile_ids": [
+    "r000c000",
+    "r000c001",
+    "r001c000",
+    "r001c001",
+    "r002c000",
+    "r002c001",
+    "r003c000",
+    "r003c001"
+  ],
+  "withheld": [
+    "Open ocean and sea labels do not establish closed boundaries. Unnamed islands and rock groups are not assigned invented feature names. Evermeet is an off-map directional reference. Partial crop-edge envelopes are documented in individual observations."
+  ]
+}

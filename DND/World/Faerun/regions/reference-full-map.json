@@ -1,0 +1,2028 @@
+{
+  "schema_version": "1.0",
+  "kind": "region",
+  "id": "reference-full-map",
+  "status": "incomplete",
+  "features": [
+    {
+      "id": "amn",
+      "name": "Amn",
+      "category": "region",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-south-east.json#r003c002/observations/3; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        6112,
+        1060
+      ]
+    },
+    {
+      "id": "anauroch",
+      "name": "Anauroch",
+      "category": "desert",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-north-east.json#r001c003/observations/12; visual label anchor; confidence medium"
+      },
+      "label_anchor": [
+        7755,
+        4894
+      ]
+    },
+    {
+      "id": "archwood",
+      "name": "Archwood",
+      "category": "forest",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-south-east.json#r002c004/observations/9; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        9091,
+        2531
+      ]
+    },
+    {
+      "id": "arn-forest",
+      "name": "Arn Forest",
+      "category": "forest",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-north-east.json#r000c003/observations/9; visual label anchor; confidence medium"
+      },
+      "label_anchor": [
+        6714,
+        5636
+      ]
+    },
+    {
+      "id": "blackford-road",
+      "name": "Blackford Road",
+      "category": "route-label",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-west.json#r000c001/observations/8; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        4040,
+        5806
+      ]
+    },
+    {
+      "id": "border-forest",
+      "name": "Border Forest",
+      "category": "forest",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-north-east.json#r001c004/observations/5; visual label anchor; confidence medium"
+      },
+      "label_anchor": [
+        8816,
+        3864
+      ]
+    },
+    {
+      "id": "coast-way",
+      "name": "Coast Way",
+      "category": "road",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-south-east.json#r002c002/observations/14; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        5385,
+        2186
+      ]
+    },
+    {
+      "id": "cold-wood",
+      "name": "Cold Wood",
+      "category": "forest",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-north-east.json#r000c002/observations/14; visual label anchor; confidence medium"
+      },
+      "label_anchor": [
+        6138,
+        6190
+      ]
+    },
+    {
+      "id": "cormanthor",
+      "name": "Cormanthor",
+      "category": "forest",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-south-east.json#r002c004/observations/3; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        9528,
+        3120
+      ]
+    },
+    {
+      "id": "cormyr",
+      "name": "Cormyr",
+      "category": "region",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-south-east.json#r002c004/observations/12; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        8239,
+        2321
+      ]
+    },
+    {
+      "id": "deepwing-mountains",
+      "name": "Deepwing Mountains",
+      "category": "mountain-range",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-south-east.json#r003c004/observations/12; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        8806,
+        283
+      ]
+    },
+    {
+      "id": "delimbiyr-river",
+      "name": "Delimbiyr River",
+      "category": "river",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-north-east.json#r000c003/observations/14; visual label anchor; confidence medium"
+      },
+      "label_anchor": [
+        6378,
+        5224
+      ]
+    },
+    {
+      "id": "desertsmouth-mountains",
+      "name": "Desertsmouth Mountains",
+      "category": "mountain-range",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-south-east.json#r002c004/observations/0; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        8326,
+        3150
+      ]
+    },
+    {
+      "id": "dessarin-river",
+      "name": "Dessarin River",
+      "category": "river",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-north-east.json#r000c002/observations/44; visual label anchor; confidence medium"
+      },
+      "label_anchor": [
+        5140,
+        5125
+      ]
+    },
+    {
+      "id": "elturgard",
+      "name": "Elturgard",
+      "category": "region",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-south-east.json#r002c003/observations/11; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        6225,
+        2324
+      ]
+    },
+    {
+      "id": "evermeet",
+      "name": "Evermeet",
+      "category": "directional-reference",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-west.json#r002c000/observations/0; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        1550,
+        2381
+      ]
+    },
+    {
+      "id": "finback",
+      "name": "Finback",
+      "category": "island",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-west.json#r001c001/observations/5; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        3396,
+        4089
+      ]
+    },
+    {
+      "id": "forest-of-tethir",
+      "name": "Forest of Tethir",
+      "category": "forest",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-south-east.json#r003c003/observations/18; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        6153,
+        395
+      ]
+    },
+    {
+      "id": "forest-of-wyrms",
+      "name": "Forest of Wyrms",
+      "category": "forest",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-south-east.json#r002c003/observations/1; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        6211,
+        3065
+      ]
+    },
+    {
+      "id": "giants-run-mountains",
+      "name": "Giant’s Run Mountains",
+      "category": "mountain-range",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-south-east.json#r002c003/observations/32; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        7946,
+        1448
+      ]
+    },
+    {
+      "id": "great-worm-cavern",
+      "name": "Great Worm Cavern",
+      "category": "named-site",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-north-east.json#r000c002/observations/6; visual label anchor; confidence medium"
+      },
+      "label_anchor": [
+        4910,
+        6020
+      ]
+    },
+    {
+      "id": "greycloak-hills",
+      "name": "Greycloak Hills",
+      "category": "hill-range",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-north-east.json#r001c003/observations/4; visual label anchor; confidence medium"
+      },
+      "label_anchor": [
+        7040,
+        3735
+      ]
+    },
+    {
+      "id": "greypeak-mountains",
+      "name": "Greypeak Mountains",
+      "category": "mountain-range",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-north-east.json#r001c003/observations/0; visual label anchor; confidence medium"
+      },
+      "label_anchor": [
+        6434,
+        4374
+      ]
+    },
+    {
+      "id": "gulthmere",
+      "name": "Gulthmere",
+      "category": "forest",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-south-east.json#r002c004/observations/20; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        8793,
+        1394
+      ]
+    },
+    {
+      "id": "hartsvale",
+      "name": "Hartsvale",
+      "category": "region",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-north-east.json#r000c003/observations/3; visual label anchor; confidence medium"
+      },
+      "label_anchor": [
+        6900,
+        6155
+      ]
+    },
+    {
+      "id": "high-road",
+      "name": "High Road",
+      "category": "route-label",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-west.json#r000c001/observations/17; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        4211,
+        5083
+      ]
+    },
+    {
+      "id": "hullack-forest",
+      "name": "Hullack Forest",
+      "category": "forest",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-south-east.json#r002c004/observations/7; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        8407,
+        2545
+      ]
+    },
+    {
+      "id": "ice-spires",
+      "name": "Ice Spires",
+      "category": "mountain-range",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-north-east.json#r000c003/observations/4; visual label anchor; confidence medium"
+      },
+      "label_anchor": [
+        6440,
+        6051
+      ]
+    },
+    {
+      "id": "icewind-dale",
+      "name": "Icewind Dale",
+      "category": "region-label",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-west.json#r000c001/observations/1; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        3584,
+        6277
+      ]
+    },
+    {
+      "id": "kelvins-cairn",
+      "name": "Kelvin's Cairn",
+      "category": "landmark",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-west.json#r000c001/observations/2; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        3760,
+        6243
+      ]
+    },
+    {
+      "id": "kingdom-of-many-arrows",
+      "name": "Kingdom of Many Arrows",
+      "category": "region",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-north-east.json#r000c002/observations/3; visual label anchor; confidence medium"
+      },
+      "label_anchor": [
+        5410,
+        6170
+      ]
+    },
+    {
+      "id": "korinn-archipelago",
+      "name": "Korinn Archipelago",
+      "category": "archipelago",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-west.json#r001c001/observations/7; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        3624,
+        3839
+      ]
+    },
+    {
+      "id": "lake-of-dragons",
+      "name": "Lake of Dragons",
+      "category": "water-body",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-south-east.json#r002c003/observations/25; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        7893,
+        2006
+      ]
+    },
+    {
+      "id": "laughingflow",
+      "name": "Laughingflow",
+      "category": "river",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-north-east.json#r000c002/observations/39; visual label anchor; confidence medium"
+      },
+      "label_anchor": [
+        5200,
+        5395
+      ]
+    },
+    {
+      "id": "long-road",
+      "name": "Long Road",
+      "category": "road",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-north-east.json#r000c002/observations/34; visual label anchor; confidence medium"
+      },
+      "label_anchor": [
+        4730,
+        4747
+      ]
+    },
+    {
+      "id": "marsh-of-chelimber",
+      "name": "Marsh of Chelimber",
+      "category": "wetland",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-north-east.json#r001c003/observations/3; visual label anchor; confidence medium"
+      },
+      "label_anchor": [
+        6595,
+        3730
+      ]
+    },
+    {
+      "id": "mere-of-dead-men",
+      "name": "Mere of Dead Men",
+      "category": "region-label",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-west.json#r000c001/observations/18; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        4078,
+        4736
+      ]
+    },
+    {
+      "id": "najara",
+      "name": "Najara",
+      "category": "region",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-south-east.json#r002c003/observations/0; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        6314,
+        3280
+      ]
+    },
+    {
+      "id": "nether-mountains",
+      "name": "Nether Mountains",
+      "category": "mountain-range",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-north-east.json#r000c003/observations/10; visual label anchor; confidence medium"
+      },
+      "label_anchor": [
+        6547,
+        5552
+      ]
+    },
+    {
+      "id": "neverwinter-wood",
+      "name": "Neverwinter Wood",
+      "category": "forest",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-north-east.json#r000c002/observations/26; visual label anchor; confidence medium"
+      },
+      "label_anchor": [
+        4338,
+        5325
+      ]
+    },
+    {
+      "id": "northdark-wood",
+      "name": "Northdark Wood",
+      "category": "forest",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-south-east.json#r002c003/observations/3; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        6647,
+        2888
+      ]
+    },
+    {
+      "id": "northlander-isles",
+      "name": "Northlander Isles",
+      "category": "island-group-label",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-west.json#r001c001/observations/6; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        3239,
+        3952
+      ]
+    },
+    {
+      "id": "orsraun-mountains",
+      "name": "Orsraun Mountains",
+      "category": "mountain-range",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-south-east.json#r003c004/observations/5; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        9124,
+        914
+      ]
+    },
+    {
+      "id": "reghed-glacier",
+      "name": "Reghed Glacier",
+      "category": "region-label",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-west.json#r000c001/observations/3; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        4115,
+        6326
+      ]
+    },
+    {
+      "id": "river-chionthar",
+      "name": "River Chionthar",
+      "category": "river",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-south-east.json#r002c002/observations/10; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        5660,
+        2494
+      ]
+    },
+    {
+      "id": "river-mirar",
+      "name": "River Mirar",
+      "category": "river",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-north-east.json#r000c002/observations/9; visual label anchor; confidence medium"
+      },
+      "label_anchor": [
+        4346,
+        5822
+      ]
+    },
+    {
+      "id": "river-rauvin",
+      "name": "River Rauvin",
+      "category": "river",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-north-east.json#r000c002/observations/40; visual label anchor; confidence medium"
+      },
+      "label_anchor": [
+        5910,
+        5477
+      ]
+    },
+    {
+      "id": "river-surbrin",
+      "name": "River Surbrin",
+      "category": "river",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-north-east.json#r000c002/observations/13; visual label anchor; confidence medium"
+      },
+      "label_anchor": [
+        5702,
+        6080
+      ]
+    },
+    {
+      "id": "sea-of-fallen-stars",
+      "name": "Sea of Fallen Stars",
+      "category": "water-body",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-south-east.json#r002c004/observations/18; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        9767,
+        1992
+      ]
+    },
+    {
+      "id": "sea-of-moving-ice",
+      "name": "Sea of Moving Ice",
+      "category": "sea",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-west.json#r000c001/observations/0; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        3266,
+        6231
+      ]
+    },
+    {
+      "id": "sembia",
+      "name": "Sembia",
+      "category": "region",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-south-east.json#r002c004/observations/13; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        9388,
+        2385
+      ]
+    },
+    {
+      "id": "serpent-hills",
+      "name": "Serpent Hills",
+      "category": "hill-range",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-north-east.json#r001c002/observations/21; visual label anchor; confidence medium"
+      },
+      "label_anchor": [
+        6180,
+        3530
+      ]
+    },
+    {
+      "id": "shilmista-forest",
+      "name": "Shilmista Forest",
+      "category": "forest",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-south-east.json#r003c003/observations/14; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        7330,
+        885
+      ]
+    },
+    {
+      "id": "skadaurak",
+      "name": "Skadaurak",
+      "category": "island",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-west.json#r001c001/observations/8; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        4005,
+        3401
+      ]
+    },
+    {
+      "id": "snowflake-mountains",
+      "name": "Snowflake Mountains",
+      "category": "mountain-range",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-south-east.json#r003c003/observations/15; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        7600,
+        755
+      ]
+    },
+    {
+      "id": "southwood",
+      "name": "Southwood",
+      "category": "forest",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-north-east.json#r001c002/observations/9; visual label anchor; confidence medium"
+      },
+      "label_anchor": [
+        5895,
+        4165
+      ]
+    },
+    {
+      "id": "spiderhaunt-woods",
+      "name": "Spiderhaunt Woods",
+      "category": "forest",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-south-east.json#r002c004/observations/1; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        8565,
+        3206
+      ]
+    },
+    {
+      "id": "star-mounts",
+      "name": "Star Mounts",
+      "category": "mountain-range",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-north-east.json#r000c002/observations/46; visual label anchor; confidence medium"
+      },
+      "label_anchor": [
+        5675,
+        4934
+      ]
+    },
+    {
+      "id": "sunset-mountains",
+      "name": "Sunset Mountains",
+      "category": "mountain-range",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-south-east.json#r002c003/observations/13; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        7190,
+        2701
+      ]
+    },
+    {
+      "id": "sword-mountains",
+      "name": "Sword Mountains",
+      "category": "mountain-range",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-north-east.json#r000c002/observations/33; visual label anchor; confidence medium"
+      },
+      "label_anchor": [
+        4545,
+        4972
+      ]
+    },
+    {
+      "id": "tejarn-hills",
+      "name": "Tejarn Hills",
+      "category": "hill-region",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-south-east.json#r003c003/observations/16; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        6510,
+        704
+      ]
+    },
+    {
+      "id": "ten-towns",
+      "name": "Ten-Towns",
+      "category": "region-label",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-west.json#r000c001/observations/4; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        3700,
+        6085
+      ]
+    },
+    {
+      "id": "thar",
+      "name": "Thar",
+      "category": "region",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-north-east.json#r001c004/observations/4; visual label anchor; confidence medium"
+      },
+      "label_anchor": [
+        9840,
+        3916
+      ]
+    },
+    {
+      "id": "the-aphrunn-mountains",
+      "name": "The Aphrunn Mountains",
+      "category": "mountain-range",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-south-east.json#r003c004/observations/10; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        9837,
+        562
+      ]
+    },
+    {
+      "id": "the-cloakwood",
+      "name": "The Cloakwood",
+      "category": "forest",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-south-east.json#r002c002/observations/15; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        5237,
+        2154
+      ]
+    },
+    {
+      "id": "the-cloud-peaks",
+      "name": "The Cloud Peaks",
+      "category": "mountain-range",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-south-east.json#r002c002/observations/18; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        5520,
+        1365
+      ]
+    },
+    {
+      "id": "the-dalelands",
+      "name": "The Dalelands",
+      "category": "region",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-south-east.json#r002c004/observations/4; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        9019,
+        2869
+      ]
+    },
+    {
+      "id": "the-endless-ice-sea",
+      "name": "The Endless Ice Sea",
+      "category": "water-body",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-north-east.json#r000c002/observations/1; visual label anchor; confidence medium"
+      },
+      "label_anchor": [
+        5090,
+        6357
+      ]
+    },
+    {
+      "id": "the-evermoors",
+      "name": "The Evermoors",
+      "category": "wetland",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-north-east.json#r000c002/observations/38; visual label anchor; confidence medium"
+      },
+      "label_anchor": [
+        5325,
+        5439
+      ]
+    },
+    {
+      "id": "the-far-forest",
+      "name": "The Far Forest",
+      "category": "forest",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-north-east.json#r000c003/observations/15; visual label anchor; confidence medium"
+      },
+      "label_anchor": [
+        6580,
+        5230
+      ]
+    },
+    {
+      "id": "the-far-hills",
+      "name": "The Far Hills",
+      "category": "hill-region",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-south-east.json#r002c003/observations/15; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        6968,
+        2460
+      ]
+    },
+    {
+      "id": "the-fields-of-the-dead",
+      "name": "The Fields of the Dead",
+      "category": "region",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-south-east.json#r002c002/observations/7; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        5660,
+        2714
+      ]
+    },
+    {
+      "id": "the-flooded-forest",
+      "name": "The Flooded Forest",
+      "category": "forest",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-south-east.json#r003c004/observations/7; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        8657,
+        807
+      ]
+    },
+    {
+      "id": "the-frozen-forest",
+      "name": "The Frozen Forest",
+      "category": "forest",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-north-east.json#r000c004/observations/0; visual label anchor; confidence medium"
+      },
+      "label_anchor": [
+        9215,
+        5450
+      ]
+    },
+    {
+      "id": "the-frozen-sea",
+      "name": "The Frozen Sea",
+      "category": "region",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-north-east.json#r000c003/observations/17; visual label anchor; confidence medium"
+      },
+      "label_anchor": [
+        7060,
+        5132
+      ]
+    },
+    {
+      "id": "the-giants-plain",
+      "name": "The Giant’s Plain",
+      "category": "plain",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-south-east.json#r002c003/observations/31; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        7493,
+        1360
+      ]
+    },
+    {
+      "id": "the-green-fields",
+      "name": "The Green Fields",
+      "category": "plain",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-south-east.json#r002c003/observations/28; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        6451,
+        1653
+      ]
+    },
+    {
+      "id": "the-high-forest",
+      "name": "The High Forest",
+      "category": "forest",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-north-east.json#r000c002/observations/43; visual label anchor; confidence medium"
+      },
+      "label_anchor": [
+        5955,
+        5123
+      ]
+    },
+    {
+      "id": "the-high-ice",
+      "name": "The High Ice",
+      "category": "glacier",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-north-east.json#r000c003/observations/11; visual label anchor; confidence medium"
+      },
+      "label_anchor": [
+        7823,
+        5814
+      ]
+    },
+    {
+      "id": "the-high-moors",
+      "name": "The High Moors",
+      "category": "moor",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-south-east.json#r002c003/observations/16; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        7917,
+        2795
+      ]
+    },
+    {
+      "id": "the-lurkwood",
+      "name": "The Lurkwood",
+      "category": "forest",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-north-east.json#r000c002/observations/7; visual label anchor; confidence medium"
+      },
+      "label_anchor": [
+        5090,
+        5918
+      ]
+    },
+    {
+      "id": "the-plain-of-standing-stones",
+      "name": "The Plain of Standing Stones",
+      "category": "region",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-north-east.json#r001c003/observations/1; visual label anchor; confidence medium"
+      },
+      "label_anchor": [
+        7864,
+        4495
+      ]
+    },
+    {
+      "id": "the-reaching-woods",
+      "name": "The Reaching Woods",
+      "category": "forest",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-south-east.json#r002c003/observations/12; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        6620,
+        2540
+      ]
+    },
+    {
+      "id": "the-ride",
+      "name": "The Ride",
+      "category": "region",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-north-east.json#r001c004/observations/3; visual label anchor; confidence medium"
+      },
+      "label_anchor": [
+        9305,
+        4136
+      ]
+    },
+    {
+      "id": "the-shining-plains",
+      "name": "The Shining Plains",
+      "category": "plain",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-south-east.json#r003c004/observations/8; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        8130,
+        610
+      ]
+    },
+    {
+      "id": "the-small-teeth",
+      "name": "The Small Teeth",
+      "category": "mountain-range",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-south-east.json#r003c002/observations/4; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        5486,
+        859
+      ]
+    },
+    {
+      "id": "the-snakewood",
+      "name": "The Snakewood",
+      "category": "forest",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-south-east.json#r002c003/observations/30; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        6519,
+        1339
+      ]
+    },
+    {
+      "id": "the-spine-of-the-world",
+      "name": "The Spine of the World",
+      "category": "mountain-range",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-north-east.json#r000c002/observations/2; visual label anchor; confidence medium"
+      },
+      "label_anchor": [
+        4565,
+        6152
+      ]
+    },
+    {
+      "id": "the-storm-horns",
+      "name": "The Storm Horns",
+      "category": "mountain-range",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-south-east.json#r002c003/observations/17; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        7634,
+        2572
+      ]
+    },
+    {
+      "id": "the-tortured-land",
+      "name": "The Tortured Land",
+      "category": "region",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-north-east.json#r000c004/observations/2; visual label anchor; confidence medium"
+      },
+      "label_anchor": [
+        9220,
+        4637
+      ]
+    },
+    {
+      "id": "the-vilhon-reach",
+      "name": "The Vilhon Reach",
+      "category": "water-body",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-south-east.json#r003c004/observations/13; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        9681,
+        288
+      ]
+    },
+    {
+      "id": "the-whale-bones",
+      "name": "The Whale Bones",
+      "category": "island-group-label",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-west.json#r001c001/observations/4; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        3483,
+        4227
+      ]
+    },
+    {
+      "id": "thunder-peaks",
+      "name": "Thunder Peaks",
+      "category": "mountain-range",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-south-east.json#r002c004/observations/8; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        8735,
+        2492
+      ]
+    },
+    {
+      "id": "trielta-hills",
+      "name": "Trielta Hills",
+      "category": "hill-region",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-south-east.json#r002c003/observations/4; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        6380,
+        2822
+      ]
+    },
+    {
+      "id": "troll-mountains",
+      "name": "Troll Mountains",
+      "category": "mountain-range",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-south-east.json#r002c003/observations/29; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        6954,
+        1470
+      ]
+    },
+    {
+      "id": "turmish",
+      "name": "Turmish",
+      "category": "region",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-south-east.json#r003c004/observations/6; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        9837,
+        935
+      ]
+    },
+    {
+      "id": "turnback-mountains",
+      "name": "Turnback Mountains",
+      "category": "mountain-range",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-north-east.json#r000c004/observations/1; visual label anchor; confidence medium"
+      },
+      "label_anchor": [
+        8890,
+        4987
+      ]
+    },
+    {
+      "id": "unicorn-run",
+      "name": "Unicorn Run",
+      "category": "river",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-north-east.json#r000c002/observations/48; visual label anchor; confidence medium"
+      },
+      "label_anchor": [
+        5705,
+        4634
+      ]
+    },
+    {
+      "id": "vercy-wood",
+      "name": "Vercy Wood",
+      "category": "forest",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-north-east.json#r001c004/observations/2; visual label anchor; confidence medium"
+      },
+      "label_anchor": [
+        9850,
+        4322
+      ]
+    },
+    {
+      "id": "white-peaks",
+      "name": "White Peaks",
+      "category": "mountain-range",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-north-east.json#r001c004/observations/1; visual label anchor; confidence medium"
+      },
+      "label_anchor": [
+        9000,
+        4393
+      ]
+    },
+    {
+      "id": "wood-of-sharp-teeth",
+      "name": "Wood of Sharp Teeth",
+      "category": "forest",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/full-map/batch-south-east.json#r002c002/observations/16; visual label anchor; confidence high"
+      },
+      "label_anchor": [
+        5914,
+        2096
+      ]
+    }
+  ]
+}

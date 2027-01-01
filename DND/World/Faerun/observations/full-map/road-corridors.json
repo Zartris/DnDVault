@@ -1,0 +1,1282 @@
+{
+  "source": "vault-medium-map",
+  "view_size_px": [
+    1800,
+    1165
+  ],
+  "method": "Manual generalized centerline estimates of visible red dashed corridors from a full-map overview; approximate only, not a cartographic trace or verified navigable network. Intersection IDs indicate visible schematic junctions; discontinuities are retained.",
+  "corridors": [
+    {
+      "id": "high-road-north",
+      "name": "High Road",
+      "from": "luskan-junction",
+      "to": "neverwinter-junction",
+      "xy": [
+        [
+          697,
+          160
+        ],
+        [
+          700,
+          177
+        ],
+        [
+          707,
+          205
+        ],
+        [
+          713,
+          224
+        ],
+        [
+          717,
+          238
+        ]
+      ]
+    },
+    {
+      "id": "high-road-mid",
+      "name": "High Road",
+      "from": "neverwinter-junction",
+      "to": "thornhold-junction",
+      "xy": [
+        [
+          717,
+          238
+        ],
+        [
+          730,
+          249
+        ],
+        [
+          739,
+          268
+        ],
+        [
+          742,
+          295
+        ],
+        [
+          742,
+          305
+        ],
+        [
+          751,
+          314
+        ],
+        [
+          762,
+          321
+        ],
+        [
+          767,
+          335
+        ],
+        [
+          763,
+          349
+        ],
+        [
+          758,
+          368
+        ]
+      ]
+    },
+    {
+      "id": "high-road-south",
+      "name": "High Road",
+      "from": "thornhold-junction",
+      "to": "waterdeep-north-junction",
+      "xy": [
+        [
+          758,
+          368
+        ],
+        [
+          774,
+          381
+        ],
+        [
+          777,
+          399
+        ],
+        [
+          786,
+          414
+        ],
+        [
+          805,
+          427
+        ]
+      ]
+    },
+    {
+      "id": "blackford-road",
+      "name": "Blackford Road",
+      "from": "luskan-junction",
+      "to": "mirabar-junction",
+      "xy": [
+        [
+          697,
+          160
+        ],
+        [
+          714,
+          149
+        ],
+        [
+          735,
+          140
+        ],
+        [
+          755,
+          131
+        ],
+        [
+          780,
+          119
+        ]
+      ]
+    },
+    {
+      "id": "long-road-north",
+      "name": "Long Road",
+      "from": "mirabar-junction",
+      "to": "longsaddle-junction",
+      "xy": [
+        [
+          780,
+          119
+        ],
+        [
+          793,
+          129
+        ],
+        [
+          800,
+          143
+        ],
+        [
+          794,
+          159
+        ],
+        [
+          799,
+          173
+        ],
+        [
+          809,
+          181
+        ],
+        [
+          814,
+          204
+        ]
+      ]
+    },
+    {
+      "id": "long-road-mid",
+      "name": "Long Road",
+      "from": "longsaddle-junction",
+      "to": "triboar-junction",
+      "xy": [
+        [
+          814,
+          204
+        ],
+        [
+          820,
+          224
+        ],
+        [
+          832,
+          238
+        ],
+        [
+          840,
+          257
+        ]
+      ]
+    },
+    {
+      "id": "long-road-south",
+      "name": "Long Road",
+      "from": "triboar-junction",
+      "to": "amphail-junction",
+      "xy": [
+        [
+          840,
+          257
+        ],
+        [
+          840,
+          277
+        ],
+        [
+          835,
+          297
+        ],
+        [
+          826,
+          321
+        ],
+        [
+          831,
+          344
+        ],
+        [
+          824,
+          368
+        ],
+        [
+          817,
+          391
+        ]
+      ]
+    },
+    {
+      "id": "long-road-waterdeep",
+      "name": "Long Road",
+      "from": "amphail-junction",
+      "to": "waterdeep-north-junction",
+      "xy": [
+        [
+          817,
+          391
+        ],
+        [
+          809,
+          412
+        ],
+        [
+          805,
+          427
+        ]
+      ]
+    },
+    {
+      "id": "waterdeep-approach",
+      "name": null,
+      "from": "waterdeep-north-junction",
+      "to": "waterdeep-junction",
+      "xy": [
+        [
+          805,
+          427
+        ],
+        [
+          812,
+          434
+        ]
+      ]
+    },
+    {
+      "id": "trade-way-daggerford",
+      "name": "Trade Way",
+      "from": "waterdeep-junction",
+      "to": "daggerford-junction",
+      "xy": [
+        [
+          812,
+          434
+        ],
+        [
+          830,
+          442
+        ],
+        [
+          846,
+          460
+        ],
+        [
+          871,
+          471
+        ]
+      ]
+    },
+    {
+      "id": "trade-way-dragonspear",
+      "name": "Trade Way",
+      "from": "daggerford-junction",
+      "to": "dragonspear-junction",
+      "xy": [
+        [
+          871,
+          471
+        ],
+        [
+          879,
+          491
+        ],
+        [
+          895,
+          513
+        ],
+        [
+          921,
+          529
+        ],
+        [
+          933,
+          543
+        ],
+        [
+          943,
+          563
+        ],
+        [
+          969,
+          570
+        ]
+      ]
+    },
+    {
+      "id": "silverymoon-sundabar",
+      "name": null,
+      "from": "silverymoon-junction",
+      "to": "sundabar-junction",
+      "xy": [
+        [
+          1000,
+          177
+        ],
+        [
+          1015,
+          168
+        ],
+        [
+          1037,
+          162
+        ],
+        [
+          1056,
+          162
+        ],
+        [
+          1071,
+          168
+        ],
+        [
+          1072,
+          174
+        ]
+      ]
+    },
+    {
+      "id": "trade-way-triel",
+      "name": "Trade Way",
+      "from": "triel-north-road-end",
+      "to": "triel-junction",
+      "xy": [
+        [
+          1073,
+          657
+        ],
+        [
+          1085,
+          674
+        ],
+        [
+          1097,
+          692
+        ],
+        [
+          1114,
+          716
+        ]
+      ]
+    },
+    {
+      "id": "trade-way-scornubel",
+      "name": "Trade Way",
+      "from": "triel-junction",
+      "to": "scornubel-junction",
+      "xy": [
+        [
+          1114,
+          716
+        ],
+        [
+          1131,
+          727
+        ],
+        [
+          1147,
+          736
+        ]
+      ]
+    },
+    {
+      "id": "coast-way-baldurs-gate",
+      "name": "Coast Way",
+      "from": "baldurs-gate-junction",
+      "to": "coast-way-candlekeep-passage",
+      "xy": [
+        [
+          944,
+          754
+        ],
+        [
+          942,
+          774
+        ],
+        [
+          952,
+          795
+        ],
+        [
+          944,
+          816
+        ],
+        [
+          936,
+          835
+        ],
+        [
+          936,
+          853
+        ]
+      ]
+    },
+    {
+      "id": "coast-way-south",
+      "name": null,
+      "from": "coast-way-candlekeep-passage",
+      "to": "amn-crossroads",
+      "xy": [
+        [
+          936,
+          853
+        ],
+        [
+          948,
+          871
+        ],
+        [
+          968,
+          893
+        ],
+        [
+          997,
+          911
+        ],
+        [
+          1005,
+          925
+        ],
+        [
+          998,
+          944
+        ],
+        [
+          1001,
+          970
+        ],
+        [
+          1000,
+          999
+        ],
+        [
+          1008,
+          1025
+        ],
+        [
+          1009,
+          1047
+        ]
+      ]
+    },
+    {
+      "id": "amn-west-road",
+      "name": null,
+      "from": "amn-coast-road-end",
+      "to": "amn-crossroads",
+      "xy": [
+        [
+          958,
+          1047
+        ],
+        [
+          973,
+          1046
+        ],
+        [
+          998,
+          1050
+        ],
+        [
+          1009,
+          1047
+        ]
+      ]
+    },
+    {
+      "id": "amn-south-road",
+      "name": null,
+      "from": "amn-crossroads",
+      "to": "tethir-map-edge",
+      "xy": [
+        [
+          1009,
+          1047
+        ],
+        [
+          1000,
+          1070
+        ],
+        [
+          987,
+          1090
+        ],
+        [
+          981,
+          1128
+        ]
+      ]
+    },
+    {
+      "id": "amn-east-road",
+      "name": null,
+      "from": "amn-crossroads",
+      "to": "shining-plains-junction",
+      "xy": [
+        [
+          1009,
+          1047
+        ],
+        [
+          1039,
+          1038
+        ],
+        [
+          1062,
+          1044
+        ],
+        [
+          1088,
+          1060
+        ],
+        [
+          1114,
+          1066
+        ],
+        [
+          1140,
+          1063
+        ],
+        [
+          1168,
+          1071
+        ],
+        [
+          1195,
+          1080
+        ],
+        [
+          1222,
+          1078
+        ],
+        [
+          1247,
+          1077
+        ],
+        [
+          1272,
+          1092
+        ],
+        [
+          1295,
+          1110
+        ],
+        [
+          1315,
+          1119
+        ],
+        [
+          1335,
+          1110
+        ],
+        [
+          1354,
+          1116
+        ],
+        [
+          1369,
+          1110
+        ],
+        [
+          1383,
+          1114
+        ],
+        [
+          1401,
+          1107
+        ],
+        [
+          1421,
+          1098
+        ],
+        [
+          1442,
+          1090
+        ],
+        [
+          1467,
+          1083
+        ],
+        [
+          1480,
+          1075
+        ]
+      ]
+    },
+    {
+      "id": "turmish-east-road",
+      "name": null,
+      "from": "shining-plains-junction",
+      "to": "turmish-map-edge",
+      "xy": [
+        [
+          1480,
+          1075
+        ],
+        [
+          1505,
+          1080
+        ],
+        [
+          1530,
+          1084
+        ],
+        [
+          1563,
+          1092
+        ],
+        [
+          1585,
+          1098
+        ],
+        [
+          1612,
+          1100
+        ],
+        [
+          1633,
+          1101
+        ],
+        [
+          1667,
+          1101
+        ],
+        [
+          1687,
+          1089
+        ],
+        [
+          1696,
+          1069
+        ],
+        [
+          1710,
+          1046
+        ],
+        [
+          1732,
+          1025
+        ],
+        [
+          1760,
+          1007
+        ]
+      ]
+    },
+    {
+      "id": "cormyr-west-road",
+      "name": null,
+      "from": "west-cormyr-road-end",
+      "to": "cormyr-west-loop-junction",
+      "xy": [
+        [
+          1227,
+          831
+        ],
+        [
+          1253,
+          835
+        ]
+      ]
+    },
+    {
+      "id": "cormyr-south-road",
+      "name": null,
+      "from": "cormyr-southwest-junction",
+      "to": "cormyr-south-junction",
+      "xy": [
+        [
+          1307,
+          813
+        ],
+        [
+          1330,
+          827
+        ],
+        [
+          1358,
+          844
+        ]
+      ]
+    },
+    {
+      "id": "cormyr-south-loop",
+      "name": null,
+      "from": "cormyr-west-loop-junction",
+      "to": "cormyr-south-junction",
+      "xy": [
+        [
+          1253,
+          835
+        ],
+        [
+          1278,
+          845
+        ],
+        [
+          1306,
+          853
+        ],
+        [
+          1330,
+          852
+        ],
+        [
+          1358,
+          844
+        ]
+      ]
+    },
+    {
+      "id": "cormyr-west-north",
+      "name": null,
+      "from": "cormyr-southwest-junction",
+      "to": "storm-horns-road-end",
+      "xy": [
+        [
+          1307,
+          813
+        ],
+        [
+          1322,
+          791
+        ],
+        [
+          1345,
+          758
+        ],
+        [
+          1347,
+          750
+        ],
+        [
+          1330,
+          740
+        ],
+        [
+          1322,
+          727
+        ],
+        [
+          1327,
+          716
+        ]
+      ]
+    },
+    {
+      "id": "cormyr-westgate-road",
+      "name": null,
+      "from": "cormyr-south-junction",
+      "to": "westgate-road-end",
+      "xy": [
+        [
+          1358,
+          844
+        ],
+        [
+          1384,
+          843
+        ],
+        [
+          1410,
+          837
+        ],
+        [
+          1438,
+          841
+        ],
+        [
+          1468,
+          845
+        ],
+        [
+          1497,
+          832
+        ]
+      ]
+    },
+    {
+      "id": "cormyr-north-arm",
+      "name": null,
+      "from": "storm-horns-east-end",
+      "to": "arabel-junction",
+      "xy": [
+        [
+          1368,
+          719
+        ],
+        [
+          1389,
+          724
+        ],
+        [
+          1404,
+          724
+        ],
+        [
+          1423,
+          716
+        ]
+      ]
+    },
+    {
+      "id": "arabel-dalelands",
+      "name": null,
+      "from": "arabel-junction",
+      "to": "dalelands-west-junction",
+      "xy": [
+        [
+          1423,
+          716
+        ],
+        [
+          1441,
+          699
+        ],
+        [
+          1460,
+          681
+        ],
+        [
+          1480,
+          670
+        ],
+        [
+          1503,
+          655
+        ]
+      ]
+    },
+    {
+      "id": "arabel-suzail",
+      "name": null,
+      "from": "arabel-junction",
+      "to": "suzail-road-end",
+      "xy": [
+        [
+          1423,
+          716
+        ],
+        [
+          1419,
+          732
+        ],
+        [
+          1409,
+          751
+        ],
+        [
+          1397,
+          767
+        ],
+        [
+          1384,
+          779
+        ]
+      ]
+    },
+    {
+      "id": "arabel-sembia",
+      "name": null,
+      "from": "arabel-junction",
+      "to": "sembia-central-junction",
+      "xy": [
+        [
+          1423,
+          716
+        ],
+        [
+          1451,
+          719
+        ],
+        [
+          1490,
+          723
+        ],
+        [
+          1520,
+          721
+        ],
+        [
+          1550,
+          710
+        ],
+        [
+          1579,
+          709
+        ],
+        [
+          1610,
+          714
+        ],
+        [
+          1640,
+          723
+        ],
+        [
+          1669,
+          724
+        ]
+      ]
+    },
+    {
+      "id": "sembia-east-arm",
+      "name": null,
+      "from": "sembia-central-junction",
+      "to": "sembia-east-road-end",
+      "xy": [
+        [
+          1669,
+          724
+        ],
+        [
+          1687,
+          728
+        ],
+        [
+          1704,
+          730
+        ]
+      ]
+    },
+    {
+      "id": "suzail-marsember-road",
+      "name": null,
+      "from": "suzail-road-end",
+      "to": "marsember-sembia-junction",
+      "xy": [
+        [
+          1384,
+          779
+        ],
+        [
+          1397,
+          767
+        ],
+        [
+          1425,
+          774
+        ],
+        [
+          1450,
+          781
+        ],
+        [
+          1485,
+          785
+        ],
+        [
+          1510,
+          788
+        ],
+        [
+          1533,
+          782
+        ],
+        [
+          1563,
+          782
+        ],
+        [
+          1600,
+          779
+        ]
+      ]
+    },
+    {
+      "id": "sembia-south-road",
+      "name": null,
+      "from": "marsember-sembia-junction",
+      "to": "sembia-coast-junction",
+      "xy": [
+        [
+          1600,
+          779
+        ],
+        [
+          1624,
+          781
+        ],
+        [
+          1646,
+          782
+        ],
+        [
+          1655,
+          785
+        ]
+      ]
+    },
+    {
+      "id": "sembia-coastal-spur",
+      "name": null,
+      "from": "marsember-sembia-junction",
+      "to": "sembia-south-road-end",
+      "xy": [
+        [
+          1600,
+          779
+        ],
+        [
+          1608,
+          788
+        ],
+        [
+          1617,
+          797
+        ]
+      ]
+    },
+    {
+      "id": "sembia-north-south",
+      "name": null,
+      "from": "sembia-central-junction",
+      "to": "sembia-coast-junction",
+      "xy": [
+        [
+          1669,
+          724
+        ],
+        [
+          1663,
+          741
+        ],
+        [
+          1658,
+          754
+        ],
+        [
+          1649,
+          766
+        ],
+        [
+          1655,
+          785
+        ]
+      ]
+    },
+    {
+      "id": "sembia-cormanthor",
+      "name": null,
+      "from": "sembia-central-junction",
+      "to": "cormanthor-junction",
+      "xy": [
+        [
+          1669,
+          724
+        ],
+        [
+          1658,
+          698
+        ],
+        [
+          1649,
+          683
+        ],
+        [
+          1652,
+          665
+        ],
+        [
+          1661,
+          649
+        ],
+        [
+          1650,
+          635
+        ],
+        [
+          1646,
+          609
+        ]
+      ]
+    },
+    {
+      "id": "dalelands-cormanthor",
+      "name": null,
+      "from": "dalelands-west-junction",
+      "to": "cormanthor-junction",
+      "xy": [
+        [
+          1503,
+          655
+        ],
+        [
+          1531,
+          646
+        ],
+        [
+          1560,
+          634
+        ],
+        [
+          1591,
+          624
+        ],
+        [
+          1617,
+          617
+        ],
+        [
+          1646,
+          609
+        ]
+      ]
+    },
+    {
+      "id": "dalelands-north-road",
+      "name": null,
+      "from": "dalelands-west-junction",
+      "to": "moonsea-west-junction",
+      "xy": [
+        [
+          1503,
+          655
+        ],
+        [
+          1490,
+          638
+        ],
+        [
+          1496,
+          621
+        ],
+        [
+          1512,
+          610
+        ],
+        [
+          1534,
+          596
+        ],
+        [
+          1550,
+          581
+        ],
+        [
+          1570,
+          577
+        ],
+        [
+          1587,
+          551
+        ],
+        [
+          1605,
+          540
+        ],
+        [
+          1633,
+          534
+        ]
+      ]
+    },
+    {
+      "id": "moonsea-north-spur",
+      "name": null,
+      "from": "moonsea-west-junction",
+      "to": "moonsea-north-road-end",
+      "xy": [
+        [
+          1633,
+          534
+        ],
+        [
+          1644,
+          526
+        ],
+        [
+          1648,
+          518
+        ]
+      ]
+    },
+    {
+      "id": "moonsea-cormanthor-eastern",
+      "name": null,
+      "from": "moonsea-west-junction",
+      "to": "cormanthor-junction",
+      "xy": [
+        [
+          1633,
+          534
+        ],
+        [
+          1653,
+          542
+        ],
+        [
+          1680,
+          542
+        ],
+        [
+          1698,
+          549
+        ],
+        [
+          1683,
+          569
+        ],
+        [
+          1675,
+          586
+        ],
+        [
+          1660,
+          601
+        ],
+        [
+          1646,
+          609
+        ]
+      ]
+    },
+    {
+      "id": "cormyr-west-loop-link",
+      "name": null,
+      "from": "cormyr-west-loop-junction",
+      "to": "cormyr-southwest-junction",
+      "xy": [
+        [
+          1253,
+          835
+        ],
+        [
+          1289,
+          821
+        ],
+        [
+          1307,
+          813
+        ]
+      ]
+    }
+  ]
+}

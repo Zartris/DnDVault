@@ -1,17 +1,33 @@
-# Faerûn geographic reference index
+# Faerûn geographic knowledge graph
 
-This is the agent-facing JSON backend for the vault. The current first-pass index contains 115 records: 66 approximate point locations (including two existing vault pins) and 49 printed-label anchors. It is **incomplete**: not every map label is captured, and roads, rivers and terrain polygons are not mapped. Lore enrichment and definitive classifications remain future work.
+This is the image-free JSON backend for the vault, derived from the existing repository map. The complete **10,200 × 6,600 source frame** has been reviewed in 20 overlapping native-resolution tiles, in two parallel visual passes. It is not a single-tile prototype.
 
-The campaign's own unnamed town stays in the existing Obsidian map and is not included here.
+## Deliverables
 
-## Agent workflow
+| File | Purpose |
+|---|---|
+| `manifest.json` | Coordinate frame, scale, sources and partition index |
+| `regions/*.json` | 216 named features, retaining prior IDs and existing Markdown links |
+| `knowledge-graph.json` | Generated graph: named features, approximate road junctions, relationships, and observed geometry |
+| `observations/full-map/terrain-grid.json` | Entire-frame coarse cartographic terrain evidence and implicit four-neighbor grid |
+| `observations/full-map/` | Cached overlapping tile observations, geometry observations, plan, reconciliation and road corridor estimates |
+| `overlay.html` | Standalone interactive map/graph verification overlay |
 
-1. Read `manifest.json` first; load only the regional JSON files needed for a request. Reference partitions are extraction groupings, not canonical region boundaries.
-2. Use feature IDs for relationships and the coordinate frame for geometry. `label_anchor` is a printed label reference only, never a physical location or centroid; it is excluded from distance queries.
-3. Treat unverified locations and geometry as approximate. Do not invent missing information or present inferred details as documented lore.
-4. Keep original game/world-generation decisions separate from established reference information.
+### Extraction results
 
-## Query
+- **20/20 tiles**, 302 named-feature observations, 216 distinct named features after reconciliation: 66 physical point records and 150 printed-label anchors. The two existing manually authored vault pins remain unchanged; 63 other locations were refined using native-resolution symbol observations.
+- 41 approximate road-network nodes and 40 visible corridor segments, including unnamed corridors where the map shows a road without identifying its name.
+- 8 generalized **partial** named river traces and 82 coarse observed area envelopes, representing 81 named terrain/island features. Ten overlapping geometry observations were reconciled rather than shown twice.
+- 108 graph edges: visible road corridors, observed road/river relationships, island placement, and explicitly mathematical proximity relationships.
+- 6,732 terrain cells (6,076 inside the cartographic frame), each 100 native map units across, with 4-neighbor spatial adjacency, color-signature categories and uncertainty.
+
+Full-frame review does **not** make the data authoritative: the original map does not draw all political/terrain boundaries or identify all waterways, and some printed labels or branches are ambiguous. A printed-label anchor is not a physical location or centroid. The graph records independently supported rough envelope/river observations without promoting text locations to physical positions. Envelopes are rectangular search bounds, not actual geographic polygons; river paths are partial; schematic road segments may deviate from the drawn centerline and must not be used as verified traversable routes. The terrain grid describes map-color evidence and may misclassify mixed cells; it is not an authoritative land-cover or passability survey. `status` remains `incomplete` to prevent false certainty. The raw tile review notes and withheld geometry are retained for further verification. No lore is invented or imported from external sources.
+
+## Open the overlay
+
+Open `DND/World/Faerun/overlay.html` locally in a browser from your vault checkout. It displays the original medium-resolution repository map and lets you search/select features, toggle physical points, printed-label anchors, road corridors, river traces, area envelopes, terrain evidence, and tile coverage. Zoom to native resolution to inspect alignment. Existing vault pins are distinguished from observed symbols. The image itself is not copied into the graph or modified.
+
+## Query the graph without the map image
 
 Run from this directory:
 
@@ -20,48 +36,32 @@ python query.py Neverwinter
 python query.py --near Neverwinter --radius-km 200
 python query.py --near-xy 4000 5000 --limit 5
 python query.py --region sword-coast --category settlement
-python validate.py
+python query_graph.py --summary
+python query_graph.py --node Neverwinter
+python query_graph.py --node 'The High Forest'
+python query_graph.py --terrain 5500 5000
+python query_graph.py --geometry-near 5500 5000
+python query_graph.py --road-path road-node-luskan-junction road-node-dragonspear-junction
 ```
 
-Distances are straight-line distances to recorded feature geometry, not travel distances. Physical distances are scale-based estimates. All query results report the dataset status and coordinate system. Queries never read images.
+`query.py` prioritizes exact names/IDs before substring results. Its distance queries use physical geometry only (not text anchors). `query_graph.py` exposes approximate visual envelopes/river traces separately, with evidence and warnings. Road-path queries return only connected schematic corridors (fewest graph edges, not shortest travel time). Distances are scale-based estimates, not travel distances. Graph edges specify relationship type and confidence; the grid's 4-neighbor adjacency is spatial, not navigability. Keep original campaign world-generation decisions separate from established reference information.
 
-## Reference frame and evidence
+## Rebuild and validate
 
-The existing Obsidian Leaflet note is `DND/World/Sword-Coast/Sword Coast.md`. Its bounds and the native medium map dimensions both match 10200 × 6600. The backend uses lower-left origin, +x right and +y up. The verified source files are already in `DND/images/Maps/`; no map pixels are duplicated here.
-
-The printed medium-map scale bar is 500 miles over 1815.5 native pixels. This yields about 443.223 m/reference unit with practical scale uncertainty ±4 m/unit. Cartographic distance accuracy beyond the bar has not been independently established.
-
-Neverwinter's existing pin closely agrees with its observed marker (about 2 low-resolution pixels). Phandalin's existing pin is preserved, but no matching symbol/label was found in the targeted crops. Two crowded labels (Gauntlgrym and Mount Hotenow) were refined from native medium-resolution crops. The observations cache preserves visual estimates, source frames and confidence without requiring repeated image analysis.
-
-## Human validation
-
-Open the generated `overlay.html` in a browser from your local vault checkout. It displays the existing medium-resolution map with clickable point markers and distinct amber printed-label anchors, searchable names and linked Markdown note paths. Regenerate it after data changes:
-
-```sh
-python generate_overlay.py
-```
-
-This is a simple standalone validation view, not an Obsidian plugin. It does not modify existing maps, notes or plugin configuration. The backend data remains the source of truth; the overlay is a generated snapshot.
-
-## Markdown integration
-
-Features may have a vault-relative `note_path`. Neverwinter and Phandalin link to their existing notes. The validator can check actual linked files:
-
-```sh
-python validate.py --vault-root ../../..
-```
-
-A future Obsidian plugin can create Markdown notes, organize custom towns and environment information, link notes to features, and maintain backend records without manual JSON editing. No plugin is implemented here.
-
-## Rebuild and tests
+The normal rebuild uses cached observations and requires only Python's standard library. Read image tiles at discovery time only; overlapping native pixel crops share at least **450 pixels**. All tile bounds and raw observations are in `observations/full-map/`. Keep label anchors separate from physical symbols. Future extraction workers can operate on independent batches and merge the cache without rereading the whole image.
 
 ```sh
 python import_observations.py
-python validate.py
+python build_graph.py
 python generate_overlay.py
+python validate.py --vault-root ../../..
 python -m unittest discover -p 'test_*.py'
 ```
 
-The importer merges cached approximate named-feature observations, preserves existing vault markers, refines matching points using medium-resolution observations, and withholds conflicting placements. The generic `tile_pipeline.py` tool plans overlapping crop coordinates and conservatively merges sample observations. It flags ambiguous cross-tile line endpoints rather than automatically joining them; it does not interpret images or supply an official road network.
+Optional: `python terrain_grid.py` regenerates the cached semantic grid from the verified original map using Pillow and NumPy. `python render_preview.py /path/to/preview.png` renders a static verification view (Pillow required). Avoid saving a second copy of the map artwork inside the repository.
 
-The reference index is suitable for querying approximate known locations. It does not reproduce the official map artwork, exact terrain geometry, or an existing game level.
+## Coordinate frame and existing notes
+
+The existing Obsidian Leaflet note is `DND/World/Sword-Coast/Sword Coast.md`. The reference frame uses lower-left origin, +x right and +y up. Native raster observations use top-left origin and are transformed consistently. The 500-mile printed scale bar measures roughly 1815.5 native pixels, corresponding to 443.223 m/reference unit (estimated practical scale uncertainty ±4 m/unit). Cartographic accuracy beyond the printed bar is not independently established.
+
+Neverwinter and Phandalin retain the original vault coordinates and link to their existing notes. Neverwinter's mapped symbol agrees closely; Phandalin was not found as a matching printed symbol and remains an authored pin. The campaign's custom town and existing Obsidian notes/plugin configuration are untouched. Optional `note_path` fields link additional world notes without storing the note body in the graph.

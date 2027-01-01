@@ -50,40 +50,40 @@
       "id": "reference-northwest",
       "path": "regions/reference-northwest.json",
       "bbox": [
-        3541.667,
-        3930.528,
-        6080.333,
-        6081.408
+        3544,
+        3928,
+        6080.0,
+        6080
       ]
     },
     {
       "id": "reference-northwest-islands",
       "path": "regions/reference-northwest-islands.json",
       "bbox": [
-        1124.833,
-        4137.398,
-        2762.5,
-        6138.085
+        1122,
+        4139,
+        2763,
+        6136
       ]
     },
     {
       "id": "reference-east",
       "path": "regions/reference-east.json",
       "bbox": [
-        5190.667,
-        1839.158,
-        9350.0,
-        6143.753
+        5190.0,
+        1837.0,
+        9351.0,
+        6144
       ]
     },
     {
       "id": "reference-southwest",
       "path": "regions/reference-southwest.json",
       "bbox": [
-        2779.5,
-        2046.028,
-        3674.833,
-        2890.511
+        2779,
+        2045.0,
+        3672.0,
+        2889.0
       ]
     },
     {
@@ -91,9 +91,9 @@
       "path": "regions/reference-west-medium-additions.json",
       "bbox": [
         5078.0,
-        3218.0,
+        3220.0,
         5078.0,
-        3218.0
+        3220.0
       ]
     },
     {
@@ -105,6 +105,19 @@
       "id": "reference-sw-medium-additions",
       "path": "regions/reference-sw-medium-additions.json",
       "bbox": null
+    },
+    {
+      "id": "reference-full-map",
+      "path": "regions/reference-full-map.json",
+      "bbox": [
+        0,
+        0,
+        10200,
+        6600
+      ]
     }
-  ]
+  ],
+  "knowledge_graph_path": "knowledge-graph.json",
+  "terrain_grid_path": "observations/full-map/terrain-grid.json",
+  "coverage_report_path": "observations/full-map/reconciliation.json"
 }

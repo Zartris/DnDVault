@@ -113,7 +113,7 @@
         "type": "Point",
         "coordinates": [
           5078.0,
-          3218.0
+          3220.0
         ]
       },
       "geometry_accuracy": "approximate",
@@ -123,7 +123,7 @@
           "vault-medium-map"
         ],
         "confidence": null,
-        "locator": "observations/west-medium-additions.json#/observations/6; medium-resolution pixel anchor [5078, 3382]; observation confidence high; visual marker estimate"
+        "locator": "observations/west-medium-additions.json#/observations/6; medium-resolution pixel anchor [5078, 3382]; observation confidence high; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-north-east.json#r001c002/observations/14, observations/full-map/batch-south-east.json#r002c002/observations/0"
       }
     },
     {

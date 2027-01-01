@@ -1,0 +1,1237 @@
+{
+  "tiles": [
+    {
+      "tile_id": "r002c002",
+      "reviewed": true,
+      "unresolved": [
+        "Forest of Wyrms, Najara, Elturgard, Trielta Hills clipped on right; full records on overlapping neighboring tile(s). Label ending Castle clipped at top; full label on north tile.",
+        "The Nelanther clipped at bottom; full record in r003c002."
+      ],
+      "observations": [
+        {
+          "name": "Warlock's Crypt",
+          "kind": "ruin",
+          "anchor": "point",
+          "xy": [
+            1178,
+            80
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Mintarn",
+          "kind": "island",
+          "anchor": "label",
+          "xy": [
+            341,
+            197
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Sword Coast",
+          "kind": "coastal-region",
+          "anchor": "label",
+          "xy": [
+            803,
+            370
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Winding Water",
+          "kind": "river",
+          "anchor": "label",
+          "xy": [
+            1213,
+            278
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "The Trollclaws",
+          "kind": "hill-region",
+          "anchor": "label",
+          "xy": [
+            1625,
+            270
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Trollclaw Ford",
+          "kind": "ford",
+          "anchor": "point",
+          "xy": [
+            1636,
+            340
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Boareskyr Bridge",
+          "kind": "bridge",
+          "anchor": "point",
+          "xy": [
+            2011,
+            281
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "The Fields of the Dead",
+          "kind": "region",
+          "anchor": "label",
+          "xy": [
+            1760,
+            586
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Trade Way",
+          "kind": "road",
+          "anchor": "label",
+          "xy": [
+            2255,
+            563
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Sea of Swords",
+          "kind": "water-body",
+          "anchor": "label",
+          "xy": [
+            655,
+            788
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "River Chionthar",
+          "kind": "river",
+          "anchor": "label",
+          "xy": [
+            1760,
+            806
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Baldur’s Gate",
+          "kind": "settlement",
+          "anchor": "point",
+          "xy": [
+            1450,
+            969
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Elturel",
+          "kind": "settlement",
+          "anchor": "point",
+          "xy": [
+            2169,
+            814
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Fort Morninglord",
+          "kind": "fort",
+          "anchor": "point",
+          "xy": [
+            2058,
+            867
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Coast Way",
+          "kind": "road",
+          "anchor": "label",
+          "xy": [
+            1485,
+            1114
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "The Cloakwood",
+          "kind": "forest",
+          "anchor": "label",
+          "xy": [
+            1337,
+            1146
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Wood of Sharp Teeth",
+          "kind": "forest",
+          "anchor": "label",
+          "xy": [
+            2014,
+            1204
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Candlekeep",
+          "kind": "named-site",
+          "anchor": "point",
+          "xy": [
+            1290,
+            1463
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "The Cloud Peaks",
+          "kind": "mountain-range",
+          "anchor": "label",
+          "xy": [
+            1620,
+            1935
+          ],
+          "confidence": "high"
+        }
+      ],
+      "relations": [
+        {
+          "name": "Winding Water",
+          "to": "Boareskyr Bridge",
+          "evidence": "Both adjacent to connected Winding Water river symbol.",
+          "from": "Trollclaw Ford"
+        },
+        {
+          "name": "River Chionthar",
+          "to": "Elturel",
+          "evidence": "Both marked beside uninterrupted labeled river; Fort Morninglord is near its southern bank.",
+          "from": "Baldur’s Gate"
+        },
+        {
+          "name": "Coast Way",
+          "to": "Candlekeep",
+          "evidence": "Labeled dotted road departs Baldur’s Gate and passes east of Candlekeep (not connected directly to site marker).",
+          "from": "Baldur’s Gate"
+        }
+      ]
+    },
+    {
+      "tile_id": "r002c003",
+      "reviewed": true,
+      "unresolved": [
+        "Sunset Mountains also printed over southern section at [1276,1121]; same feature label repeated rather than another identity.",
+        "Clipped Ss'thar'tiss'ssun appears at top; full label on north tile.",
+        "Cormyr, Desertsmouth Mountains, Fields of the Dead and Wood of Sharp Teeth clipped at edges; full records in neighboring tiles."
+      ],
+      "observations": [
+        {
+          "name": "Najara",
+          "kind": "region",
+          "anchor": "label",
+          "xy": [
+            464,
+            20
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Forest of Wyrms",
+          "kind": "forest",
+          "anchor": "label",
+          "xy": [
+            361,
+            235
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Boareskyr Bridge",
+          "kind": "bridge",
+          "anchor": "point",
+          "xy": [
+            60,
+            281
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Northdark Wood",
+          "kind": "forest",
+          "anchor": "label",
+          "xy": [
+            797,
+            412
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Trielta Hills",
+          "kind": "hill-region",
+          "anchor": "label",
+          "xy": [
+            530,
+            478
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Hardbuckler",
+          "kind": "settlement",
+          "anchor": "point",
+          "xy": [
+            698,
+            522
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Trade Way",
+          "kind": "road",
+          "anchor": "label",
+          "xy": [
+            302,
+            563
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Triel",
+          "kind": "settlement",
+          "anchor": "point",
+          "xy": [
+            463,
+            758
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Elturel",
+          "kind": "settlement",
+          "anchor": "point",
+          "xy": [
+            219,
+            813
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Fort Morninglord",
+          "kind": "fort",
+          "anchor": "point",
+          "xy": [
+            107,
+            866
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Scornubel",
+          "kind": "settlement",
+          "anchor": "point",
+          "xy": [
+            635,
+            882
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Elturgard",
+          "kind": "region",
+          "anchor": "label",
+          "xy": [
+            375,
+            976
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "The Reaching Woods",
+          "kind": "forest",
+          "anchor": "label",
+          "xy": [
+            770,
+            760
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Sunset Mountains",
+          "kind": "mountain-range",
+          "anchor": "label",
+          "xy": [
+            1340,
+            599
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Darkhold",
+          "kind": "named-site",
+          "anchor": "point",
+          "xy": [
+            1134,
+            749
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "The Far Hills",
+          "kind": "hill-region",
+          "anchor": "label",
+          "xy": [
+            1118,
+            840
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "The High Moors",
+          "kind": "moor",
+          "anchor": "label",
+          "xy": [
+            2067,
+            505
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "The Storm Horns",
+          "kind": "mountain-range",
+          "anchor": "label",
+          "xy": [
+            1784,
+            728
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Arabel",
+          "kind": "settlement",
+          "anchor": "label",
+          "xy": [
+            2288,
+            745
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Marsember",
+          "kind": "settlement",
+          "anchor": "label",
+          "xy": [
+            2000,
+            1158
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Berdusk",
+          "kind": "settlement",
+          "anchor": "point",
+          "xy": [
+            666,
+            1248
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Iriaebor",
+          "kind": "settlement",
+          "anchor": "label",
+          "xy": [
+            1060,
+            1361
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "River Chionthar",
+          "kind": "river",
+          "anchor": "label",
+          "xy": [
+            908,
+            1445
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Easting",
+          "kind": "settlement",
+          "anchor": "label",
+          "xy": [
+            1222,
+            1473
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Proskur",
+          "kind": "settlement",
+          "anchor": "label",
+          "xy": [
+            1683,
+            1297
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Lake of Dragons",
+          "kind": "water-body",
+          "anchor": "label",
+          "xy": [
+            2043,
+            1294
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Elversult",
+          "kind": "settlement",
+          "anchor": "label",
+          "xy": [
+            1872,
+            1533
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Priapurl",
+          "kind": "settlement",
+          "anchor": "label",
+          "xy": [
+            1558,
+            1576
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "The Green Fields",
+          "kind": "plain",
+          "anchor": "label",
+          "xy": [
+            601,
+            1647
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Troll Mountains",
+          "kind": "mountain-range",
+          "anchor": "label",
+          "xy": [
+            1104,
+            1830
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "The Snakewood",
+          "kind": "forest",
+          "anchor": "label",
+          "xy": [
+            669,
+            1961
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "The Giant’s Plain",
+          "kind": "plain",
+          "anchor": "label",
+          "xy": [
+            1643,
+            1940
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Giant’s Run Mountains",
+          "kind": "mountain-range",
+          "anchor": "label",
+          "xy": [
+            2096,
+            1852
+          ],
+          "confidence": "high"
+        }
+      ],
+      "relations": [
+        {
+          "name": "Trade Way",
+          "to": "Scornubel",
+          "evidence": "Dotted labeled route directly passes both point markers.",
+          "from": "Triel"
+        },
+        {
+          "name": "River Chionthar",
+          "to": "Scornubel",
+          "evidence": "Connected river along both marked locations.",
+          "from": "Elturel"
+        },
+        {
+          "name": "River Chionthar",
+          "to": "Berdusk",
+          "evidence": "Connected southern branch along marked sites.",
+          "from": "Scornubel"
+        },
+        {
+          "name": "River Chionthar",
+          "to": "Iriaebor",
+          "evidence": "Connected river continues east beneath Iriaebor label; no point symbol at Iriaebor.",
+          "from": "Berdusk"
+        }
+      ]
+    },
+    {
+      "tile_id": "r002c004",
+      "reviewed": true,
+      "unresolved": [
+        "Marsember, Lake of Dragons, The Storm Horns clipped at left; full records in neighboring tile(s).",
+        "No labels on several road segments and rivers; no names inferred."
+      ],
+      "observations": [
+        {
+          "name": "Desertsmouth Mountains",
+          "kind": "mountain-range",
+          "anchor": "label",
+          "xy": [
+            526,
+            150
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Spiderhaunt Woods",
+          "kind": "forest",
+          "anchor": "label",
+          "xy": [
+            765,
+            94
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Myth Drannor",
+          "kind": "ruin",
+          "anchor": "point",
+          "xy": [
+            1552,
+            31
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Cormanthor",
+          "kind": "forest",
+          "anchor": "label",
+          "xy": [
+            1728,
+            180
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "The Dalelands",
+          "kind": "region",
+          "anchor": "label",
+          "xy": [
+            1219,
+            431
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "The High Moors",
+          "kind": "moor",
+          "anchor": "label",
+          "xy": [
+            117,
+            505
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Arabel",
+          "kind": "settlement",
+          "anchor": "label",
+          "xy": [
+            338,
+            745
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Hullack Forest",
+          "kind": "forest",
+          "anchor": "label",
+          "xy": [
+            607,
+            755
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Thunder Peaks",
+          "kind": "mountain-range",
+          "anchor": "label",
+          "xy": [
+            935,
+            808
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Archwood",
+          "kind": "forest",
+          "anchor": "label",
+          "xy": [
+            1291,
+            769
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Ordulin",
+          "kind": "settlement",
+          "anchor": "label",
+          "xy": [
+            1730,
+            755
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Yhaunn",
+          "kind": "settlement",
+          "anchor": "label",
+          "xy": [
+            1940,
+            800
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Cormyr",
+          "kind": "region",
+          "anchor": "label",
+          "xy": [
+            439,
+            979
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Sembia",
+          "kind": "region",
+          "anchor": "label",
+          "xy": [
+            1588,
+            915
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Mulhessen",
+          "kind": "settlement",
+          "anchor": "label",
+          "xy": [
+            1227,
+            1092
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Selgaunt",
+          "kind": "settlement",
+          "anchor": "label",
+          "xy": [
+            1568,
+            1173
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Saerloon",
+          "kind": "settlement",
+          "anchor": "label",
+          "xy": [
+            1377,
+            1271
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Westgate",
+          "kind": "settlement",
+          "anchor": "label",
+          "xy": [
+            783,
+            1401
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Sea of Fallen Stars",
+          "kind": "water-body",
+          "anchor": "label",
+          "xy": [
+            1967,
+            1308
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Giant’s Run Mountains",
+          "kind": "mountain-range",
+          "anchor": "label",
+          "xy": [
+            149,
+            1852
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Gulthmere",
+          "kind": "forest",
+          "anchor": "label",
+          "xy": [
+            993,
+            1906
+          ],
+          "confidence": "high"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "tile_id": "r003c002",
+      "reviewed": true,
+      "unresolved": [
+        "Forest of Tethir clipped to right; full record in r003c003.",
+        "Wood of Sharp Teeth cropped at top; full record in r002c002.",
+        "Dotted road through Amn and many rivers are unlabeled; no names inferred."
+      ],
+      "observations": [
+        {
+          "name": "Candlekeep",
+          "kind": "named-site",
+          "anchor": "point",
+          "xy": [
+            1290,
+            263
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "The Cloud Peaks",
+          "kind": "mountain-range",
+          "anchor": "label",
+          "xy": [
+            1620,
+            735
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "The Nelanther",
+          "kind": "archipelago",
+          "anchor": "label",
+          "xy": [
+            550,
+            922
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Amn",
+          "kind": "region",
+          "anchor": "label",
+          "xy": [
+            2212,
+            1040
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "The Small Teeth",
+          "kind": "mountain-range",
+          "anchor": "label",
+          "xy": [
+            1586,
+            1241
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Murann",
+          "kind": "settlement",
+          "anchor": "label",
+          "xy": [
+            1575,
+            1388
+          ],
+          "confidence": "high"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "tile_id": "r003c003",
+      "reviewed": true,
+      "unresolved": [
+        "The Shining Plains clipped at right; full record in r003c004.",
+        "Wood of Sharp Teeth clipped upper-left; full record r002c002.",
+        "Unnamed rivers and roads intentionally not given inferred names."
+      ],
+      "observations": [
+        {
+          "name": "Berdusk",
+          "kind": "settlement",
+          "anchor": "point",
+          "xy": [
+            666,
+            48
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Iriaebor",
+          "kind": "settlement",
+          "anchor": "label",
+          "xy": [
+            1060,
+            161
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Proskur",
+          "kind": "settlement",
+          "anchor": "label",
+          "xy": [
+            1683,
+            97
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Lake of Dragons",
+          "kind": "water-body",
+          "anchor": "label",
+          "xy": [
+            2043,
+            94
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "River Chionthar",
+          "kind": "river",
+          "anchor": "label",
+          "xy": [
+            909,
+            245
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Easting",
+          "kind": "settlement",
+          "anchor": "label",
+          "xy": [
+            1222,
+            273
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Priapurl",
+          "kind": "settlement",
+          "anchor": "label",
+          "xy": [
+            1558,
+            376
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Elversult",
+          "kind": "settlement",
+          "anchor": "label",
+          "xy": [
+            1872,
+            333
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "The Green Fields",
+          "kind": "plain",
+          "anchor": "label",
+          "xy": [
+            600,
+            447
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Troll Mountains",
+          "kind": "mountain-range",
+          "anchor": "label",
+          "xy": [
+            1104,
+            630
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "The Snakewood",
+          "kind": "forest",
+          "anchor": "label",
+          "xy": [
+            669,
+            761
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "The Giant’s Plain",
+          "kind": "plain",
+          "anchor": "label",
+          "xy": [
+            1643,
+            740
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Giant’s Run Mountains",
+          "kind": "mountain-range",
+          "anchor": "label",
+          "xy": [
+            2096,
+            652
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Amn",
+          "kind": "region",
+          "anchor": "label",
+          "xy": [
+            262,
+            1040
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Shilmista Forest",
+          "kind": "forest",
+          "anchor": "label",
+          "xy": [
+            1480,
+            1215
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Snowflake Mountains",
+          "kind": "mountain-range",
+          "anchor": "label",
+          "xy": [
+            1750,
+            1345
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Tejarn Hills",
+          "kind": "hill-region",
+          "anchor": "label",
+          "xy": [
+            660,
+            1396
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Riatavin",
+          "kind": "settlement",
+          "anchor": "label",
+          "xy": [
+            1194,
+            1560
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Forest of Tethir",
+          "kind": "forest",
+          "anchor": "label",
+          "xy": [
+            303,
+            1705
+          ],
+          "confidence": "high"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "tile_id": "r003c004",
+      "reviewed": true,
+      "unresolved": [
+        "Lake of Dragons clipped at left; full record r003c003.",
+        "Unnamed rivers, lakes and roads intentionally not given inferred names."
+      ],
+      "observations": [
+        {
+          "name": "Saerloon",
+          "kind": "settlement",
+          "anchor": "label",
+          "xy": [
+            1377,
+            71
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Sea of Fallen Stars",
+          "kind": "water-body",
+          "anchor": "label",
+          "xy": [
+            1967,
+            108
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Westgate",
+          "kind": "settlement",
+          "anchor": "label",
+          "xy": [
+            783,
+            201
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Giant’s Run Mountains",
+          "kind": "mountain-range",
+          "anchor": "label",
+          "xy": [
+            149,
+            652
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Gulthmere",
+          "kind": "forest",
+          "anchor": "label",
+          "xy": [
+            993,
+            706
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Orsraun Mountains",
+          "kind": "mountain-range",
+          "anchor": "label",
+          "xy": [
+            1324,
+            1186
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Turmish",
+          "kind": "region",
+          "anchor": "label",
+          "xy": [
+            2037,
+            1165
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "The Flooded Forest",
+          "kind": "forest",
+          "anchor": "label",
+          "xy": [
+            857,
+            1293
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "The Shining Plains",
+          "kind": "plain",
+          "anchor": "label",
+          "xy": [
+            330,
+            1490
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Ormath",
+          "kind": "settlement",
+          "anchor": "label",
+          "xy": [
+            651,
+            1584
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "The Aphrunn Mountains",
+          "kind": "mountain-range",
+          "anchor": "label",
+          "xy": [
+            2037,
+            1538
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Hlondeth",
+          "kind": "settlement",
+          "anchor": "label",
+          "xy": [
+            1556,
+            1693
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Deepwing Mountains",
+          "kind": "mountain-range",
+          "anchor": "label",
+          "xy": [
+            1006,
+            1817
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "The Vilhon Reach",
+          "kind": "water-body",
+          "anchor": "label",
+          "xy": [
+            1881,
+            1812
+          ],
+          "confidence": "high"
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

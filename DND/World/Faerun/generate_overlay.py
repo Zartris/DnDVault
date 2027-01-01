@@ -1,58 +1,55 @@
-"""Generate an original clickable validation view over the existing local vault image."""
+"""Generate a standalone validation view over the existing local vault image."""
 import json
-from pathlib import Path
 from query import ROOT, search
+from import_observations import read
 
-TEMPLATE="""<!doctype html>
+TEMPLATE='''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Faerûn reference validation</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#182023;color:#e8eeee;font:14px system-ui,sans-serif}
-header{padding:14px 18px;display:flex;flex-wrap:wrap;align-items:center;gap:12px;border-bottom:1px solid #495356}h1{font-size:20px;margin:0}input,button,select{font:inherit}
-input[type=search]{background:#263033;border:1px solid #59686b;color:#e8eeee;padding:8px;border-radius:6px;min-width:200px}label{display:flex;gap:6px;align-items:center}
-main{display:grid;grid-template-columns:minmax(0,1fr) 310px;height:calc(100vh - 76px)}#viewport{overflow:auto;background:#111719}#map{position:relative;width:1200px;max-width:none;line-height:0}#map img{display:block;width:100%;height:auto}
-.pin{position:absolute;transform:translate(-50%,-50%);width:12px;height:12px;padding:0;border:2px solid #12231f;border-radius:50%;background:#34f0b0;box-shadow:0 0 0 1px #fff;cursor:pointer}
-.pin.label{background:transparent;border:2px solid #ffbd51;box-shadow:0 0 0 1px #211100;width:13px;height:13px;border-radius:2px}
-.pin:hover,.pin:focus,.pin.selected{outline:2px solid white;z-index:2;scale:1.35}.pin[hidden]{display:none}
-aside{padding:16px;overflow:auto;background:#263033;border-left:1px solid #536064;line-height:1.45}aside h2{margin:0 0 8px;font-size:20px}aside small{color:#c0cccc}aside a{color:#80e7c6;overflow-wrap:anywhere}#list{margin-top:16px;border-top:1px solid #59686b;padding-top:8px}
-#list button{display:block;text-align:left;width:100%;color:#e8eeee;background:none;border:0;border-bottom:1px solid #405052;padding:7px;cursor:pointer}#list button:hover{background:#37464a}.legend{color:#e0e6e5;font-size:12px}
+*{box-sizing:border-box}body{margin:0;background:#161d20;color:#e8eeee;font:14px system-ui,sans-serif}header{padding:12px 16px;display:grid;gap:8px;border-bottom:1px solid #495356}h1{font-size:20px;margin:0}input,button,select{font:inherit}.controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap}input[type=search]{background:#263033;border:1px solid #59686b;color:#e8eeee;padding:8px;border-radius:6px;min-width:190px}label{display:flex;gap:6px;align-items:center}main{display:grid;grid-template-columns:minmax(0,1fr) 320px;height:calc(100vh - 110px)}#viewport{overflow:auto;background:#111719}#map{position:relative;width:1800px;max-width:none;line-height:0}#map img{display:block;width:100%;height:auto}.layer{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.layer[hidden]{display:none}.road{stroke:#f45b39;stroke-width:3px;vector-effect:non-scaling-stroke;fill:none;stroke-linecap:round;stroke-linejoin:round;pointer-events:stroke;cursor:pointer}.road:hover{stroke:#f9d94c;stroke-width:5px}.river{stroke:#20c6fc;stroke-width:3px;vector-effect:non-scaling-stroke;fill:none;stroke-linecap:round;stroke-linejoin:round;pointer-events:stroke;cursor:pointer}.area{stroke:#f1d45b;stroke-width:1.5px;vector-effect:non-scaling-stroke;fill:#d7ad2a;fill-opacity:.09;stroke-dasharray:6 3;pointer-events:stroke;cursor:pointer}.river:hover,.area:hover{stroke:white;stroke-width:3px}.junction{fill:#fff4ab;stroke:#542316;stroke-width:1px;vector-effect:non-scaling-stroke}.tile{fill:none;stroke:#cb71fb;stroke-width:1.5px;vector-effect:non-scaling-stroke;stroke-dasharray:6 4}.cell{pointer-events:all;cursor:crosshair}.cell:hover{stroke:white;stroke-width:1;vector-effect:non-scaling-stroke}.pin{position:absolute;transform:translate(-50%,-50%);width:10px;height:10px;padding:0;border:1.5px solid #12231f;border-radius:50%;background:#34f0b0;box-shadow:0 0 0 1px #fff;cursor:pointer}.pin.vault{background:#a992fa;border-radius:2px}.pin.label{background:transparent;border:2px solid #ffbd51;box-shadow:0 0 0 1px #211100;width:12px;height:12px;border-radius:2px}.pin:hover,.pin:focus,.pin.selected{outline:2px solid white;z-index:2;scale:1.35}.pin[hidden]{display:none}aside{padding:16px;overflow:auto;background:#263033;border-left:1px solid #536064;line-height:1.45}aside h2{margin:0 0 8px;font-size:20px}aside small{color:#c0cccc}aside a{color:#80e7c6;overflow-wrap:anywhere}#list{margin-top:16px;border-top:1px solid #59686b;padding-top:8px}#list button{display:block;text-align:left;width:100%;color:#e8eeee;background:none;border:0;border-bottom:1px solid #405052;padding:7px;cursor:pointer}#list button:hover{background:#37464a}.legend{color:#e0e6e5;font-size:12px}#status{color:#b4d8c6}#terrain-legend{font-size:12px;display:flex;gap:8px;flex-wrap:wrap;line-height:1.5}#terrain-legend[hidden]{display:none}.swatch{display:inline-block;width:10px;height:10px;border:1px solid #ddd;margin-right:3px}.details-rel{padding:5px;border-top:1px solid #657579;color:#c7e1d3;cursor:pointer;background:none;text-align:left;border-left:0;border-right:0;border-bottom:0;width:100%}
 @media(max-width:700px){main{grid-template-columns:1fr;grid-template-rows:minmax(300px,65vh) auto;height:auto}aside{border-left:0;border-top:1px solid #536064}header{padding:10px}#map{width:1000px}}
 </style></head>
-<body><header><h1>Faerûn reference validation</h1><input id="search" type="search" placeholder="Find a location…" aria-label="Find a location">
-<label><input id="labels" type="checkbox" checked>Label-only anchors</label>
-<label>Zoom <input id="zoom" type="range" min="700" max="10200" step="100" value="1800"></label>
-<span id="count" class="legend"></span><span class="legend">● approximate point · □ printed label, not a location</span></header>
-<main><div id="viewport"><div id="map"><img src="../../images/Maps/Sword-Coast-Map_MedRes-min.jpg" alt="Existing vault reference map"></div></div>
-<aside><h2 id="name">Select a marker</h2><p id="details">This is an incomplete reference index. Coordinates and categories are approximate; label-only positions are not settlement or terrain geometry.</p><div id="list"></div></aside></main>
-<script id="data" type="application/json">__DATA__</script>
+<body><header><div class="controls"><h1>Faerûn geographic knowledge graph</h1><span id="status" class="legend"></span></div><div class="controls"><input id="search" type="search" placeholder="Find a location…" aria-label="Find a location"><label><input id="points" type="checkbox" checked>Points</label><label><input id="labels" type="checkbox" checked>Label anchors</label><label><input id="roads" type="checkbox" checked>Road corridors</label><label><input id="rivers" type="checkbox" checked>River traces</label><label><input id="areas" type="checkbox">Area envelopes</label><label><input id="terrain" type="checkbox">Terrain evidence</label><label><input id="tiles" type="checkbox">Tile coverage</label><label>Zoom <input id="zoom" type="range" min="700" max="10200" step="100" value="1800"></label><span id="count" class="legend"></span></div><div id="terrain-legend" hidden></div></header>
+<main><div id="viewport"><div id="map"><img id="base" src="../../images/Maps/Sword-Coast-Map_MedRes-min.jpg" alt="Existing vault reference map"><svg id="terrainlayer" class="layer" viewBox="0 0 10200 6600" hidden></svg><svg id="tilelayer" class="layer" viewBox="0 0 10200 6600" hidden></svg><svg id="arealayer" class="layer" viewBox="0 0 10200 6600" hidden></svg><svg id="riverlayer" class="layer" viewBox="0 0 10200 6600"></svg><svg id="roadlayer" class="layer" viewBox="0 0 10200 6600"></svg></div></div>
+<aside><h2 id="name">Select a feature</h2><p id="details">Full-frame tile review, not proof of complete geographic accuracy. Green dots are observed physical locations; purple squares are existing vault pins; amber boxes are printed labels, not physical coordinates. Orange lines are schematic road corridors; blue lines are partial river traces; dashed gold rectangles are rough envelopes, not boundaries.</p><div id="list"></div></aside></main>
+<script type="application/json" id="data">__DATA__</script>
 <script>
-const data=JSON.parse(document.getElementById('data').textContent); const frame=data.coordinate_system; const features=data.results;
-const map=document.getElementById('map'), viewport=document.getElementById('viewport'), list=document.getElementById('list'), search=document.getElementById('search'), labels=document.getElementById('labels');
-const nodes=new Map();
+const data=JSON.parse(document.getElementById('data').textContent), frame=data.coordinate_system, features=data.results, graph=data.graph, terrain=data.terrain, review=data.review;
+const map=document.getElementById('map'), viewport=document.getElementById('viewport'), list=document.getElementById('list'), search=document.getElementById('search'), labels=document.getElementById('labels'), points=document.getElementById('points'), details=document.getElementById('details'), nodes=new Map(), byId=new Map(features.map(f=>[f.id,f]));
+const NS='http://www.w3.org/2000/svg',colors={W:'#1689e5',F:'#13d26a',G:'#c0e773',T:'#edae4d',I:'#eef9ff',R:'#675be5',M:'#bcb3a5'};
+function makeSVG(tag,attrs){const n=document.createElementNS(NS,tag);for(const [k,v] of Object.entries(attrs))n.setAttribute(k,v);return n}
 function location(f){return f.geometry?.type==='Point'?f.geometry.coordinates:f.label_anchor||null}
 function labelOnly(f){return !f.geometry&&!!f.label_anchor}
-function show(f, recenter=false){
-  document.getElementById('name').textContent=f.name;
-  const details=document.getElementById('details');details.replaceChildren();
-  const add=(text)=>{const p=document.createElement('p');p.textContent=text;details.appendChild(p)};
-  add(f.category+' · '+(labelOnly(f)?'Printed label only; do not use as a settlement location':'Approximate reference point'));
-  const p=location(f);if(p)add('Reference coordinates: '+p.map(v=>v.toFixed(1)).join(', '));
-  add(f.provenance.locator||'Source: '+f.provenance.source_ids.join(', '));
-  if(f.note_path){const a=document.createElement('a');a.textContent='Open note: '+f.note_path;a.href='../../../'+f.note_path.split('/').map(encodeURIComponent).join('/');details.appendChild(a)}
-  for(const n of nodes.values())n.classList.remove('selected');nodes.get(f.id)?.classList.add('selected');
-  if(recenter&&p){viewport.scrollLeft=p[0]/frame.width*map.clientWidth-viewport.clientWidth/2;viewport.scrollTop=(1-p[1]/frame.height)*map.clientHeight-viewport.clientHeight/2;}
-}
-for(const f of features){const p=location(f);if(!p)continue;const n=document.createElement('button');n.className='pin'+(labelOnly(f)?' label':'');n.title=f.name;n.setAttribute('aria-label',f.name);n.style.left=(100*p[0]/frame.width)+'%';n.style.top=(100*(1-p[1]/frame.height))+'%';n.onclick=()=>show(f);map.appendChild(n);nodes.set(f.id,n)}
-function filter(){let q=search.value.toLowerCase();let visible=0;list.replaceChildren();for(const f of features){const ok=(!q||[f.name,f.id,f.category].some(x=>x.toLowerCase().includes(q)))&&(labels.checked||!labelOnly(f));const n=nodes.get(f.id);if(n)n.hidden=!ok;if(!ok)continue;visible++;const b=document.createElement('button');b.textContent=f.name+' · '+f.category+(labelOnly(f)?' (label only)':'');b.onclick=()=>show(f,true);list.appendChild(b)}
-document.getElementById('count').textContent=visible+' of '+features.length+' records · incomplete dataset'}
-search.oninput=filter;labels.onchange=filter;document.getElementById('zoom').oninput=e=>{map.style.width=e.target.value+'px'};map.style.width=document.getElementById('zoom').value+'px';filter();
-</script></body></html>"""
+function reset(name){document.getElementById('name').textContent=name;details.replaceChildren();for(const n of nodes.values())n.classList.remove('selected')}
+function add(text){const p=document.createElement('p');p.textContent=text;details.appendChild(p)}
+function show(f,recenter=false){reset(f.name);add(f.category+' · '+(labelOnly(f)?'Printed label only; not a physical position':f.provenance.source_ids.includes('vault-leaflet-markers')?'Existing vault pin (not moved)':'Approximate reference point'));const p=location(f);if(p)add('Reference coordinates: '+p.map(v=>v.toFixed(1)).join(', '));add(f.provenance.locator||'Source: '+f.provenance.source_ids.join(', '));if(f.note_path){const a=document.createElement('a');a.textContent='Open note: '+f.note_path;a.href='../../../'+f.note_path.split('/').map(encodeURIComponent).join('/');details.appendChild(a)}
+const obs=graph.geometry_observations.filter(o=>o.feature_id===f.id);for(const o of obs){add((o.purpose.includes('river')?'Partial river trace: ':'Approximate envelope: ')+o.note)}
+const es=graph.edges.filter(e=>e.source===f.id||e.target===f.id||e.via===f.id);if(es.length){add(es.length+' graph connections (observed or calculated, not verified travel):');for(const e of es){const other=e.source===f.id?e.target:e.source,b=document.createElement('button');b.className='details-rel';b.textContent=e.type.replaceAll('-',' ')+' · '+(byId.get(other)?.name||other.replaceAll('-',' '));b.onclick=()=>{if(byId.has(other))show(byId.get(other),true);else if(e.geometry)showRoad(e);};details.appendChild(b)}}
+nodes.get(f.id)?.classList.add('selected');if(recenter&&p){viewport.scrollLeft=p[0]/frame.width*map.clientWidth-viewport.clientWidth/2;viewport.scrollTop=(1-p[1]/frame.height)*map.clientHeight-viewport.clientHeight/2}}
+function showObserved(o){reset(o.name);add(o.purpose.replaceAll('-',' '));add(o.note);add('Source tiles: '+o.tile_ids.join(', '));add('Approximate; not a certified boundary or complete geographic course.')}
+function showRoad(e){reset(e.name);add('Observed schematic corridor estimate — not a verified travel route.');add(e.source+' → '+e.target);add('Approximate corridor length: '+e.distance_km_estimate+' km');add('Source: existing medium-resolution map, generalized visual centerline.');}
+function showCell(r,c,code){reset(terrain.legend[code]);add('Terrain sample '+r+', '+c+' · '+terrain.strength_legend[terrain.strength[r][c]]);add(terrain.classification);add('100 × 100 native map units; about 44 km across.');}
+for(const f of features){const p=location(f);if(!p)continue;const n=document.createElement('button');n.className='pin'+(labelOnly(f)?' label':f.provenance.source_ids.includes('vault-leaflet-markers')?' vault':'');n.title=f.name;n.setAttribute('aria-label',f.name);n.style.left=(100*p[0]/frame.width)+'%';n.style.top=(100*(1-p[1]/frame.height))+'%';n.onclick=()=>show(f);map.appendChild(n);nodes.set(f.id,n)}
+for(const e of graph.edges.filter(e=>e.type==='visible-road-corridor-estimate')){const n=makeSVG('polyline',{class:'road',points:e.geometry.coordinates.map(p=>p[0]+','+(frame.height-p[1])).join(' '),'data-road':e.id});n.onclick=()=>showRoad(e);document.getElementById('roadlayer').append(n)}
+for(const n of graph.nodes.filter(n=>n.kind==='approximate-road-junction')){const p=n.geometry.coordinates;document.getElementById('roadlayer').append(makeSVG('circle',{class:'junction',cx:p[0],cy:frame.height-p[1],r:12}))}
+for(const o of graph.geometry_observations){const river=o.geometry.type==='LineString',points=(river?o.geometry.coordinates:o.geometry.coordinates[0]).map(p=>p[0]+','+(frame.height-p[1])).join(' ');const n=makeSVG(river?'polyline':'polygon',{class:river?'river':'area',points,'data-geometry':o.id});n.onclick=()=>showObserved(o);document.getElementById(river?'riverlayer':'arealayer').append(n)}
+for(const t of review.tiles){const [l,top,r,b]=t.bounds_px;const n=makeSVG('rect',{class:'tile',x:l,y:top,width:r-l,height:b-top});document.getElementById('tilelayer').append(n);const txt=makeSVG('text',{x:l+20,y:top+50,fill:'#fff','font-size':50,stroke:'#59267b','stroke-width':3,'paint-order':'stroke'});txt.textContent=t.tile_id;document.getElementById('tilelayer').append(txt)}
+let builtTerrain=false;function buildTerrain(){if(builtTerrain)return;builtTerrain=true;const layer=document.getElementById('terrainlayer'),frag=document.createDocumentFragment(),s=terrain.cell_size_reference_units;terrain.cells.forEach((row,r)=>{[...row].forEach((code,c)=>{if(!colors[code])return;const rect=makeSVG('rect',{class:'cell',x:c*s,y:r*s,width:s,height:s,fill:colors[code],opacity:code==='M'?.18:.30});rect.onclick=()=>showCell(r,c,code);frag.append(rect)})});layer.append(frag);const legend=document.getElementById('terrain-legend');Object.entries(colors).forEach(([code,color])=>{const el=document.createElement('span'),sw=document.createElement('span');sw.className='swatch';sw.style.background=color;el.append(sw,terrain.legend[code]);legend.append(el)});}
+function filter(){let q=search.value.toLowerCase();let visible=0;list.replaceChildren();for(const f of features){const ok=(!q||[f.name,f.id,f.category].some(x=>x.toLowerCase().includes(q)))&&(labelOnly(f)?labels.checked:points.checked);const n=nodes.get(f.id);if(n)n.hidden=!ok;if(!ok)continue;visible++;const b=document.createElement('button');b.textContent=f.name+' · '+f.category+(labelOnly(f)?' (label only)':'');b.onclick=()=>show(f,true);list.appendChild(b)}document.getElementById('count').textContent=visible+' of '+features.length+' named features'}
+search.oninput=filter;labels.onchange=filter;points.onchange=filter;document.getElementById('roads').onchange=e=>document.getElementById('roadlayer').toggleAttribute('hidden',!e.target.checked);document.getElementById('rivers').onchange=e=>document.getElementById('riverlayer').toggleAttribute('hidden',!e.target.checked);document.getElementById('areas').onchange=e=>document.getElementById('arealayer').toggleAttribute('hidden',!e.target.checked);document.getElementById('tiles').onchange=e=>document.getElementById('tilelayer').toggleAttribute('hidden',!e.target.checked);document.getElementById('terrain').onchange=e=>{if(e.target.checked)buildTerrain();document.getElementById('terrainlayer').toggleAttribute('hidden',!e.target.checked);document.getElementById('terrain-legend').toggleAttribute('hidden',!e.target.checked)};
+const zoom=document.getElementById('zoom');zoom.oninput=e=>{const x=(viewport.scrollLeft+viewport.clientWidth/2)/map.clientWidth,y=(viewport.scrollTop+viewport.clientHeight/2)/map.clientHeight;map.style.width=e.target.value+'px';viewport.scrollLeft=x*map.clientWidth-viewport.clientWidth/2;viewport.scrollTop=y*map.clientHeight-viewport.clientHeight/2};map.style.width=zoom.value+'px';filter();document.getElementById('status').textContent=review.reviewed_count+'/'+review.tile_count+' tiles reviewed · '+graph.counts.road_corridors+' road corridors · '+graph.counts.river_traces+' river traces · '+graph.counts.area_envelopes+' area envelopes · terrain coverage sampled · geography not certified';
+</script></body></html>'''
+
+
 def generate(root=ROOT):
     data=search(root)
-    content=json.dumps(data,ensure_ascii=False).replace("<","\\u003c").replace(">","\\u003e").replace("&","\\u0026")
-    path=root/"overlay.html"
-    path.write_text(TEMPLATE.replace("__DATA__",content),encoding="utf-8")
-    return path
+    graph=read(root/'knowledge-graph.json');data['graph']=graph
+    data['terrain']=read(root/'observations/full-map/terrain-grid.json')
+    data['review']=read(root/'observations/full-map/reconciliation.json')
+    # Omit reconciliation internals from generated visual snapshot; raw tile data remains in repository.
+    data['review']={k:data['review'][k] for k in ('tiles','tile_count','reviewed_count')}
+    content=json.dumps(data,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c').replace('>','\\u003e').replace('&','\\u0026')
+    path=root/'overlay.html';path.write_text(TEMPLATE.replace('__DATA__',content),encoding='utf-8');return path
 
-if __name__ == "__main__":
-    print(generate())
+if __name__=='__main__':print(generate())

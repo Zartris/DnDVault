@@ -1,0 +1,740 @@
+{
+  "rivers": [
+    {
+      "name": "Winding Water",
+      "xy": [
+        [
+          4980,
+          3399
+        ],
+        [
+          5030,
+          3415
+        ],
+        [
+          5090,
+          3475
+        ],
+        [
+          5145,
+          3465
+        ],
+        [
+          5195,
+          3500
+        ],
+        [
+          5200,
+          3580
+        ],
+        [
+          5275,
+          3620
+        ],
+        [
+          5320,
+          3710
+        ],
+        [
+          5365,
+          3727
+        ],
+        [
+          5430,
+          3698
+        ],
+        [
+          5470,
+          3668
+        ],
+        [
+          5419,
+          3592
+        ],
+        [
+          5454,
+          3530
+        ],
+        [
+          5480,
+          3572
+        ],
+        [
+          5535,
+          3646
+        ],
+        [
+          5600,
+          3654
+        ],
+        [
+          5660,
+          3640
+        ],
+        [
+          5675,
+          3530
+        ],
+        [
+          5720,
+          3498
+        ],
+        [
+          5774,
+          3550
+        ],
+        [
+          5830,
+          3562
+        ],
+        [
+          5880,
+          3591
+        ],
+        [
+          5912,
+          3584
+        ]
+      ],
+      "tile_ids": [
+        "r002c002"
+      ],
+      "note": "Partial, generalized visible centerline from coast near Warlock’s Crypt through winding Trollclaws section to Boareskyr Bridge. Upstream beyond bridge not traced because branching and tile-edge ambiguity. Course beneath printed label approximate."
+    },
+    {
+      "name": "River Chionthar",
+      "xy": [
+        [
+          5224,
+          4268
+        ],
+        [
+          5296,
+          4290
+        ],
+        [
+          5351,
+          4259
+        ],
+        [
+          5410,
+          4260
+        ],
+        [
+          5490,
+          4220
+        ],
+        [
+          5527,
+          4176
+        ],
+        [
+          5590,
+          4185
+        ],
+        [
+          5650,
+          4165
+        ],
+        [
+          5677,
+          4115
+        ],
+        [
+          5750,
+          4092
+        ],
+        [
+          5798,
+          4120
+        ],
+        [
+          5843,
+          4144
+        ],
+        [
+          5890,
+          4130
+        ],
+        [
+          5950,
+          4149
+        ],
+        [
+          6025,
+          4152
+        ],
+        [
+          6068,
+          4130
+        ],
+        [
+          6100,
+          4160
+        ],
+        [
+          6173,
+          4168
+        ],
+        [
+          6247,
+          4180
+        ],
+        [
+          6355,
+          4172
+        ],
+        [
+          6438,
+          4185
+        ],
+        [
+          6485,
+          4194
+        ],
+        [
+          6524,
+          4225
+        ],
+        [
+          6516,
+          4279
+        ],
+        [
+          6545,
+          4340
+        ],
+        [
+          6597,
+          4355
+        ],
+        [
+          6568,
+          4430
+        ],
+        [
+          6521,
+          4470
+        ],
+        [
+          6493,
+          4525
+        ],
+        [
+          6522,
+          4560
+        ],
+        [
+          6561,
+          4580
+        ],
+        [
+          6578,
+          4620
+        ],
+        [
+          6621,
+          4622
+        ],
+        [
+          6659,
+          4680
+        ],
+        [
+          6663,
+          4711
+        ],
+        [
+          6711,
+          4739
+        ],
+        [
+          6779,
+          4740
+        ],
+        [
+          6833,
+          4719
+        ],
+        [
+          6898,
+          4735
+        ]
+      ],
+      "tile_ids": [
+        "r002c002",
+        "r002c003"
+      ],
+      "note": "Partial generalized centerline from Sea of Swords at Baldur’s Gate through Elturel and Scornubel to Berdusk and the fork near Iriaebor/Easting. Ends at fork; separate unnamed upstream branches not assigned Chionthar names."
+    }
+  ],
+  "areas": [
+    {
+      "name": "Mintarn",
+      "category": "island",
+      "bounds": [
+        4100,
+        3382,
+        4250,
+        3481
+      ],
+      "tile_ids": [
+        "r002c002"
+      ],
+      "note": "Generalized bounding rectangle of named symbol patch, not a canonical geographic boundary. Main named island only; adjacent islets not assigned."
+    },
+    {
+      "name": "The Cloakwood",
+      "category": "forest",
+      "bounds": [
+        5100,
+        4360,
+        5350,
+        4602
+      ],
+      "tile_ids": [
+        "r002c002"
+      ],
+      "note": "Generalized bounding rectangle of named symbol patch, not a canonical geographic boundary. "
+    },
+    {
+      "name": "Wood of Sharp Teeth",
+      "category": "forest",
+      "bounds": [
+        5520,
+        4240,
+        6140,
+        4830
+      ],
+      "tile_ids": [
+        "r002c002",
+        "r002c003",
+        "r003c002"
+      ],
+      "note": "Generalized bounding rectangle of named symbol patch, not a canonical geographic boundary. "
+    },
+    {
+      "name": "The Trollclaws",
+      "category": "hill-region",
+      "bounds": [
+        5400,
+        3524,
+        5740,
+        3753
+      ],
+      "tile_ids": [
+        "r002c002"
+      ],
+      "note": "Generalized bounding rectangle of named symbol patch, not a canonical geographic boundary. "
+    },
+    {
+      "name": "The Cloud Peaks",
+      "category": "mountain-range",
+      "bounds": [
+        5245,
+        5030,
+        6220,
+        5429
+      ],
+      "tile_ids": [
+        "r003c002",
+        "r002c002",
+        "r002c003"
+      ],
+      "note": "Generalized bounding rectangle of named symbol patch, not a canonical geographic boundary. "
+    },
+    {
+      "name": "Forest of Wyrms",
+      "category": "forest",
+      "bounds": [
+        5970,
+        3395,
+        6435,
+        3750
+      ],
+      "tile_ids": [
+        "r002c003",
+        "r002c002"
+      ],
+      "note": "Generalized bounding rectangle of named symbol patch, not a canonical geographic boundary. "
+    },
+    {
+      "name": "Northdark Wood",
+      "category": "forest",
+      "bounds": [
+        6560,
+        3626,
+        6765,
+        3784
+      ],
+      "tile_ids": [
+        "r002c003"
+      ],
+      "note": "Generalized bounding rectangle of named symbol patch, not a canonical geographic boundary. "
+    },
+    {
+      "name": "Trielta Hills",
+      "category": "hill-region",
+      "bounds": [
+        6200,
+        3719,
+        6550,
+        3897
+      ],
+      "tile_ids": [
+        "r002c003"
+      ],
+      "note": "Generalized bounding rectangle of named symbol patch, not a canonical geographic boundary. "
+    },
+    {
+      "name": "The Reaching Woods",
+      "category": "forest",
+      "bounds": [
+        6420,
+        3835,
+        6833,
+        4494
+      ],
+      "tile_ids": [
+        "r002c003"
+      ],
+      "note": "Generalized bounding rectangle of named symbol patch, not a canonical geographic boundary. "
+    },
+    {
+      "name": "Sunset Mountains",
+      "category": "mountain-range",
+      "bounds": [
+        6840,
+        3805,
+        7460,
+        4590
+      ],
+      "tile_ids": [
+        "r002c003"
+      ],
+      "note": "Generalized bounding rectangle of named symbol patch, not a canonical geographic boundary. One bounding box encloses both visibly separated northern and southern mountain symbol clusters with repeated name; intervening terrain is not necessarily mountain."
+    },
+    {
+      "name": "The Far Hills",
+      "category": "hill-region",
+      "bounds": [
+        6850,
+        4044,
+        7219,
+        4345
+      ],
+      "tile_ids": [
+        "r002c003"
+      ],
+      "note": "Generalized bounding rectangle of named symbol patch, not a canonical geographic boundary. Visible hill symbols between north and south mountain clusters only."
+    },
+    {
+      "name": "The Storm Horns",
+      "category": "mountain-range",
+      "bounds": [
+        7460,
+        3818,
+        8250,
+        4563
+      ],
+      "tile_ids": [
+        "r002c003",
+        "r002c004"
+      ],
+      "note": "Generalized bounding rectangle of named symbol patch, not a canonical geographic boundary. Partial western/main symbol cluster only; other mountain symbols continue east beyond this tile."
+    },
+    {
+      "name": "Lake of Dragons",
+      "category": "water-body",
+      "bounds": [
+        7600,
+        4415,
+        8525,
+        4747
+      ],
+      "tile_ids": [
+        "r002c003",
+        "r002c004",
+        "r003c003"
+      ],
+      "note": "Generalized bounding rectangle of named symbol patch, not a canonical geographic boundary. Approximate main named western lake basin only; opens to Sea of Fallen Stars through strait near Westgate."
+    },
+    {
+      "name": "Troll Mountains",
+      "category": "mountain-range",
+      "bounds": [
+        6801,
+        4948,
+        7135,
+        5262
+      ],
+      "tile_ids": [
+        "r003c003",
+        "r002c003"
+      ],
+      "note": "Generalized bounding rectangle of named symbol patch, not a canonical geographic boundary. "
+    },
+    {
+      "name": "The Snakewood",
+      "category": "forest",
+      "bounds": [
+        6215,
+        5232,
+        7047,
+        5471
+      ],
+      "tile_ids": [
+        "r003c003",
+        "r002c003"
+      ],
+      "note": "Generalized bounding rectangle of named symbol patch, not a canonical geographic boundary. "
+    },
+    {
+      "name": "Giant’s Run Mountains",
+      "category": "mountain-range",
+      "bounds": [
+        7730,
+        4905,
+        8155,
+        5512
+      ],
+      "tile_ids": [
+        "r003c003",
+        "r003c004",
+        "r002c003",
+        "r002c004"
+      ],
+      "note": "Generalized bounding rectangle of named symbol patch, not a canonical geographic boundary. "
+    },
+    {
+      "name": "Desertsmouth Mountains",
+      "category": "mountain-range",
+      "bounds": [
+        8160,
+        3300,
+        8504,
+        3660
+      ],
+      "tile_ids": [
+        "r002c004",
+        "r002c003"
+      ],
+      "note": "Generalized bounding rectangle of named symbol patch, not a canonical geographic boundary. Partial southern portion only; north edge clips symbols."
+    },
+    {
+      "name": "Spiderhaunt Woods",
+      "category": "forest",
+      "bounds": [
+        8468,
+        3300,
+        8699,
+        3478
+      ],
+      "tile_ids": [
+        "r002c004"
+      ],
+      "note": "Generalized bounding rectangle of named symbol patch, not a canonical geographic boundary. Partial visible southern portion; northern end clipped."
+    },
+    {
+      "name": "Hullack Forest",
+      "category": "forest",
+      "bounds": [
+        8171,
+        3947,
+        8595,
+        4253
+      ],
+      "tile_ids": [
+        "r002c004"
+      ],
+      "note": "Generalized bounding rectangle of named symbol patch, not a canonical geographic boundary. Named immediately adjacent upper and lower tree-symbol clusters; no administrative boundary."
+    },
+    {
+      "name": "Thunder Peaks",
+      "category": "mountain-range",
+      "bounds": [
+        8524,
+        4040,
+        9001,
+        4266
+      ],
+      "tile_ids": [
+        "r002c004"
+      ],
+      "note": "Generalized bounding rectangle of named symbol patch, not a canonical geographic boundary. Partial southern mountain patch around printed name; northern extent not established."
+    },
+    {
+      "name": "Archwood",
+      "category": "forest",
+      "bounds": [
+        8949,
+        4015,
+        9251,
+        4150
+      ],
+      "tile_ids": [
+        "r002c004"
+      ],
+      "note": "Generalized bounding rectangle of named symbol patch, not a canonical geographic boundary. "
+    },
+    {
+      "name": "The Small Teeth",
+      "category": "mountain-range",
+      "bounds": [
+        5330,
+        5630,
+        6245,
+        5860
+      ],
+      "tile_ids": [
+        "r003c002",
+        "r003c003"
+      ],
+      "note": "Generalized bounding rectangle of named symbol patch, not a canonical geographic boundary. "
+    },
+    {
+      "name": "Forest of Tethir",
+      "category": "forest",
+      "bounds": [
+        5850,
+        5907,
+        6755,
+        6407
+      ],
+      "tile_ids": [
+        "r003c003",
+        "r003c002"
+      ],
+      "note": "Generalized bounding rectangle of named symbol patch, not a canonical geographic boundary. Partial main forest visible to southern map frame; adjacent unlabeled western coastal tree patch not assumed to be part."
+    },
+    {
+      "name": "Shilmista Forest",
+      "category": "forest",
+      "bounds": [
+        7210,
+        5523,
+        7567,
+        6055
+      ],
+      "tile_ids": [
+        "r003c003"
+      ],
+      "note": "Generalized bounding rectangle of named symbol patch, not a canonical geographic boundary. "
+    },
+    {
+      "name": "Snowflake Mountains",
+      "category": "mountain-range",
+      "bounds": [
+        7100,
+        5590,
+        7860,
+        6248
+      ],
+      "tile_ids": [
+        "r003c003"
+      ],
+      "note": "Generalized bounding rectangle of named symbol patch, not a canonical geographic boundary. "
+    },
+    {
+      "name": "Tejarn Hills",
+      "category": "hill-region",
+      "bounds": [
+        6155,
+        5800,
+        6801,
+        6022
+      ],
+      "tile_ids": [
+        "r003c003"
+      ],
+      "note": "Generalized bounding rectangle of named symbol patch, not a canonical geographic boundary. "
+    },
+    {
+      "name": "Gulthmere",
+      "category": "forest",
+      "bounds": [
+        8350,
+        5055,
+        9859,
+        5390
+      ],
+      "tile_ids": [
+        "r003c004",
+        "r002c004"
+      ],
+      "note": "Generalized bounding rectangle of named symbol patch, not a canonical geographic boundary. "
+    },
+    {
+      "name": "Orsraun Mountains",
+      "category": "mountain-range",
+      "bounds": [
+        8694,
+        5400,
+        9774,
+        6233
+      ],
+      "tile_ids": [
+        "r003c004"
+      ],
+      "note": "Generalized bounding rectangle of named symbol patch, not a canonical geographic boundary. "
+    },
+    {
+      "name": "The Flooded Forest",
+      "category": "forest",
+      "bounds": [
+        8476,
+        5699,
+        8929,
+        5990
+      ],
+      "tile_ids": [
+        "r003c004"
+      ],
+      "note": "Generalized bounding rectangle of named symbol patch, not a canonical geographic boundary. Bounded wetland/flooded symbol patch."
+    },
+    {
+      "name": "The Aphrunn Mountains",
+      "category": "mountain-range",
+      "bounds": [
+        9667,
+        5940,
+        9980,
+        6150
+      ],
+      "tile_ids": [
+        "r003c004"
+      ],
+      "note": "Generalized bounding rectangle of named symbol patch, not a canonical geographic boundary. "
+    },
+    {
+      "name": "Deepwing Mountains",
+      "category": "mountain-range",
+      "bounds": [
+        8490,
+        6242,
+        8976,
+        6403
+      ],
+      "tile_ids": [
+        "r003c004"
+      ],
+      "note": "Generalized bounding rectangle of named symbol patch, not a canonical geographic boundary. Partial visible coastal mountains clipped at bottom map frame."
+    }
+  ],
+  "reviewed_tile_ids": [
+    "r002c002",
+    "r002c003",
+    "r002c004",
+    "r003c002",
+    "r003c003",
+    "r003c004"
+  ],
+  "notes_by_tile": {
+    "r002c002": "Named seas and Sword Coast label have no closed extent. Fields of the Dead broad open terrain with no marked boundary. Coast Way and Trade Way are roads, excluded from river pass.",
+    "r002c003": "Najara, Elturgard, Green Fields, Giant’s Plain have no closed boundary. High Moors generic wetland label does not establish extent. Many unlabeled streams omitted.",
+    "r002c004": "Cormyr, Sembia and Dalelands have no marked political boundaries. Cormanthor extends north and overlaps Dalelands label; no independent safe extent in this batch. Sea of Fallen Stars open to map edge; no closed extent.",
+    "r003c002": "Amn has no marked boundary. Nelanther archipelago extends through clipped tiles; membership of each unnamed island not established. Unlabeled rivers omitted.",
+    "r003c003": "Open plains, Amn and unlabeled rivers omitted; geometry restricted to visible named symbol patches.",
+    "r003c004": "Turmish has no marked boundary. Shining Plains and Vilhon Reach have no closed symbol boundary; unlabeled rivers omitted."
+  }
+}
