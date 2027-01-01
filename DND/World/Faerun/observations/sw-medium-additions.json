@@ -1,0 +1,28 @@
+{
+  "source_image": "faerun-reference-medium.jpg",
+  "source_dimensions": [10200, 6600],
+  "pixel_frame": "x right, y down, origin top-left; approximate native-pixel position of printed label center",
+  "coverage": {
+    "crop_bboxes": [[2550,3400,3600,4780],[3500,3400,4450,4880],[3850,4880,5100,6250],[4500,3400,5100,4890],[2300,4000,2760,4350],[4180,3920,4850,4240]],
+    "method": "Targeted native-resolution crops of southwest island clusters and offshore labels.",
+    "notes": "All observations are anchors for printed labels, not physical points, region centroids, or measured polygons. Confidence expresses readability/identity, not accuracy of region extent. Existing settlement dots were visible but no new named settlement dots found in these crops. Partial mainland label at the eastern crop edge excluded."
+  },
+  "observations": [
+    {"name":"Moonshae Isles","category":"archipelago","pixel_xy":[3134,3518],"anchor_type":"representative_label_anchor","confidence":0.98,"evidence":"Clearly printed two-line offshore group label."},
+    {"name":"Sea of Moonshae","category":"sea","pixel_xy":[3130,3663],"anchor_type":"representative_label_anchor","confidence":0.98,"evidence":"Clearly printed two-line water-area label."},
+    {"name":"Norland","category":"island","pixel_xy":[2778,3788],"anchor_type":"representative_label_anchor","confidence":0.98,"evidence":"Clearly printed island label."},
+    {"name":"Omans Isle","category":"island","pixel_xy":[3053,4030],"anchor_type":"representative_label_anchor","confidence":0.98,"evidence":"Clearly printed two-line island label; spelling as printed."},
+    {"name":"Moray","category":"island","pixel_xy":[2794,4310],"anchor_type":"representative_label_anchor","confidence":0.98,"evidence":"Clearly printed island label."},
+    {"name":"Gwynneth","category":"island","pixel_xy":[3298,4193],"anchor_type":"representative_label_anchor","confidence":0.98,"evidence":"Clearly printed island label."},
+    {"name":"Myrloch Vale","category":"vale","pixel_xy":[3227,4299],"anchor_type":"representative_label_anchor","confidence":0.98,"evidence":"Clearly printed interior region label on Gwynneth."},
+    {"name":"Dernal Forest","category":"forest","pixel_xy":[3495,3807],"anchor_type":"representative_label_anchor","confidence":0.98,"evidence":"Clearly printed two-line forest-area label."},
+    {"name":"Fairheight Range","category":"mountain_range","pixel_xy":[3714,3632],"anchor_type":"representative_label_anchor","confidence":0.98,"evidence":"Clearly printed mountain-range label; partly over water."},
+    {"name":"Mintarn","category":"island","pixel_xy":[4243,3496],"anchor_type":"representative_label_anchor","confidence":0.98,"evidence":"Clearly printed adjacent island label; label lies offshore."},
+    {"name":"Alaron","category":"island","pixel_xy":[3626,3997],"anchor_type":"representative_label_anchor","confidence":0.98,"evidence":"Clearly printed island label."},
+    {"name":"Snowdown","category":"island","pixel_xy":[3732,4455],"anchor_type":"representative_label_anchor","confidence":0.98,"evidence":"Clearly printed island label."},
+    {"name":"The Nelanther","category":"archipelago","pixel_xy":[4450,5420],"anchor_type":"representative_label_anchor","confidence":0.98,"evidence":"Clearly printed offshore island-group label."},
+    {"name":"Sword Coast","category":"coastal_region","pixel_xy":[4707,3670],"anchor_type":"representative_label_anchor","confidence":0.98,"evidence":"Clearly printed rotated coastal-region label; lies offshore.","notes":"Potential existing region record; merge by canonical ID rather than duplicate."},
+    {"name":"Trollclaw Range","category":"mountain_range","pixel_xy":[2594,4143],"anchor_type":"representative_label_anchor","confidence":0.98,"evidence":"Clearly printed mountain-range label; mostly offshore, not a physical mountain point."},
+    {"name":"Sea of Swords","category":"sea","pixel_xy":[4555,4086],"anchor_type":"representative_label_anchor","confidence":0.98,"evidence":"Clearly printed water-area label."}
+  ]
+}

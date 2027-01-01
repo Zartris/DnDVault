@@ -1,0 +1,185 @@
+{
+  "source": {
+    "file_basename": "faerun-reference-low.jpg",
+    "width_px": 3600,
+    "height_px": 2329,
+    "sha256": "9f60e95dfe2e4501f8d86757a5ba2cae75b0aa729fd66a0a408f91b870283d8a",
+    "coordinate_system": "global image pixels (x right, y down; top-left origin)"
+  },
+  "coverage": {
+    "bounds_px": [
+      0,
+      0,
+      1150,
+      1200
+    ],
+    "primary_crop": {
+      "id": "NW-W1",
+      "bounds_px": [
+        0,
+        0,
+        1200,
+        1100
+      ],
+      "observations_kept_only_if_x_lt": 1150,
+      "note": "Reused prior visual inspection; did not reopen."
+    },
+    "last_strip": {
+      "id": "NW-W2",
+      "bounds_px": [
+        0,
+        1100,
+        1150,
+        1200
+      ],
+      "note": "Inspected this strip once; no visible legible names."
+    },
+    "scope": "Named point markers and selected islands/groups with fully visible labels. Do not treat absence as exhaustive. Broad labels clipped by eastern edge (e.g. Northlander Isles/Sea of Moving Ice) omitted."
+  },
+  "method": "Visual reading at native reference resolution. Physical point symbol coordinates are approximate (estimated +/-5–8px). Area text labels are label-center references only and provide no geographic boundary evidence. Ruathym appears as both an island label and a named point marker; distinguish by kind.",
+  "observations": [
+    {
+      "name": "Uttersea",
+      "kind": "named_point",
+      "pixel_xy": [
+        397,
+        163
+      ],
+      "anchor_kind": "physical_symbol_center",
+      "confidence": "high",
+      "evidence": "Legible label adjacent to black circular point symbol; approximate marker-center estimate, NW-W1."
+    },
+    {
+      "name": "Ruins of Ascarl",
+      "kind": "named_point",
+      "pixel_xy": [
+        524,
+        394
+      ],
+      "anchor_kind": "physical_symbol_center",
+      "confidence": "high",
+      "evidence": "Legible label adjacent to black circular point symbol; approximate marker-center estimate, NW-W1."
+    },
+    {
+      "name": "Ulf of Thuger",
+      "kind": "named_point",
+      "pixel_xy": [
+        517,
+        427
+      ],
+      "anchor_kind": "physical_symbol_center",
+      "confidence": "high",
+      "evidence": "Legible label adjacent to black circular point symbol; approximate marker-center estimate, NW-W1."
+    },
+    {
+      "name": "Vilkstead",
+      "kind": "named_point",
+      "pixel_xy": [
+        593,
+        455
+      ],
+      "anchor_kind": "physical_symbol_center",
+      "confidence": "high",
+      "evidence": "Legible label adjacent to black circular point symbol; approximate marker-center estimate, NW-W1."
+    },
+    {
+      "name": "Gundbarg",
+      "kind": "named_point",
+      "pixel_xy": [
+        975,
+        471
+      ],
+      "anchor_kind": "physical_symbol_center",
+      "confidence": "high",
+      "evidence": "Legible label adjacent to black circular point symbol; approximate marker-center estimate, NW-W1."
+    },
+    {
+      "name": "Ruathym",
+      "kind": "named_point",
+      "pixel_xy": [
+        919,
+        869
+      ],
+      "anchor_kind": "physical_symbol_center",
+      "confidence": "high",
+      "evidence": "Legible label adjacent to black circular point symbol; approximate marker-center estimate, NW-W1."
+    },
+    {
+      "name": "Tuern",
+      "kind": "island_label",
+      "pixel_xy": [
+        391,
+        195
+      ],
+      "anchor_kind": "representative_label_center",
+      "confidence": "high",
+      "evidence": "Legible area name; approximate text-label center only, not a physical point or inferred geographic centroid, NW-W1."
+    },
+    {
+      "name": "Trisk",
+      "kind": "island_label",
+      "pixel_xy": [
+        494,
+        406
+      ],
+      "anchor_kind": "representative_label_center",
+      "confidence": "high",
+      "evidence": "Legible area name; approximate text-label center only, not a physical point or inferred geographic centroid, NW-W1."
+    },
+    {
+      "name": "Utherall",
+      "kind": "island_label",
+      "pixel_xy": [
+        542,
+        465
+      ],
+      "anchor_kind": "representative_label_center",
+      "confidence": "high",
+      "evidence": "Legible area name; approximate text-label center only, not a physical point or inferred geographic centroid, NW-W1."
+    },
+    {
+      "name": "The Purple Rocks",
+      "kind": "island_group_label",
+      "pixel_xy": [
+        625,
+        407
+      ],
+      "anchor_kind": "representative_label_center",
+      "confidence": "high",
+      "evidence": "Legible area name; approximate text-label center only, not a physical point or inferred geographic centroid, NW-W1."
+    },
+    {
+      "name": "Gundarlun",
+      "kind": "island_label",
+      "pixel_xy": [
+        951,
+        506
+      ],
+      "anchor_kind": "representative_label_center",
+      "confidence": "high",
+      "evidence": "Legible area name; approximate text-label center only, not a physical point or inferred geographic centroid, NW-W1."
+    },
+    {
+      "name": "Ruathym",
+      "kind": "island_label",
+      "pixel_xy": [
+        978,
+        853
+      ],
+      "anchor_kind": "representative_label_center",
+      "confidence": "high",
+      "evidence": "Legible area name; approximate text-label center only, not a physical point or inferred geographic centroid, NW-W1."
+    },
+    {
+      "name": "Trackless Sea",
+      "kind": "water_body_label",
+      "pixel_xy": [
+        613,
+        682
+      ],
+      "anchor_kind": "representative_label_center",
+      "confidence": "high",
+      "evidence": "Legible area name; approximate text-label center only, not a physical point or inferred geographic centroid, NW-W1."
+    }
+  ]
+}

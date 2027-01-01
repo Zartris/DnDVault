@@ -1,0 +1,64 @@
+{
+  "source": {
+    "file_basename": "faerun-reference-medium.jpg",
+    "width_px": 10200,
+    "height_px": 6600,
+    "sha256": "cf15c443d1f3cf161d9f2fe4f735835c4cf27f153f683ef118215dbfeed20b9c",
+    "coordinate_system": "global image pixels (x right, y down; top-left origin)"
+  },
+  "scope": "Two targeted native-resolution crops only. No complete source image reread.",
+  "observations": [
+    {
+      "name": "Gauntlgrym",
+      "kind": "named_point",
+      "pixel_xy": [
+        4186,
+        1122
+      ],
+      "anchor_kind": "physical_symbol_center",
+      "confidence": "high",
+      "evidence": "Legible medium-resolution label and distinct black circular marker. Target crop MED_MOUNT bounds [3950,980,4310,1260]. Approximate medium pixel-center estimate, positional tolerance ±3 pixels.",
+      "prior_low_pixel_xy": [
+        1476,
+        395
+      ],
+      "equivalent_low_pixel_xy": [
+        1477.412,
+        395.93
+      ],
+      "difference_low_px": 1.691
+    },
+    {
+      "name": "Mount Hotenow",
+      "kind": "named_point",
+      "pixel_xy": [
+        4147,
+        1142
+      ],
+      "anchor_kind": "physical_symbol_center",
+      "confidence": "high",
+      "evidence": "Legible medium-resolution label and distinct black circular marker. Target crop MED_MOUNT bounds [3950,980,4310,1260]. Approximate medium pixel-center estimate, positional tolerance ±3 pixels.",
+      "prior_low_pixel_xy": [
+        1465,
+        404
+      ],
+      "equivalent_low_pixel_xy": [
+        1463.647,
+        402.988
+      ],
+      "difference_low_px": 1.69
+    },
+    {
+      "name": "Phandalin",
+      "kind": "unverified_existing_pin",
+      "pixel_xy": null,
+      "anchor_kind": null,
+      "confidence": "unverified",
+      "evidence": "No matching label or black point marker visible in target medium crop MED_PHANDALIN bounds [4100,1450,4550,1910] around expected point. This does not establish that the fictional place does not exist.",
+      "existing_pin_medium_px": [
+        4336,
+        1672
+      ]
+    }
+  ]
+}

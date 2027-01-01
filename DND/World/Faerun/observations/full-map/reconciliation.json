@@ -1,0 +1,4135 @@
+{
+  "source_sha256": "cf15c443d1f3cf161d9f2fe4f735835c4cf27f153f683ef118215dbfeed20b9c",
+  "tile_count": 20,
+  "reviewed_count": 20,
+  "missing_tiles": [],
+  "reviewed_entire_frame": true,
+  "raw_observations": 302,
+  "new_features": 101,
+  "base_features": 115,
+  "total_features": 216,
+  "unresolved_count": 19,
+  "matches": [
+    {
+      "feature_id": "ruins-of-ascarl",
+      "observation": "observations/full-map/batch-west.json#r000c000/observations/2",
+      "coordinate": [
+        1485,
+        5484
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "ulf-of-thuger",
+      "observation": "observations/full-map/batch-west.json#r000c000/observations/5",
+      "coordinate": [
+        1462,
+        5388
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "uttersea",
+      "observation": "observations/full-map/batch-west.json#r000c000/observations/0",
+      "coordinate": [
+        1122,
+        6136
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "vilkstead",
+      "observation": "observations/full-map/batch-west.json#r000c000/observations/7",
+      "coordinate": [
+        1677,
+        5306
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "blackford-crossing",
+      "observation": "observations/full-map/batch-west.json#r000c001/observations/10",
+      "coordinate": [
+        4009,
+        5711
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "fireshear",
+      "observation": "observations/full-map/batch-west.json#r000c001/observations/6",
+      "coordinate": [
+        3558,
+        5832
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "gauntlgrym",
+      "observation": "observations/full-map/batch-west.json#r000c001/observations/11",
+      "coordinate": [
+        4185,
+        5478
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "gundbarg",
+      "observation": "observations/full-map/batch-west.json#r000c001/observations/13",
+      "coordinate": [
+        2763,
+        5272
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "helms-hold",
+      "observation": "observations/full-map/batch-west.json#r000c001/observations/16",
+      "coordinate": [
+        4174,
+        5184
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "ironmaster",
+      "observation": "observations/full-map/batch-west.json#r000c001/observations/5",
+      "coordinate": [
+        3544,
+        6080
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "luskan",
+      "observation": "observations/full-map/batch-west.json#r000c001/observations/9",
+      "coordinate": [
+        3943,
+        5704
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "mount-hotenow",
+      "observation": "observations/full-map/batch-west.json#r000c001/observations/12",
+      "coordinate": [
+        4148,
+        5456
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "neverwinter",
+      "observation": "observations/full-map/batch-west.json#r000c001/observations/15",
+      "coordinate": [
+        4065,
+        5242
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "raven-rock",
+      "observation": "observations/full-map/batch-west.json#r000c001/observations/7",
+      "coordinate": [
+        4119,
+        6016
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "thornhold",
+      "observation": "observations/full-map/batch-west.json#r000c001/observations/19",
+      "coordinate": [
+        4302,
+        4516
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "beorunnas-well",
+      "observation": "observations/full-map/batch-north-east.json#r000c002/observations/15",
+      "coordinate": [
+        5935,
+        6073
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "blackford-crossing",
+      "observation": "observations/full-map/batch-north-east.json#r000c002/observations/11",
+      "coordinate": [
+        4008,
+        5711
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "citadel-felbarr",
+      "observation": "observations/full-map/batch-north-east.json#r000c002/observations/20",
+      "coordinate": [
+        5982,
+        5831
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "flint-rock",
+      "observation": "observations/full-map/batch-north-east.json#r000c002/observations/30",
+      "coordinate": [
+        5016,
+        5260
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "gauntlgrym",
+      "observation": "observations/full-map/batch-north-east.json#r000c002/observations/23",
+      "coordinate": [
+        4186,
+        5478
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "grandfather-tree",
+      "observation": "observations/full-map/batch-north-east.json#r000c002/observations/42",
+      "coordinate": [
+        5712,
+        5167
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "helms-hold",
+      "observation": "observations/full-map/batch-north-east.json#r000c002/observations/28",
+      "coordinate": [
+        4174,
+        5183
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "karse",
+      "observation": "observations/full-map/batch-north-east.json#r000c002/observations/47",
+      "coordinate": [
+        5865,
+        4965
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "longsaddle",
+      "observation": "observations/full-map/batch-north-east.json#r000c002/observations/25",
+      "coordinate": [
+        4618,
+        5443
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "luskan",
+      "observation": "observations/full-map/batch-north-east.json#r000c002/observations/10",
+      "coordinate": [
+        3943,
+        5705
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "menzoberranzan",
+      "observation": "observations/full-map/batch-north-east.json#r000c002/observations/18",
+      "coordinate": [
+        5492,
+        5809
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "mirabar",
+      "observation": "observations/full-map/batch-north-east.json#r000c002/observations/5",
+      "coordinate": [
+        4430,
+        5927
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "mithral-hall",
+      "observation": "observations/full-map/batch-north-east.json#r000c002/observations/16",
+      "coordinate": [
+        5425,
+        5806
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "morgurs-mound",
+      "observation": "observations/full-map/batch-north-east.json#r000c002/observations/12",
+      "coordinate": [
+        4328,
+        5615
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "mount-hotenow",
+      "observation": "observations/full-map/batch-north-east.json#r000c002/observations/24",
+      "coordinate": [
+        4149,
+        5457
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "neverwinter",
+      "observation": "observations/full-map/batch-north-east.json#r000c002/observations/27",
+      "coordinate": [
+        4064,
+        5242
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "one-stone",
+      "observation": "observations/full-map/batch-north-east.json#r000c002/observations/19",
+      "coordinate": [
+        5690,
+        5836
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "raven-rock",
+      "observation": "observations/full-map/batch-north-east.json#r000c002/observations/4",
+      "coordinate": [
+        4118,
+        6018
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "settlestone",
+      "observation": "observations/full-map/batch-north-east.json#r000c002/observations/17",
+      "coordinate": [
+        5411,
+        5777
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "silverymoon",
+      "observation": "observations/full-map/batch-north-east.json#r000c002/observations/21",
+      "coordinate": [
+        5663,
+        5577
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "stone-stand",
+      "observation": "observations/full-map/batch-north-east.json#r000c002/observations/41",
+      "coordinate": [
+        6009,
+        5414
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "sundabar",
+      "observation": "observations/full-map/batch-north-east.json#r000c002/observations/22",
+      "coordinate": [
+        6080,
+        5616
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "thornhold",
+      "observation": "observations/full-map/batch-north-east.json#r000c002/observations/37",
+      "coordinate": [
+        4301,
+        4517
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "triboar",
+      "observation": "observations/full-map/batch-north-east.json#r000c002/observations/31",
+      "coordinate": [
+        4753,
+        5136
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "yartar",
+      "observation": "observations/full-map/batch-north-east.json#r000c002/observations/32",
+      "coordinate": [
+        4962,
+        5116
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "ascore",
+      "observation": "observations/full-map/batch-north-east.json#r000c003/observations/7",
+      "coordinate": [
+        6769,
+        5722
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "beorunnas-well",
+      "observation": "observations/full-map/batch-north-east.json#r000c003/observations/1",
+      "coordinate": [
+        5935,
+        6073
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "castle-hartwick",
+      "observation": "observations/full-map/batch-north-east.json#r000c003/observations/2",
+      "coordinate": [
+        6632,
+        6144
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "citadel-adbar",
+      "observation": "observations/full-map/batch-north-east.json#r000c003/observations/5",
+      "coordinate": [
+        6543,
+        5937
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "citadel-felbarr",
+      "observation": "observations/full-map/batch-north-east.json#r000c003/observations/6",
+      "coordinate": [
+        5982,
+        5831
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "hellgate-dell",
+      "observation": "observations/full-map/batch-north-east.json#r000c003/observations/13",
+      "coordinate": [
+        6375,
+        5327
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "karse",
+      "observation": "observations/full-map/batch-north-east.json#r000c003/observations/16",
+      "coordinate": [
+        5866,
+        4965
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "stone-stand",
+      "observation": "observations/full-map/batch-north-east.json#r000c003/observations/12",
+      "coordinate": [
+        6009,
+        5414
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "sundabar",
+      "observation": "observations/full-map/batch-north-east.json#r000c003/observations/8",
+      "coordinate": [
+        6080,
+        5616
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "rogarsheim",
+      "observation": "observations/full-map/batch-west.json#r001c001/observations/13",
+      "coordinate": [
+        2916,
+        2889
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "ruathym",
+      "observation": "observations/full-map/batch-west.json#r001c001/observations/3",
+      "coordinate": [
+        2604,
+        4139
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "thornhold",
+      "observation": "observations/full-map/batch-west.json#r001c001/observations/1",
+      "coordinate": [
+        4302,
+        4516
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "amphail",
+      "observation": "observations/full-map/batch-north-east.json#r001c002/observations/5",
+      "coordinate": [
+        4627,
+        4384
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "boareskyr-bridge",
+      "observation": "observations/full-map/batch-north-east.json#r001c002/observations/25",
+      "coordinate": [
+        5911,
+        3019
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "daggerford",
+      "observation": "observations/full-map/batch-north-east.json#r001c002/observations/7",
+      "coordinate": [
+        4936,
+        3928
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "dragonspear-castle",
+      "observation": "observations/full-map/batch-north-east.json#r001c002/observations/22",
+      "coordinate": [
+        5499,
+        3371
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "orogoth",
+      "observation": "observations/full-map/batch-north-east.json#r001c002/observations/19",
+      "coordinate": [
+        5946,
+        3740
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "secomber",
+      "observation": "observations/full-map/batch-north-east.json#r001c002/observations/10",
+      "coordinate": [
+        5353,
+        4094
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "thornhold",
+      "observation": "observations/full-map/batch-north-east.json#r001c002/observations/3",
+      "coordinate": [
+        4301,
+        4517
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "trollclaw-ford",
+      "observation": "observations/full-map/batch-north-east.json#r001c002/observations/26",
+      "coordinate": [
+        5535,
+        2961
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "warlocks-crypt",
+      "observation": "observations/full-map/batch-north-east.json#r001c002/observations/14",
+      "coordinate": [
+        5078,
+        3220
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "waterdeep",
+      "observation": "observations/full-map/batch-north-east.json#r001c002/observations/6",
+      "coordinate": [
+        4608,
+        4149
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "boareskyr-bridge",
+      "observation": "observations/full-map/batch-north-east.json#r001c003/observations/10",
+      "coordinate": [
+        5911,
+        3019
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "evereska",
+      "observation": "observations/full-map/batch-north-east.json#r001c003/observations/6",
+      "coordinate": [
+        7032,
+        3544
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "orogoth",
+      "observation": "observations/full-map/batch-north-east.json#r001c003/observations/2",
+      "coordinate": [
+        5946,
+        3740
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "ssthartissssun",
+      "observation": "observations/full-map/batch-north-east.json#r001c003/observations/8",
+      "coordinate": [
+        6450,
+        3339
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "myth-drannor",
+      "observation": "observations/full-map/batch-north-east.json#r001c004/observations/10",
+      "coordinate": [
+        9350,
+        3270
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "caer-corwell",
+      "observation": "observations/full-map/batch-west.json#r002c001/observations/17",
+      "coordinate": [
+        3269,
+        2073
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "caer-moray",
+      "observation": "observations/full-map/batch-west.json#r002c001/observations/11",
+      "coordinate": [
+        2840,
+        2472
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "caer-westphal",
+      "observation": "observations/full-map/batch-west.json#r002c001/observations/19",
+      "coordinate": [
+        3672,
+        2045
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "dynnegall",
+      "observation": "observations/full-map/batch-west.json#r002c001/observations/12",
+      "coordinate": [
+        2860,
+        2422
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "farview",
+      "observation": "observations/full-map/batch-west.json#r002c001/observations/13",
+      "coordinate": [
+        2779,
+        2350
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "iron-keep",
+      "observation": "observations/full-map/batch-west.json#r002c001/observations/7",
+      "coordinate": [
+        3137,
+        2668
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "rogarsheim",
+      "observation": "observations/full-map/batch-west.json#r002c001/observations/4",
+      "coordinate": [
+        2916,
+        2889
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "baldurs-gate",
+      "observation": "observations/full-map/batch-south-east.json#r002c002/observations/11",
+      "coordinate": [
+        5350,
+        2331
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "boareskyr-bridge",
+      "observation": "observations/full-map/batch-south-east.json#r002c002/observations/6",
+      "coordinate": [
+        5911,
+        3019
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "candlekeep",
+      "observation": "observations/full-map/batch-south-east.json#r002c002/observations/17",
+      "coordinate": [
+        5190,
+        1837
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "elturel",
+      "observation": "observations/full-map/batch-south-east.json#r002c002/observations/12",
+      "coordinate": [
+        6069,
+        2486
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "fort-morninglord",
+      "observation": "observations/full-map/batch-south-east.json#r002c002/observations/13",
+      "coordinate": [
+        5958,
+        2433
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "trollclaw-ford",
+      "observation": "observations/full-map/batch-south-east.json#r002c002/observations/5",
+      "coordinate": [
+        5536,
+        2960
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "warlocks-crypt",
+      "observation": "observations/full-map/batch-south-east.json#r002c002/observations/0",
+      "coordinate": [
+        5078,
+        3220
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "berdusk",
+      "observation": "observations/full-map/batch-south-east.json#r002c003/observations/20",
+      "coordinate": [
+        6516,
+        2052
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "boareskyr-bridge",
+      "observation": "observations/full-map/batch-south-east.json#r002c003/observations/2",
+      "coordinate": [
+        5910,
+        3019
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "darkhold",
+      "observation": "observations/full-map/batch-south-east.json#r002c003/observations/14",
+      "coordinate": [
+        6984,
+        2551
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "elturel",
+      "observation": "observations/full-map/batch-south-east.json#r002c003/observations/8",
+      "coordinate": [
+        6069,
+        2487
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "fort-morninglord",
+      "observation": "observations/full-map/batch-south-east.json#r002c003/observations/9",
+      "coordinate": [
+        5957,
+        2434
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "hardbuckler",
+      "observation": "observations/full-map/batch-south-east.json#r002c003/observations/5",
+      "coordinate": [
+        6548,
+        2778
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "scornubel",
+      "observation": "observations/full-map/batch-south-east.json#r002c003/observations/10",
+      "coordinate": [
+        6485,
+        2418
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "triel",
+      "observation": "observations/full-map/batch-south-east.json#r002c003/observations/7",
+      "coordinate": [
+        6313,
+        2542
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "myth-drannor",
+      "observation": "observations/full-map/batch-south-east.json#r002c004/observations/2",
+      "coordinate": [
+        9352,
+        3269
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "caer-corwell",
+      "observation": "observations/full-map/batch-west.json#r003c001/observations/1",
+      "coordinate": [
+        3269,
+        2073
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "caer-westphal",
+      "observation": "observations/full-map/batch-west.json#r003c001/observations/0",
+      "coordinate": [
+        3672,
+        2045
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "candlekeep",
+      "observation": "observations/full-map/batch-south-east.json#r003c002/observations/0",
+      "coordinate": [
+        5190,
+        1837
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "berdusk",
+      "observation": "observations/full-map/batch-south-east.json#r003c003/observations/0",
+      "coordinate": [
+        6516,
+        2052
+      ],
+      "anchor": "point"
+    },
+    {
+      "feature_id": "the-purple-rocks-area",
+      "observation": "observations/full-map/batch-west.json#r000c000/observations/4",
+      "coordinate": [
+        1767,
+        5444
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "trackless-sea-area",
+      "observation": "observations/full-map/batch-west.json#r000c000/observations/8",
+      "coordinate": [
+        1728,
+        4674
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "trisk-area",
+      "observation": "observations/full-map/batch-west.json#r000c000/observations/3",
+      "coordinate": [
+        1398,
+        5455
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "tuern-area",
+      "observation": "observations/full-map/batch-west.json#r000c000/observations/1",
+      "coordinate": [
+        1115,
+        6050
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "utherall-area",
+      "observation": "observations/full-map/batch-west.json#r000c000/observations/6",
+      "coordinate": [
+        1534,
+        5286
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "blackford-road",
+      "observation": "observations/full-map/batch-west.json#r000c001/observations/8",
+      "coordinate": [
+        4040,
+        5806
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "gundarlun-area",
+      "observation": "observations/full-map/batch-west.json#r000c001/observations/14",
+      "coordinate": [
+        2693,
+        5171
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "high-road",
+      "observation": "observations/full-map/batch-west.json#r000c001/observations/17",
+      "coordinate": [
+        4211,
+        5083
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "icewind-dale",
+      "observation": "observations/full-map/batch-west.json#r000c001/observations/1",
+      "coordinate": [
+        3584,
+        6277
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "kelvins-cairn",
+      "observation": "observations/full-map/batch-west.json#r000c001/observations/2",
+      "coordinate": [
+        3760,
+        6243
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "mere-of-dead-men",
+      "observation": "observations/full-map/batch-west.json#r000c001/observations/18",
+      "coordinate": [
+        4078,
+        4736
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "reghed-glacier",
+      "observation": "observations/full-map/batch-west.json#r000c001/observations/3",
+      "coordinate": [
+        4115,
+        6326
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "sea-of-moving-ice",
+      "observation": "observations/full-map/batch-west.json#r000c001/observations/0",
+      "coordinate": [
+        3266,
+        6231
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "ten-towns",
+      "observation": "observations/full-map/batch-west.json#r000c001/observations/4",
+      "coordinate": [
+        3700,
+        6085
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "trackless-sea-area",
+      "observation": "observations/full-map/batch-west.json#r001c000/observations/0",
+      "coordinate": [
+        1728,
+        4674
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "fairheight-range-area",
+      "observation": "observations/full-map/batch-west.json#r001c001/observations/12",
+      "coordinate": [
+        3713,
+        2967
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "finback",
+      "observation": "observations/full-map/batch-west.json#r001c001/observations/5",
+      "coordinate": [
+        3396,
+        4089
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "korinn-archipelago",
+      "observation": "observations/full-map/batch-west.json#r001c001/observations/7",
+      "coordinate": [
+        3624,
+        3839
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "mere-of-dead-men",
+      "observation": "observations/full-map/batch-west.json#r001c001/observations/0",
+      "coordinate": [
+        4078,
+        4736
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "mintarn-area",
+      "observation": "observations/full-map/batch-west.json#r001c001/observations/9",
+      "coordinate": [
+        4243,
+        3102
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "moonshae-isles",
+      "observation": "observations/full-map/batch-west.json#r001c001/observations/10",
+      "coordinate": [
+        3131,
+        3074
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "northlander-isles",
+      "observation": "observations/full-map/batch-west.json#r001c001/observations/6",
+      "coordinate": [
+        3239,
+        3952
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "ruathym-area",
+      "observation": "observations/full-map/batch-west.json#r001c001/observations/2",
+      "coordinate": [
+        2758,
+        4186
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "sea-of-moonshae",
+      "observation": "observations/full-map/batch-west.json#r001c001/observations/11",
+      "coordinate": [
+        3138,
+        2933
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "skadaurak",
+      "observation": "observations/full-map/batch-west.json#r001c001/observations/8",
+      "coordinate": [
+        4005,
+        3401
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "the-whale-bones",
+      "observation": "observations/full-map/batch-west.json#r001c001/observations/4",
+      "coordinate": [
+        3483,
+        4227
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "evermeet",
+      "observation": "observations/full-map/batch-west.json#r002c000/observations/0",
+      "coordinate": [
+        1550,
+        2381
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "alaron-area",
+      "observation": "observations/full-map/batch-west.json#r002c001/observations/9",
+      "coordinate": [
+        3630,
+        2605
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "dernal-forest-area",
+      "observation": "observations/full-map/batch-west.json#r002c001/observations/6",
+      "coordinate": [
+        3495,
+        2795
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "fairheight-range-area",
+      "observation": "observations/full-map/batch-west.json#r002c001/observations/5",
+      "coordinate": [
+        3713,
+        2967
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "gwynneth-area",
+      "observation": "observations/full-map/batch-west.json#r002c001/observations/15",
+      "coordinate": [
+        3314,
+        2409
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "mintarn-area",
+      "observation": "observations/full-map/batch-west.json#r002c001/observations/2",
+      "coordinate": [
+        4243,
+        3102
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "moonshae-isles",
+      "observation": "observations/full-map/batch-west.json#r002c001/observations/0",
+      "coordinate": [
+        3131,
+        3074
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "moray-area",
+      "observation": "observations/full-map/batch-west.json#r002c001/observations/14",
+      "coordinate": [
+        2800,
+        2288
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "myrloch-vale",
+      "observation": "observations/full-map/batch-west.json#r002c001/observations/16",
+      "coordinate": [
+        3230,
+        2300
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "norland-area",
+      "observation": "observations/full-map/batch-west.json#r002c001/observations/3",
+      "coordinate": [
+        2780,
+        2815
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "omans-isle-area",
+      "observation": "observations/full-map/batch-west.json#r002c001/observations/8",
+      "coordinate": [
+        3052,
+        2573
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "sea-of-moonshae",
+      "observation": "observations/full-map/batch-west.json#r002c001/observations/1",
+      "coordinate": [
+        3138,
+        2933
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "snowdown-area",
+      "observation": "observations/full-map/batch-west.json#r002c001/observations/18",
+      "coordinate": [
+        3733,
+        2143
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "trollclaw-range-area",
+      "observation": "observations/full-map/batch-west.json#r002c001/observations/10",
+      "coordinate": [
+        2598,
+        2455
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "coast-way",
+      "observation": "observations/full-map/batch-south-east.json#r002c002/observations/14",
+      "coordinate": [
+        5385,
+        2186
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "mintarn-area",
+      "observation": "observations/full-map/batch-south-east.json#r002c002/observations/1",
+      "coordinate": [
+        4241,
+        3103
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "river-chionthar",
+      "observation": "observations/full-map/batch-south-east.json#r002c002/observations/10",
+      "coordinate": [
+        5660,
+        2494
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "sea-of-swords",
+      "observation": "observations/full-map/batch-south-east.json#r002c002/observations/9",
+      "coordinate": [
+        4555,
+        2512
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "sword-coast-area",
+      "observation": "observations/full-map/batch-south-east.json#r002c002/observations/2",
+      "coordinate": [
+        4703,
+        2930
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "the-cloakwood",
+      "observation": "observations/full-map/batch-south-east.json#r002c002/observations/15",
+      "coordinate": [
+        5237,
+        2154
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "the-cloud-peaks",
+      "observation": "observations/full-map/batch-south-east.json#r002c002/observations/18",
+      "coordinate": [
+        5520,
+        1365
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "the-fields-of-the-dead",
+      "observation": "observations/full-map/batch-south-east.json#r002c002/observations/7",
+      "coordinate": [
+        5660,
+        2714
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "the-trollclaws-area",
+      "observation": "observations/full-map/batch-south-east.json#r002c002/observations/4",
+      "coordinate": [
+        5525,
+        3030
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "trade-way-area",
+      "observation": "observations/full-map/batch-south-east.json#r002c002/observations/8",
+      "coordinate": [
+        6155,
+        2737
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "winding-water-area",
+      "observation": "observations/full-map/batch-south-east.json#r002c002/observations/3",
+      "coordinate": [
+        5113,
+        3022
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "wood-of-sharp-teeth",
+      "observation": "observations/full-map/batch-south-east.json#r002c002/observations/16",
+      "coordinate": [
+        5914,
+        2096
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "arabel",
+      "observation": "observations/full-map/batch-south-east.json#r002c003/observations/18",
+      "coordinate": [
+        8138,
+        2555
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "easting",
+      "observation": "observations/full-map/batch-south-east.json#r002c003/observations/23",
+      "coordinate": [
+        7072,
+        1827
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "elturgard",
+      "observation": "observations/full-map/batch-south-east.json#r002c003/observations/11",
+      "coordinate": [
+        6225,
+        2324
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "elversult",
+      "observation": "observations/full-map/batch-south-east.json#r002c003/observations/26",
+      "coordinate": [
+        7722,
+        1767
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "forest-of-wyrms",
+      "observation": "observations/full-map/batch-south-east.json#r002c003/observations/1",
+      "coordinate": [
+        6211,
+        3065
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "giants-run-mountains",
+      "observation": "observations/full-map/batch-south-east.json#r002c003/observations/32",
+      "coordinate": [
+        7946,
+        1448
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "iriaebor",
+      "observation": "observations/full-map/batch-south-east.json#r002c003/observations/21",
+      "coordinate": [
+        6910,
+        1939
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "lake-of-dragons",
+      "observation": "observations/full-map/batch-south-east.json#r002c003/observations/25",
+      "coordinate": [
+        7893,
+        2006
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "marsember",
+      "observation": "observations/full-map/batch-south-east.json#r002c003/observations/19",
+      "coordinate": [
+        7850,
+        2142
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "najara",
+      "observation": "observations/full-map/batch-south-east.json#r002c003/observations/0",
+      "coordinate": [
+        6314,
+        3280
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "northdark-wood",
+      "observation": "observations/full-map/batch-south-east.json#r002c003/observations/3",
+      "coordinate": [
+        6647,
+        2888
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "priapurl",
+      "observation": "observations/full-map/batch-south-east.json#r002c003/observations/27",
+      "coordinate": [
+        7408,
+        1724
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "proskur",
+      "observation": "observations/full-map/batch-south-east.json#r002c003/observations/24",
+      "coordinate": [
+        7533,
+        2003
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "river-chionthar",
+      "observation": "observations/full-map/batch-south-east.json#r002c003/observations/22",
+      "coordinate": [
+        6758,
+        1855
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "sunset-mountains",
+      "observation": "observations/full-map/batch-south-east.json#r002c003/observations/13",
+      "coordinate": [
+        7190,
+        2701
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "the-far-hills",
+      "observation": "observations/full-map/batch-south-east.json#r002c003/observations/15",
+      "coordinate": [
+        6968,
+        2460
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "the-giants-plain",
+      "observation": "observations/full-map/batch-south-east.json#r002c003/observations/31",
+      "coordinate": [
+        7493,
+        1360
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "the-green-fields",
+      "observation": "observations/full-map/batch-south-east.json#r002c003/observations/28",
+      "coordinate": [
+        6451,
+        1653
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "the-high-moors",
+      "observation": "observations/full-map/batch-south-east.json#r002c003/observations/16",
+      "coordinate": [
+        7917,
+        2795
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "the-reaching-woods",
+      "observation": "observations/full-map/batch-south-east.json#r002c003/observations/12",
+      "coordinate": [
+        6620,
+        2540
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "the-snakewood",
+      "observation": "observations/full-map/batch-south-east.json#r002c003/observations/30",
+      "coordinate": [
+        6519,
+        1339
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "the-storm-horns",
+      "observation": "observations/full-map/batch-south-east.json#r002c003/observations/17",
+      "coordinate": [
+        7634,
+        2572
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "trade-way-area",
+      "observation": "observations/full-map/batch-south-east.json#r002c003/observations/6",
+      "coordinate": [
+        6152,
+        2737
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "trielta-hills",
+      "observation": "observations/full-map/batch-south-east.json#r002c003/observations/4",
+      "coordinate": [
+        6380,
+        2822
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "troll-mountains",
+      "observation": "observations/full-map/batch-south-east.json#r002c003/observations/29",
+      "coordinate": [
+        6954,
+        1470
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "arabel",
+      "observation": "observations/full-map/batch-south-east.json#r002c004/observations/6",
+      "coordinate": [
+        8138,
+        2555
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "archwood",
+      "observation": "observations/full-map/batch-south-east.json#r002c004/observations/9",
+      "coordinate": [
+        9091,
+        2531
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "cormanthor",
+      "observation": "observations/full-map/batch-south-east.json#r002c004/observations/3",
+      "coordinate": [
+        9528,
+        3120
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "cormyr",
+      "observation": "observations/full-map/batch-south-east.json#r002c004/observations/12",
+      "coordinate": [
+        8239,
+        2321
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "desertsmouth-mountains",
+      "observation": "observations/full-map/batch-south-east.json#r002c004/observations/0",
+      "coordinate": [
+        8326,
+        3150
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "giants-run-mountains",
+      "observation": "observations/full-map/batch-south-east.json#r002c004/observations/19",
+      "coordinate": [
+        7949,
+        1448
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "gulthmere",
+      "observation": "observations/full-map/batch-south-east.json#r002c004/observations/20",
+      "coordinate": [
+        8793,
+        1394
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "hullack-forest",
+      "observation": "observations/full-map/batch-south-east.json#r002c004/observations/7",
+      "coordinate": [
+        8407,
+        2545
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "mulhessen",
+      "observation": "observations/full-map/batch-south-east.json#r002c004/observations/14",
+      "coordinate": [
+        9027,
+        2208
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "ordulin",
+      "observation": "observations/full-map/batch-south-east.json#r002c004/observations/10",
+      "coordinate": [
+        9530,
+        2545
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "saerloon",
+      "observation": "observations/full-map/batch-south-east.json#r002c004/observations/16",
+      "coordinate": [
+        9177,
+        2029
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "sea-of-fallen-stars",
+      "observation": "observations/full-map/batch-south-east.json#r002c004/observations/18",
+      "coordinate": [
+        9767,
+        1992
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "selgaunt",
+      "observation": "observations/full-map/batch-south-east.json#r002c004/observations/15",
+      "coordinate": [
+        9368,
+        2127
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "sembia",
+      "observation": "observations/full-map/batch-south-east.json#r002c004/observations/13",
+      "coordinate": [
+        9388,
+        2385
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "spiderhaunt-woods",
+      "observation": "observations/full-map/batch-south-east.json#r002c004/observations/1",
+      "coordinate": [
+        8565,
+        3206
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "the-dalelands",
+      "observation": "observations/full-map/batch-south-east.json#r002c004/observations/4",
+      "coordinate": [
+        9019,
+        2869
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "the-high-moors",
+      "observation": "observations/full-map/batch-south-east.json#r002c004/observations/5",
+      "coordinate": [
+        7917,
+        2795
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "thunder-peaks",
+      "observation": "observations/full-map/batch-south-east.json#r002c004/observations/8",
+      "coordinate": [
+        8735,
+        2492
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "westgate",
+      "observation": "observations/full-map/batch-south-east.json#r002c004/observations/17",
+      "coordinate": [
+        8583,
+        1899
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "yhaunn",
+      "observation": "observations/full-map/batch-south-east.json#r002c004/observations/11",
+      "coordinate": [
+        9740,
+        2500
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "amn",
+      "observation": "observations/full-map/batch-south-east.json#r003c002/observations/3",
+      "coordinate": [
+        6112,
+        1060
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "murann",
+      "observation": "observations/full-map/batch-south-east.json#r003c002/observations/5",
+      "coordinate": [
+        5475,
+        712
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "the-cloud-peaks",
+      "observation": "observations/full-map/batch-south-east.json#r003c002/observations/1",
+      "coordinate": [
+        5520,
+        1365
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "the-nelanther",
+      "observation": "observations/full-map/batch-south-east.json#r003c002/observations/2",
+      "coordinate": [
+        4450,
+        1178
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "the-small-teeth",
+      "observation": "observations/full-map/batch-south-east.json#r003c002/observations/4",
+      "coordinate": [
+        5486,
+        859
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "amn",
+      "observation": "observations/full-map/batch-south-east.json#r003c003/observations/13",
+      "coordinate": [
+        6112,
+        1060
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "easting",
+      "observation": "observations/full-map/batch-south-east.json#r003c003/observations/5",
+      "coordinate": [
+        7072,
+        1827
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "elversult",
+      "observation": "observations/full-map/batch-south-east.json#r003c003/observations/7",
+      "coordinate": [
+        7722,
+        1767
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "forest-of-tethir",
+      "observation": "observations/full-map/batch-south-east.json#r003c003/observations/18",
+      "coordinate": [
+        6153,
+        395
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "giants-run-mountains",
+      "observation": "observations/full-map/batch-south-east.json#r003c003/observations/12",
+      "coordinate": [
+        7946,
+        1448
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "iriaebor",
+      "observation": "observations/full-map/batch-south-east.json#r003c003/observations/1",
+      "coordinate": [
+        6910,
+        1939
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "lake-of-dragons",
+      "observation": "observations/full-map/batch-south-east.json#r003c003/observations/3",
+      "coordinate": [
+        7893,
+        2006
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "priapurl",
+      "observation": "observations/full-map/batch-south-east.json#r003c003/observations/6",
+      "coordinate": [
+        7408,
+        1724
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "proskur",
+      "observation": "observations/full-map/batch-south-east.json#r003c003/observations/2",
+      "coordinate": [
+        7533,
+        2003
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "riatavin",
+      "observation": "observations/full-map/batch-south-east.json#r003c003/observations/17",
+      "coordinate": [
+        7044,
+        540
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "river-chionthar",
+      "observation": "observations/full-map/batch-south-east.json#r003c003/observations/4",
+      "coordinate": [
+        6759,
+        1855
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "shilmista-forest",
+      "observation": "observations/full-map/batch-south-east.json#r003c003/observations/14",
+      "coordinate": [
+        7330,
+        885
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "snowflake-mountains",
+      "observation": "observations/full-map/batch-south-east.json#r003c003/observations/15",
+      "coordinate": [
+        7600,
+        755
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "tejarn-hills",
+      "observation": "observations/full-map/batch-south-east.json#r003c003/observations/16",
+      "coordinate": [
+        6510,
+        704
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "the-giants-plain",
+      "observation": "observations/full-map/batch-south-east.json#r003c003/observations/11",
+      "coordinate": [
+        7493,
+        1360
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "the-green-fields",
+      "observation": "observations/full-map/batch-south-east.json#r003c003/observations/8",
+      "coordinate": [
+        6450,
+        1653
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "the-snakewood",
+      "observation": "observations/full-map/batch-south-east.json#r003c003/observations/10",
+      "coordinate": [
+        6519,
+        1339
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "troll-mountains",
+      "observation": "observations/full-map/batch-south-east.json#r003c003/observations/9",
+      "coordinate": [
+        6954,
+        1470
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "deepwing-mountains",
+      "observation": "observations/full-map/batch-south-east.json#r003c004/observations/12",
+      "coordinate": [
+        8806,
+        283
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "giants-run-mountains",
+      "observation": "observations/full-map/batch-south-east.json#r003c004/observations/3",
+      "coordinate": [
+        7949,
+        1448
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "gulthmere",
+      "observation": "observations/full-map/batch-south-east.json#r003c004/observations/4",
+      "coordinate": [
+        8793,
+        1394
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "hlondeth",
+      "observation": "observations/full-map/batch-south-east.json#r003c004/observations/11",
+      "coordinate": [
+        9356,
+        407
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "ormath",
+      "observation": "observations/full-map/batch-south-east.json#r003c004/observations/9",
+      "coordinate": [
+        8451,
+        516
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "orsraun-mountains",
+      "observation": "observations/full-map/batch-south-east.json#r003c004/observations/5",
+      "coordinate": [
+        9124,
+        914
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "saerloon",
+      "observation": "observations/full-map/batch-south-east.json#r003c004/observations/0",
+      "coordinate": [
+        9177,
+        2029
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "sea-of-fallen-stars",
+      "observation": "observations/full-map/batch-south-east.json#r003c004/observations/1",
+      "coordinate": [
+        9767,
+        1992
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "the-aphrunn-mountains",
+      "observation": "observations/full-map/batch-south-east.json#r003c004/observations/10",
+      "coordinate": [
+        9837,
+        562
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "the-flooded-forest",
+      "observation": "observations/full-map/batch-south-east.json#r003c004/observations/7",
+      "coordinate": [
+        8657,
+        807
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "the-shining-plains",
+      "observation": "observations/full-map/batch-south-east.json#r003c004/observations/8",
+      "coordinate": [
+        8130,
+        610
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "the-vilhon-reach",
+      "observation": "observations/full-map/batch-south-east.json#r003c004/observations/13",
+      "coordinate": [
+        9681,
+        288
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "turmish",
+      "observation": "observations/full-map/batch-south-east.json#r003c004/observations/6",
+      "coordinate": [
+        9837,
+        935
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "westgate",
+      "observation": "observations/full-map/batch-south-east.json#r003c004/observations/2",
+      "coordinate": [
+        8583,
+        1899
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "blackford-road",
+      "observation": "observations/full-map/batch-north-east.json#r000c002/observations/8",
+      "coordinate": [
+        4050,
+        5797
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "cold-wood",
+      "observation": "observations/full-map/batch-north-east.json#r000c002/observations/14",
+      "coordinate": [
+        6138,
+        6190
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "dessarin-river",
+      "observation": "observations/full-map/batch-north-east.json#r000c002/observations/44",
+      "coordinate": [
+        5140,
+        5125
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "dessarin-river",
+      "observation": "observations/full-map/batch-north-east.json#r000c002/observations/45",
+      "coordinate": [
+        4875,
+        4569
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "great-worm-cavern",
+      "observation": "observations/full-map/batch-north-east.json#r000c002/observations/6",
+      "coordinate": [
+        4910,
+        6020
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "high-road",
+      "observation": "observations/full-map/batch-north-east.json#r000c002/observations/29",
+      "coordinate": [
+        4201,
+        5090
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "kingdom-of-many-arrows",
+      "observation": "observations/full-map/batch-north-east.json#r000c002/observations/3",
+      "coordinate": [
+        5410,
+        6170
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "laughingflow",
+      "observation": "observations/full-map/batch-north-east.json#r000c002/observations/39",
+      "coordinate": [
+        5200,
+        5395
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "long-road",
+      "observation": "observations/full-map/batch-north-east.json#r000c002/observations/34",
+      "coordinate": [
+        4730,
+        4747
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "mere-of-dead-men",
+      "observation": "observations/full-map/batch-north-east.json#r000c002/observations/36",
+      "coordinate": [
+        4115,
+        4740
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "neverwinter-wood",
+      "observation": "observations/full-map/batch-north-east.json#r000c002/observations/26",
+      "coordinate": [
+        4338,
+        5325
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "reghed-glacier",
+      "observation": "observations/full-map/batch-north-east.json#r000c002/observations/0",
+      "coordinate": [
+        4130,
+        6325
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "river-mirar",
+      "observation": "observations/full-map/batch-north-east.json#r000c002/observations/9",
+      "coordinate": [
+        4346,
+        5822
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "river-rauvin",
+      "observation": "observations/full-map/batch-north-east.json#r000c002/observations/40",
+      "coordinate": [
+        5910,
+        5477
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "river-surbrin",
+      "observation": "observations/full-map/batch-north-east.json#r000c002/observations/13",
+      "coordinate": [
+        5702,
+        6080
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "river-surbrin",
+      "observation": "observations/full-map/batch-north-east.json#r000c002/observations/35",
+      "coordinate": [
+        4904,
+        5254
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "star-mounts",
+      "observation": "observations/full-map/batch-north-east.json#r000c002/observations/46",
+      "coordinate": [
+        5675,
+        4934
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "sword-mountains",
+      "observation": "observations/full-map/batch-north-east.json#r000c002/observations/33",
+      "coordinate": [
+        4545,
+        4972
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "the-endless-ice-sea",
+      "observation": "observations/full-map/batch-north-east.json#r000c002/observations/1",
+      "coordinate": [
+        5090,
+        6357
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "the-evermoors",
+      "observation": "observations/full-map/batch-north-east.json#r000c002/observations/38",
+      "coordinate": [
+        5325,
+        5439
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "the-high-forest",
+      "observation": "observations/full-map/batch-north-east.json#r000c002/observations/43",
+      "coordinate": [
+        5955,
+        5123
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "the-lurkwood",
+      "observation": "observations/full-map/batch-north-east.json#r000c002/observations/7",
+      "coordinate": [
+        5090,
+        5918
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "the-spine-of-the-world",
+      "observation": "observations/full-map/batch-north-east.json#r000c002/observations/2",
+      "coordinate": [
+        4565,
+        6152
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "unicorn-run",
+      "observation": "observations/full-map/batch-north-east.json#r000c002/observations/48",
+      "coordinate": [
+        5705,
+        4634
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "arn-forest",
+      "observation": "observations/full-map/batch-north-east.json#r000c003/observations/9",
+      "coordinate": [
+        6714,
+        5636
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "cold-wood",
+      "observation": "observations/full-map/batch-north-east.json#r000c003/observations/0",
+      "coordinate": [
+        6135,
+        6190
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "delimbiyr-river",
+      "observation": "observations/full-map/batch-north-east.json#r000c003/observations/14",
+      "coordinate": [
+        6378,
+        5224
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "hartsvale",
+      "observation": "observations/full-map/batch-north-east.json#r000c003/observations/3",
+      "coordinate": [
+        6900,
+        6155
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "ice-spires",
+      "observation": "observations/full-map/batch-north-east.json#r000c003/observations/4",
+      "coordinate": [
+        6440,
+        6051
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "nether-mountains",
+      "observation": "observations/full-map/batch-north-east.json#r000c003/observations/10",
+      "coordinate": [
+        6547,
+        5552
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "the-far-forest",
+      "observation": "observations/full-map/batch-north-east.json#r000c003/observations/15",
+      "coordinate": [
+        6580,
+        5230
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "the-frozen-sea",
+      "observation": "observations/full-map/batch-north-east.json#r000c003/observations/17",
+      "coordinate": [
+        7060,
+        5132
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "the-high-ice",
+      "observation": "observations/full-map/batch-north-east.json#r000c003/observations/11",
+      "coordinate": [
+        7823,
+        5814
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "the-frozen-forest",
+      "observation": "observations/full-map/batch-north-east.json#r000c004/observations/0",
+      "coordinate": [
+        9215,
+        5450
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "the-tortured-land",
+      "observation": "observations/full-map/batch-north-east.json#r000c004/observations/2",
+      "coordinate": [
+        9220,
+        4637
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "turnback-mountains",
+      "observation": "observations/full-map/batch-north-east.json#r000c004/observations/1",
+      "coordinate": [
+        8890,
+        4987
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "delimbiyr-river",
+      "observation": "observations/full-map/batch-north-east.json#r001c002/observations/11",
+      "coordinate": [
+        5210,
+        4059
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "dessarin-river",
+      "observation": "observations/full-map/batch-north-east.json#r001c002/observations/2",
+      "coordinate": [
+        4875,
+        4569
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "long-road",
+      "observation": "observations/full-map/batch-north-east.json#r001c002/observations/1",
+      "coordinate": [
+        4730,
+        4747
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "mere-of-dead-men",
+      "observation": "observations/full-map/batch-north-east.json#r001c002/observations/0",
+      "coordinate": [
+        4115,
+        4740
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "mintarn-area",
+      "observation": "observations/full-map/batch-north-east.json#r001c002/observations/15",
+      "coordinate": [
+        4245,
+        3103
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "misty-forest-area",
+      "observation": "observations/full-map/batch-north-east.json#r001c002/observations/17",
+      "coordinate": [
+        5191,
+        3800
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "orlumbor-area",
+      "observation": "observations/full-map/batch-north-east.json#r001c002/observations/13",
+      "coordinate": [
+        4805,
+        3376
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "serpent-hills",
+      "observation": "observations/full-map/batch-north-east.json#r001c002/observations/21",
+      "coordinate": [
+        6180,
+        3530
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "skadaurak",
+      "observation": "observations/full-map/batch-north-east.json#r001c002/observations/12",
+      "coordinate": [
+        4005,
+        3404
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "southwood",
+      "observation": "observations/full-map/batch-north-east.json#r001c002/observations/9",
+      "coordinate": [
+        5895,
+        4165
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "sword-mountains",
+      "observation": "observations/full-map/batch-north-east.json#r001c002/observations/4",
+      "coordinate": [
+        4507,
+        4461
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "the-high-moor-area",
+      "observation": "observations/full-map/batch-north-east.json#r001c002/observations/20",
+      "coordinate": [
+        5720,
+        3630
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "the-trollclaws-area",
+      "observation": "observations/full-map/batch-north-east.json#r001c002/observations/24",
+      "coordinate": [
+        5530,
+        3034
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "trade-way-area",
+      "observation": "observations/full-map/batch-north-east.json#r001c002/observations/18",
+      "coordinate": [
+        5178,
+        3619
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "trollbark-forest-area",
+      "observation": "observations/full-map/batch-north-east.json#r001c002/observations/16",
+      "coordinate": [
+        5120,
+        3380
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "unicorn-run",
+      "observation": "observations/full-map/batch-north-east.json#r001c002/observations/8",
+      "coordinate": [
+        5705,
+        4634
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "winding-water-area",
+      "observation": "observations/full-map/batch-north-east.json#r001c002/observations/23",
+      "coordinate": [
+        5100,
+        3027
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "anauroch",
+      "observation": "observations/full-map/batch-north-east.json#r001c003/observations/12",
+      "coordinate": [
+        7755,
+        4894
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "forest-of-wyrms",
+      "observation": "observations/full-map/batch-north-east.json#r001c003/observations/9",
+      "coordinate": [
+        6215,
+        3066
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "greycloak-hills",
+      "observation": "observations/full-map/batch-north-east.json#r001c003/observations/4",
+      "coordinate": [
+        7040,
+        3735
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "greypeak-mountains",
+      "observation": "observations/full-map/batch-north-east.json#r001c003/observations/0",
+      "coordinate": [
+        6434,
+        4374
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "marsh-of-chelimber",
+      "observation": "observations/full-map/batch-north-east.json#r001c003/observations/3",
+      "coordinate": [
+        6595,
+        3730
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "najara",
+      "observation": "observations/full-map/batch-north-east.json#r001c003/observations/7",
+      "coordinate": [
+        6305,
+        3277
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "northdark-wood",
+      "observation": "observations/full-map/batch-north-east.json#r001c003/observations/11",
+      "coordinate": [
+        6645,
+        2890
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "serpent-hills",
+      "observation": "observations/full-map/batch-north-east.json#r001c003/observations/5",
+      "coordinate": [
+        6176,
+        3529
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "the-plain-of-standing-stones",
+      "observation": "observations/full-map/batch-north-east.json#r001c003/observations/1",
+      "coordinate": [
+        7864,
+        4495
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "border-forest",
+      "observation": "observations/full-map/batch-north-east.json#r001c004/observations/5",
+      "coordinate": [
+        8816,
+        3864
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "cormanthor",
+      "observation": "observations/full-map/batch-north-east.json#r001c004/observations/11",
+      "coordinate": [
+        9530,
+        3125
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "desertsmouth-mountains",
+      "observation": "observations/full-map/batch-north-east.json#r001c004/observations/6",
+      "coordinate": [
+        8324,
+        3148
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "hillsfar",
+      "observation": "observations/full-map/batch-north-east.json#r001c004/observations/9",
+      "coordinate": [
+        9525,
+        3473
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "spiderhaunt-woods",
+      "observation": "observations/full-map/batch-north-east.json#r001c004/observations/7",
+      "coordinate": [
+        8560,
+        3206
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "thar",
+      "observation": "observations/full-map/batch-north-east.json#r001c004/observations/4",
+      "coordinate": [
+        9840,
+        3916
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "the-dalelands",
+      "observation": "observations/full-map/batch-north-east.json#r001c004/observations/12",
+      "coordinate": [
+        9000,
+        2870
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "the-ride",
+      "observation": "observations/full-map/batch-north-east.json#r001c004/observations/3",
+      "coordinate": [
+        9305,
+        4136
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "the-tortured-land",
+      "observation": "observations/full-map/batch-north-east.json#r001c004/observations/0",
+      "coordinate": [
+        9220,
+        4637
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "vercy-wood",
+      "observation": "observations/full-map/batch-north-east.json#r001c004/observations/2",
+      "coordinate": [
+        9850,
+        4322
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "white-peaks",
+      "observation": "observations/full-map/batch-north-east.json#r001c004/observations/1",
+      "coordinate": [
+        9000,
+        4393
+      ],
+      "anchor": "label"
+    },
+    {
+      "feature_id": "zhentil-keep",
+      "observation": "observations/full-map/batch-north-east.json#r001c004/observations/8",
+      "coordinate": [
+        9338,
+        3721
+      ],
+      "anchor": "label"
+    }
+  ],
+  "point_refinements": [
+    {
+      "feature_id": "ironmaster",
+      "previous_coordinates": [
+        3541.667,
+        6081.408
+      ],
+      "coordinates": [
+        3544,
+        6080
+      ],
+      "displacement_units": 2.725,
+      "evidence": [
+        "observations/full-map/batch-west.json#r000c001/observations/5"
+      ]
+    },
+    {
+      "feature_id": "fireshear",
+      "previous_coordinates": [
+        3558.667,
+        5832.031
+      ],
+      "coordinates": [
+        3558,
+        5832
+      ],
+      "displacement_units": 0.668,
+      "evidence": [
+        "observations/full-map/batch-west.json#r000c001/observations/6"
+      ]
+    },
+    {
+      "feature_id": "raven-rock",
+      "previous_coordinates": [
+        4116.833,
+        6016.23
+      ],
+      "coordinates": [
+        4118.5,
+        6017.0
+      ],
+      "displacement_units": 1.836,
+      "evidence": [
+        "observations/full-map/batch-west.json#r000c001/observations/7",
+        "observations/full-map/batch-north-east.json#r000c002/observations/4"
+      ]
+    },
+    {
+      "feature_id": "luskan",
+      "previous_coordinates": [
+        3941.167,
+        5701.675
+      ],
+      "coordinates": [
+        3943.0,
+        5704.5
+      ],
+      "displacement_units": 3.368,
+      "evidence": [
+        "observations/full-map/batch-west.json#r000c001/observations/9",
+        "observations/full-map/batch-north-east.json#r000c002/observations/10"
+      ]
+    },
+    {
+      "feature_id": "blackford-crossing",
+      "previous_coordinates": [
+        4009.167,
+        5713.01
+      ],
+      "coordinates": [
+        4008.5,
+        5711.0
+      ],
+      "displacement_units": 2.118,
+      "evidence": [
+        "observations/full-map/batch-west.json#r000c001/observations/10",
+        "observations/full-map/batch-north-east.json#r000c002/observations/11"
+      ]
+    },
+    {
+      "feature_id": "mirabar",
+      "previous_coordinates": [
+        4431.333,
+        5925.547
+      ],
+      "coordinates": [
+        4430,
+        5927
+      ],
+      "displacement_units": 1.972,
+      "evidence": [
+        "observations/full-map/batch-north-east.json#r000c002/observations/5"
+      ]
+    },
+    {
+      "feature_id": "morgurs-mound",
+      "previous_coordinates": [
+        4326.5,
+        5613.826
+      ],
+      "coordinates": [
+        4328,
+        5615
+      ],
+      "displacement_units": 1.905,
+      "evidence": [
+        "observations/full-map/batch-north-east.json#r000c002/observations/12"
+      ]
+    },
+    {
+      "feature_id": "gauntlgrym",
+      "previous_coordinates": [
+        4186.0,
+        5478.0
+      ],
+      "coordinates": [
+        4185.5,
+        5478.0
+      ],
+      "displacement_units": 0.5,
+      "evidence": [
+        "observations/full-map/batch-west.json#r000c001/observations/11",
+        "observations/full-map/batch-north-east.json#r000c002/observations/23"
+      ]
+    },
+    {
+      "feature_id": "mount-hotenow",
+      "previous_coordinates": [
+        4147.0,
+        5458.0
+      ],
+      "coordinates": [
+        4148.5,
+        5456.5
+      ],
+      "displacement_units": 2.121,
+      "evidence": [
+        "observations/full-map/batch-west.json#r000c001/observations/12",
+        "observations/full-map/batch-north-east.json#r000c002/observations/24"
+      ]
+    },
+    {
+      "feature_id": "helms-hold",
+      "previous_coordinates": [
+        4170.667,
+        5185.917
+      ],
+      "coordinates": [
+        4174.0,
+        5183.5
+      ],
+      "displacement_units": 4.117,
+      "evidence": [
+        "observations/full-map/batch-west.json#r000c001/observations/16",
+        "observations/full-map/batch-north-east.json#r000c002/observations/28"
+      ]
+    },
+    {
+      "feature_id": "longsaddle",
+      "previous_coordinates": [
+        4618.333,
+        5443.796
+      ],
+      "coordinates": [
+        4618,
+        5443
+      ],
+      "displacement_units": 0.863,
+      "evidence": [
+        "observations/full-map/batch-north-east.json#r000c002/observations/25"
+      ]
+    },
+    {
+      "feature_id": "triboar",
+      "previous_coordinates": [
+        4751.5,
+        5134.908
+      ],
+      "coordinates": [
+        4753,
+        5136
+      ],
+      "displacement_units": 1.855,
+      "evidence": [
+        "observations/full-map/batch-north-east.json#r000c002/observations/31"
+      ]
+    },
+    {
+      "feature_id": "yartar",
+      "previous_coordinates": [
+        4961.167,
+        5112.237
+      ],
+      "coordinates": [
+        4962,
+        5116
+      ],
+      "displacement_units": 3.854,
+      "evidence": [
+        "observations/full-map/batch-north-east.json#r000c002/observations/32"
+      ]
+    },
+    {
+      "feature_id": "flint-rock",
+      "previous_coordinates": [
+        5015.0,
+        5310.605
+      ],
+      "coordinates": [
+        5016,
+        5260
+      ],
+      "displacement_units": 50.615,
+      "evidence": [
+        "observations/full-map/batch-north-east.json#r000c002/observations/30"
+      ]
+    },
+    {
+      "feature_id": "thornhold",
+      "previous_coordinates": [
+        4301.0,
+        4517.132
+      ],
+      "coordinates": [
+        4301.5,
+        4516.5
+      ],
+      "displacement_units": 0.806,
+      "evidence": [
+        "observations/full-map/batch-west.json#r000c001/observations/19",
+        "observations/full-map/batch-north-east.json#r000c002/observations/37",
+        "observations/full-map/batch-west.json#r001c001/observations/1",
+        "observations/full-map/batch-north-east.json#r001c002/observations/3"
+      ]
+    },
+    {
+      "feature_id": "amphail",
+      "previous_coordinates": [
+        4626.833,
+        4383.942
+      ],
+      "coordinates": [
+        4627,
+        4384
+      ],
+      "displacement_units": 0.177,
+      "evidence": [
+        "observations/full-map/batch-north-east.json#r001c002/observations/5"
+      ]
+    },
+    {
+      "feature_id": "waterdeep",
+      "previous_coordinates": [
+        4607.0,
+        4148.733
+      ],
+      "coordinates": [
+        4608,
+        4149
+      ],
+      "displacement_units": 1.035,
+      "evidence": [
+        "observations/full-map/batch-north-east.json#r001c002/observations/6"
+      ]
+    },
+    {
+      "feature_id": "daggerford",
+      "previous_coordinates": [
+        4932.833,
+        3930.528
+      ],
+      "coordinates": [
+        4936,
+        3928
+      ],
+      "displacement_units": 4.052,
+      "evidence": [
+        "observations/full-map/batch-north-east.json#r001c002/observations/7"
+      ]
+    },
+    {
+      "feature_id": "secomber",
+      "previous_coordinates": [
+        5352.167,
+        4094.891
+      ],
+      "coordinates": [
+        5353,
+        4094
+      ],
+      "displacement_units": 1.22,
+      "evidence": [
+        "observations/full-map/batch-north-east.json#r001c002/observations/10"
+      ]
+    },
+    {
+      "feature_id": "mithral-hall",
+      "previous_coordinates": [
+        5431.5,
+        5803.693
+      ],
+      "coordinates": [
+        5425,
+        5806
+      ],
+      "displacement_units": 6.897,
+      "evidence": [
+        "observations/full-map/batch-north-east.json#r000c002/observations/16"
+      ]
+    },
+    {
+      "feature_id": "settlestone",
+      "previous_coordinates": [
+        5411.667,
+        5778.188
+      ],
+      "coordinates": [
+        5411,
+        5777
+      ],
+      "displacement_units": 1.362,
+      "evidence": [
+        "observations/full-map/batch-north-east.json#r000c002/observations/17"
+      ]
+    },
+    {
+      "feature_id": "silverymoon",
+      "previous_coordinates": [
+        5661.0,
+        5576.986
+      ],
+      "coordinates": [
+        5663,
+        5577
+      ],
+      "displacement_units": 2.0,
+      "evidence": [
+        "observations/full-map/batch-north-east.json#r000c002/observations/21"
+      ]
+    },
+    {
+      "feature_id": "sundabar",
+      "previous_coordinates": [
+        6080.333,
+        5616.66
+      ],
+      "coordinates": [
+        6080.0,
+        5616.0
+      ],
+      "displacement_units": 0.739,
+      "evidence": [
+        "observations/full-map/batch-north-east.json#r000c002/observations/22",
+        "observations/full-map/batch-north-east.json#r000c003/observations/8"
+      ]
+    },
+    {
+      "feature_id": "stone-stand",
+      "previous_coordinates": [
+        6006.667,
+        5415.457
+      ],
+      "coordinates": [
+        6009.0,
+        5414.0
+      ],
+      "displacement_units": 2.751,
+      "evidence": [
+        "observations/full-map/batch-north-east.json#r000c002/observations/41",
+        "observations/full-map/batch-north-east.json#r000c003/observations/12"
+      ]
+    },
+    {
+      "feature_id": "uttersea",
+      "previous_coordinates": [
+        1124.833,
+        6138.085
+      ],
+      "coordinates": [
+        1122,
+        6136
+      ],
+      "displacement_units": 3.518,
+      "evidence": [
+        "observations/full-map/batch-west.json#r000c000/observations/0"
+      ]
+    },
+    {
+      "feature_id": "ruins-of-ascarl",
+      "previous_coordinates": [
+        1484.667,
+        5483.469
+      ],
+      "coordinates": [
+        1485,
+        5484
+      ],
+      "displacement_units": 0.627,
+      "evidence": [
+        "observations/full-map/batch-west.json#r000c000/observations/2"
+      ]
+    },
+    {
+      "feature_id": "ulf-of-thuger",
+      "previous_coordinates": [
+        1464.833,
+        5389.953
+      ],
+      "coordinates": [
+        1462,
+        5388
+      ],
+      "displacement_units": 3.441,
+      "evidence": [
+        "observations/full-map/batch-west.json#r000c000/observations/5"
+      ]
+    },
+    {
+      "feature_id": "vilkstead",
+      "previous_coordinates": [
+        1680.167,
+        5310.605
+      ],
+      "coordinates": [
+        1677,
+        5306
+      ],
+      "displacement_units": 5.589,
+      "evidence": [
+        "observations/full-map/batch-west.json#r000c000/observations/7"
+      ]
+    },
+    {
+      "feature_id": "gundbarg",
+      "previous_coordinates": [
+        2762.5,
+        5265.264
+      ],
+      "coordinates": [
+        2763,
+        5272
+      ],
+      "displacement_units": 6.755,
+      "evidence": [
+        "observations/full-map/batch-west.json#r000c001/observations/13"
+      ]
+    },
+    {
+      "feature_id": "ruathym",
+      "previous_coordinates": [
+        2603.833,
+        4137.398
+      ],
+      "coordinates": [
+        2604,
+        4139
+      ],
+      "displacement_units": 1.611,
+      "evidence": [
+        "observations/full-map/batch-west.json#r001c001/observations/3"
+      ]
+    },
+    {
+      "feature_id": "menzoberranzan",
+      "previous_coordinates": [
+        5491.0,
+        5809.36
+      ],
+      "coordinates": [
+        5492,
+        5809
+      ],
+      "displacement_units": 1.063,
+      "evidence": [
+        "observations/full-map/batch-north-east.json#r000c002/observations/18"
+      ]
+    },
+    {
+      "feature_id": "one-stone",
+      "previous_coordinates": [
+        5689.333,
+        5837.699
+      ],
+      "coordinates": [
+        5690,
+        5836
+      ],
+      "displacement_units": 1.825,
+      "evidence": [
+        "observations/full-map/batch-north-east.json#r000c002/observations/19"
+      ]
+    },
+    {
+      "feature_id": "beorunnas-well",
+      "previous_coordinates": [
+        5935.833,
+        6072.907
+      ],
+      "coordinates": [
+        5935.0,
+        6073.0
+      ],
+      "displacement_units": 0.838,
+      "evidence": [
+        "observations/full-map/batch-north-east.json#r000c002/observations/15",
+        "observations/full-map/batch-north-east.json#r000c003/observations/1"
+      ]
+    },
+    {
+      "feature_id": "citadel-felbarr",
+      "previous_coordinates": [
+        5981.167,
+        5832.031
+      ],
+      "coordinates": [
+        5982.0,
+        5831.0
+      ],
+      "displacement_units": 1.325,
+      "evidence": [
+        "observations/full-map/batch-north-east.json#r000c002/observations/20",
+        "observations/full-map/batch-north-east.json#r000c003/observations/6"
+      ]
+    },
+    {
+      "feature_id": "grandfather-tree",
+      "previous_coordinates": [
+        5712.0,
+        5168.914
+      ],
+      "coordinates": [
+        5712,
+        5167
+      ],
+      "displacement_units": 1.914,
+      "evidence": [
+        "observations/full-map/batch-north-east.json#r000c002/observations/42"
+      ]
+    },
+    {
+      "feature_id": "karse",
+      "previous_coordinates": [
+        5865.0,
+        4964.878
+      ],
+      "coordinates": [
+        5865.5,
+        4965.0
+      ],
+      "displacement_units": 0.515,
+      "evidence": [
+        "observations/full-map/batch-north-east.json#r000c002/observations/47",
+        "observations/full-map/batch-north-east.json#r000c003/observations/16"
+      ]
+    },
+    {
+      "feature_id": "castle-hartwick",
+      "previous_coordinates": [
+        6632.833,
+        6143.753
+      ],
+      "coordinates": [
+        6632,
+        6144
+      ],
+      "displacement_units": 0.869,
+      "evidence": [
+        "observations/full-map/batch-north-east.json#r000c003/observations/2"
+      ]
+    },
+    {
+      "feature_id": "citadel-adbar",
+      "previous_coordinates": [
+        6542.167,
+        5936.883
+      ],
+      "coordinates": [
+        6543,
+        5937
+      ],
+      "displacement_units": 0.841,
+      "evidence": [
+        "observations/full-map/batch-north-east.json#r000c003/observations/5"
+      ]
+    },
+    {
+      "feature_id": "ascore",
+      "previous_coordinates": [
+        6768.833,
+        5721.511
+      ],
+      "coordinates": [
+        6769,
+        5722
+      ],
+      "displacement_units": 0.517,
+      "evidence": [
+        "observations/full-map/batch-north-east.json#r000c003/observations/7"
+      ]
+    },
+    {
+      "feature_id": "hellgate-dell",
+      "previous_coordinates": [
+        6375.0,
+        5327.608
+      ],
+      "coordinates": [
+        6375,
+        5327
+      ],
+      "displacement_units": 0.608,
+      "evidence": [
+        "observations/full-map/batch-north-east.json#r000c003/observations/13"
+      ]
+    },
+    {
+      "feature_id": "orogoth",
+      "previous_coordinates": [
+        5947.0,
+        3740.0
+      ],
+      "coordinates": [
+        5946.0,
+        3740.0
+      ],
+      "displacement_units": 1.0,
+      "evidence": [
+        "observations/full-map/batch-north-east.json#r001c002/observations/19",
+        "observations/full-map/batch-north-east.json#r001c003/observations/2"
+      ]
+    },
+    {
+      "feature_id": "trollclaw-ford",
+      "previous_coordinates": [
+        5535.0,
+        2960.0
+      ],
+      "coordinates": [
+        5535.5,
+        2960.5
+      ],
+      "displacement_units": 0.707,
+      "evidence": [
+        "observations/full-map/batch-north-east.json#r001c002/observations/26",
+        "observations/full-map/batch-south-east.json#r002c002/observations/5"
+      ]
+    },
+    {
+      "feature_id": "boareskyr-bridge",
+      "previous_coordinates": [
+        5910.333,
+        3018.033
+      ],
+      "coordinates": [
+        5911.0,
+        3019.0
+      ],
+      "displacement_units": 1.175,
+      "evidence": [
+        "observations/full-map/batch-north-east.json#r001c002/observations/25",
+        "observations/full-map/batch-north-east.json#r001c003/observations/10",
+        "observations/full-map/batch-south-east.json#r002c002/observations/6",
+        "observations/full-map/batch-south-east.json#r002c003/observations/2"
+      ]
+    },
+    {
+      "feature_id": "ssthartissssun",
+      "previous_coordinates": [
+        6448.667,
+        3338.257
+      ],
+      "coordinates": [
+        6450,
+        3339
+      ],
+      "displacement_units": 1.526,
+      "evidence": [
+        "observations/full-map/batch-north-east.json#r001c003/observations/8"
+      ]
+    },
+    {
+      "feature_id": "evereska",
+      "previous_coordinates": [
+        7029.5,
+        3542.293
+      ],
+      "coordinates": [
+        7032,
+        3544
+      ],
+      "displacement_units": 3.027,
+      "evidence": [
+        "observations/full-map/batch-north-east.json#r001c003/observations/6"
+      ]
+    },
+    {
+      "feature_id": "hardbuckler",
+      "previous_coordinates": [
+        6547.833,
+        2779.991
+      ],
+      "coordinates": [
+        6548,
+        2778
+      ],
+      "displacement_units": 1.998,
+      "evidence": [
+        "observations/full-map/batch-south-east.json#r002c003/observations/5"
+      ]
+    },
+    {
+      "feature_id": "triel",
+      "previous_coordinates": [
+        6312.667,
+        2541.949
+      ],
+      "coordinates": [
+        6313,
+        2542
+      ],
+      "displacement_units": 0.337,
+      "evidence": [
+        "observations/full-map/batch-south-east.json#r002c003/observations/7"
+      ]
+    },
+    {
+      "feature_id": "elturel",
+      "previous_coordinates": [
+        6069.0,
+        2485.273
+      ],
+      "coordinates": [
+        6069.0,
+        2486.5
+      ],
+      "displacement_units": 1.227,
+      "evidence": [
+        "observations/full-map/batch-south-east.json#r002c002/observations/12",
+        "observations/full-map/batch-south-east.json#r002c003/observations/8"
+      ]
+    },
+    {
+      "feature_id": "fort-morninglord",
+      "previous_coordinates": [
+        5955.667,
+        2434.264
+      ],
+      "coordinates": [
+        5957.5,
+        2433.5
+      ],
+      "displacement_units": 1.986,
+      "evidence": [
+        "observations/full-map/batch-south-east.json#r002c002/observations/13",
+        "observations/full-map/batch-south-east.json#r002c003/observations/9"
+      ]
+    },
+    {
+      "feature_id": "scornubel",
+      "previous_coordinates": [
+        6485.5,
+        2417.261
+      ],
+      "coordinates": [
+        6485,
+        2418
+      ],
+      "displacement_units": 0.892,
+      "evidence": [
+        "observations/full-map/batch-south-east.json#r002c003/observations/10"
+      ]
+    },
+    {
+      "feature_id": "baldurs-gate",
+      "previous_coordinates": [
+        5349.333,
+        2332.246
+      ],
+      "coordinates": [
+        5350,
+        2331
+      ],
+      "displacement_units": 1.413,
+      "evidence": [
+        "observations/full-map/batch-south-east.json#r002c002/observations/11"
+      ]
+    },
+    {
+      "feature_id": "darkhold",
+      "previous_coordinates": [
+        6984.167,
+        2550.451
+      ],
+      "coordinates": [
+        6984,
+        2551
+      ],
+      "displacement_units": 0.574,
+      "evidence": [
+        "observations/full-map/batch-south-east.json#r002c003/observations/14"
+      ]
+    },
+    {
+      "feature_id": "myth-drannor",
+      "previous_coordinates": [
+        9350.0,
+        3267.411
+      ],
+      "coordinates": [
+        9351.0,
+        3269.5
+      ],
+      "displacement_units": 2.316,
+      "evidence": [
+        "observations/full-map/batch-north-east.json#r001c004/observations/10",
+        "observations/full-map/batch-south-east.json#r002c004/observations/2"
+      ]
+    },
+    {
+      "feature_id": "candlekeep",
+      "previous_coordinates": [
+        5190.667,
+        1839.158
+      ],
+      "coordinates": [
+        5190.0,
+        1837.0
+      ],
+      "displacement_units": 2.259,
+      "evidence": [
+        "observations/full-map/batch-south-east.json#r002c002/observations/17",
+        "observations/full-map/batch-south-east.json#r003c002/observations/0"
+      ]
+    },
+    {
+      "feature_id": "berdusk",
+      "previous_coordinates": [
+        6513.833,
+        2054.53
+      ],
+      "coordinates": [
+        6516.0,
+        2052.0
+      ],
+      "displacement_units": 3.331,
+      "evidence": [
+        "observations/full-map/batch-south-east.json#r002c003/observations/20",
+        "observations/full-map/batch-south-east.json#r003c003/observations/0"
+      ]
+    },
+    {
+      "feature_id": "rogarsheim",
+      "previous_coordinates": [
+        2918.333,
+        2890.511
+      ],
+      "coordinates": [
+        2916.0,
+        2889.0
+      ],
+      "displacement_units": 2.78,
+      "evidence": [
+        "observations/full-map/batch-west.json#r001c001/observations/13",
+        "observations/full-map/batch-west.json#r002c001/observations/4"
+      ]
+    },
+    {
+      "feature_id": "iron-keep",
+      "previous_coordinates": [
+        3136.5,
+        2666.638
+      ],
+      "coordinates": [
+        3137,
+        2668
+      ],
+      "displacement_units": 1.451,
+      "evidence": [
+        "observations/full-map/batch-west.json#r002c001/observations/7"
+      ]
+    },
+    {
+      "feature_id": "caer-moray",
+      "previous_coordinates": [
+        2841.833,
+        2473.937
+      ],
+      "coordinates": [
+        2840,
+        2472
+      ],
+      "displacement_units": 2.667,
+      "evidence": [
+        "observations/full-map/batch-west.json#r002c001/observations/11"
+      ]
+    },
+    {
+      "feature_id": "dynnegall",
+      "previous_coordinates": [
+        2861.667,
+        2420.094
+      ],
+      "coordinates": [
+        2860,
+        2422
+      ],
+      "displacement_units": 2.532,
+      "evidence": [
+        "observations/full-map/batch-west.json#r002c001/observations/12"
+      ]
+    },
+    {
+      "feature_id": "farview",
+      "previous_coordinates": [
+        2779.5,
+        2349.249
+      ],
+      "coordinates": [
+        2779,
+        2350
+      ],
+      "displacement_units": 0.902,
+      "evidence": [
+        "observations/full-map/batch-west.json#r002c001/observations/13"
+      ]
+    },
+    {
+      "feature_id": "caer-corwell",
+      "previous_coordinates": [
+        3269.667,
+        2071.533
+      ],
+      "coordinates": [
+        3269.0,
+        2073.0
+      ],
+      "displacement_units": 1.612,
+      "evidence": [
+        "observations/full-map/batch-west.json#r002c001/observations/17",
+        "observations/full-map/batch-west.json#r003c001/observations/1"
+      ]
+    },
+    {
+      "feature_id": "caer-westphal",
+      "previous_coordinates": [
+        3674.833,
+        2046.028
+      ],
+      "coordinates": [
+        3672.0,
+        2045.0
+      ],
+      "displacement_units": 3.014,
+      "evidence": [
+        "observations/full-map/batch-west.json#r002c001/observations/19",
+        "observations/full-map/batch-west.json#r003c001/observations/0"
+      ]
+    },
+    {
+      "feature_id": "warlocks-crypt",
+      "previous_coordinates": [
+        5078.0,
+        3218.0
+      ],
+      "coordinates": [
+        5078.0,
+        3220.0
+      ],
+      "displacement_units": 2.0,
+      "evidence": [
+        "observations/full-map/batch-north-east.json#r001c002/observations/14",
+        "observations/full-map/batch-south-east.json#r002c002/observations/0"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "tiles": [
+    {
+      "tile_id": "r000c000",
+      "bounds_px": [
+        0,
+        0,
+        2400,
+        2100
+      ],
+      "reviewed": true,
+      "unresolved": [],
+      "observations": 9,
+      "cache_file": "batch-west.json"
+    },
+    {
+      "tile_id": "r000c001",
+      "bounds_px": [
+        1950,
+        0,
+        4350,
+        2100
+      ],
+      "reviewed": true,
+      "unresolved": [
+        "Clipped eastern-edge labels (Morgur's Mound, Neverwinter Wood, Sword Mountains, Mirabar, River …); review in adjacent r000c002. Clipped Purple Rocks label at western edge is fully recorded in r000c000."
+      ],
+      "observations": 20,
+      "cache_file": "batch-west.json"
+    },
+    {
+      "tile_id": "r000c002",
+      "bounds_px": [
+        3900,
+        0,
+        6300,
+        2100
+      ],
+      "reviewed": true,
+      "unresolved": [],
+      "observations": 49,
+      "cache_file": "batch-north-east.json"
+    },
+    {
+      "tile_id": "r000c003",
+      "bounds_px": [
+        5850,
+        0,
+        8250,
+        2100
+      ],
+      "reviewed": true,
+      "unresolved": [],
+      "observations": 18,
+      "cache_file": "batch-north-east.json"
+    },
+    {
+      "tile_id": "r000c004",
+      "bounds_px": [
+        7800,
+        0,
+        10200,
+        2100
+      ],
+      "reviewed": true,
+      "unresolved": [],
+      "observations": 3,
+      "cache_file": "batch-north-east.json"
+    },
+    {
+      "tile_id": "r001c000",
+      "bounds_px": [
+        0,
+        1650,
+        2400,
+        3750
+      ],
+      "reviewed": true,
+      "unresolved": [],
+      "observations": 1,
+      "cache_file": "batch-west.json"
+    },
+    {
+      "tile_id": "r001c001",
+      "bounds_px": [
+        1950,
+        1650,
+        4350,
+        3750
+      ],
+      "reviewed": true,
+      "unresolved": [
+        "Eastern-edge cropped labels Sword Mountains and Waterdeep fully visible in adjacent r001c002."
+      ],
+      "observations": 14,
+      "cache_file": "batch-west.json"
+    },
+    {
+      "tile_id": "r001c002",
+      "bounds_px": [
+        3900,
+        1650,
+        6300,
+        3750
+      ],
+      "reviewed": true,
+      "unresolved": [],
+      "observations": 27,
+      "cache_file": "batch-north-east.json"
+    },
+    {
+      "tile_id": "r001c003",
+      "bounds_px": [
+        5850,
+        1650,
+        8250,
+        3750
+      ],
+      "reviewed": true,
+      "unresolved": [],
+      "observations": 13,
+      "cache_file": "batch-north-east.json"
+    },
+    {
+      "tile_id": "r001c004",
+      "bounds_px": [
+        7800,
+        1650,
+        10200,
+        3750
+      ],
+      "reviewed": true,
+      "unresolved": [],
+      "observations": 13,
+      "cache_file": "batch-north-east.json"
+    },
+    {
+      "tile_id": "r002c000",
+      "bounds_px": [
+        0,
+        3300,
+        2400,
+        5400
+      ],
+      "reviewed": true,
+      "unresolved": [
+        "Evermeet is a westward off-map directional label; no in-frame feature geometry or location."
+      ],
+      "observations": 1,
+      "cache_file": "batch-west.json"
+    },
+    {
+      "tile_id": "r002c001",
+      "bounds_px": [
+        1950,
+        3300,
+        4350,
+        5400
+      ],
+      "reviewed": true,
+      "unresolved": [],
+      "observations": 20,
+      "cache_file": "batch-west.json"
+    },
+    {
+      "tile_id": "r002c002",
+      "bounds_px": [
+        3900,
+        3300,
+        6300,
+        5400
+      ],
+      "reviewed": true,
+      "unresolved": [
+        "Forest of Wyrms, Najara, Elturgard, Trielta Hills clipped on right; full records on overlapping neighboring tile(s). Label ending Castle clipped at top; full label on north tile.",
+        "The Nelanther clipped at bottom; full record in r003c002."
+      ],
+      "observations": 19,
+      "cache_file": "batch-south-east.json"
+    },
+    {
+      "tile_id": "r002c003",
+      "bounds_px": [
+        5850,
+        3300,
+        8250,
+        5400
+      ],
+      "reviewed": true,
+      "unresolved": [
+        "Sunset Mountains also printed over southern section at [1276,1121]; same feature label repeated rather than another identity.",
+        "Clipped Ss'thar'tiss'ssun appears at top; full label on north tile.",
+        "Cormyr, Desertsmouth Mountains, Fields of the Dead and Wood of Sharp Teeth clipped at edges; full records in neighboring tiles."
+      ],
+      "observations": 33,
+      "cache_file": "batch-south-east.json"
+    },
+    {
+      "tile_id": "r002c004",
+      "bounds_px": [
+        7800,
+        3300,
+        10200,
+        5400
+      ],
+      "reviewed": true,
+      "unresolved": [
+        "Marsember, Lake of Dragons, The Storm Horns clipped at left; full records in neighboring tile(s).",
+        "No labels on several road segments and rivers; no names inferred."
+      ],
+      "observations": 21,
+      "cache_file": "batch-south-east.json"
+    },
+    {
+      "tile_id": "r003c000",
+      "bounds_px": [
+        0,
+        4500,
+        2400,
+        6600
+      ],
+      "reviewed": true,
+      "unresolved": [],
+      "observations": 0,
+      "cache_file": "batch-west.json"
+    },
+    {
+      "tile_id": "r003c001",
+      "bounds_px": [
+        1950,
+        4500,
+        4350,
+        6600
+      ],
+      "reviewed": true,
+      "unresolved": [
+        "The Nelanther label clipped at eastern edge, fully visible in adjacent tile r003c002; Caer Corwell label cropped but confirmed in r002c001."
+      ],
+      "observations": 2,
+      "cache_file": "batch-west.json"
+    },
+    {
+      "tile_id": "r003c002",
+      "bounds_px": [
+        3900,
+        4500,
+        6300,
+        6600
+      ],
+      "reviewed": true,
+      "unresolved": [
+        "Forest of Tethir clipped to right; full record in r003c003.",
+        "Wood of Sharp Teeth cropped at top; full record in r002c002.",
+        "Dotted road through Amn and many rivers are unlabeled; no names inferred."
+      ],
+      "observations": 6,
+      "cache_file": "batch-south-east.json"
+    },
+    {
+      "tile_id": "r003c003",
+      "bounds_px": [
+        5850,
+        4500,
+        8250,
+        6600
+      ],
+      "reviewed": true,
+      "unresolved": [
+        "The Shining Plains clipped at right; full record in r003c004.",
+        "Wood of Sharp Teeth clipped upper-left; full record r002c002.",
+        "Unnamed rivers and roads intentionally not given inferred names."
+      ],
+      "observations": 19,
+      "cache_file": "batch-south-east.json"
+    },
+    {
+      "tile_id": "r003c004",
+      "bounds_px": [
+        7800,
+        4500,
+        10200,
+        6600
+      ],
+      "reviewed": true,
+      "unresolved": [
+        "Lake of Dragons clipped at left; full record r003c003.",
+        "Unnamed rivers, lakes and roads intentionally not given inferred names."
+      ],
+      "observations": 14,
+      "cache_file": "batch-south-east.json"
+    }
+  ],
+  "reported_relations": [
+    {
+      "name": "Blackford Road",
+      "from": "Luskan",
+      "to": "Mirabar",
+      "evidence": "red dotted road through Blackford Crossing visibly connects the point markers",
+      "tile_id": "r000c002"
+    },
+    {
+      "name": "Long Road",
+      "from": "Mirabar",
+      "to": "Longsaddle",
+      "evidence": "red dotted road directly connects markers",
+      "tile_id": "r000c002"
+    },
+    {
+      "name": "Long Road",
+      "from": "Longsaddle",
+      "to": "Triboar",
+      "evidence": "red dotted road directly connects markers",
+      "tile_id": "r000c002"
+    },
+    {
+      "name": "High Road",
+      "from": "Luskan",
+      "to": "Neverwinter",
+      "evidence": "red dotted coastline road visibly connects markers",
+      "tile_id": "r000c002"
+    },
+    {
+      "name": "High Road",
+      "from": "Neverwinter",
+      "to": "Thornhold",
+      "evidence": "red dotted coastline road runs past Mere of Dead Men and connects markers",
+      "tile_id": "r000c002"
+    },
+    {
+      "name": "Long Road",
+      "from": "Amphail",
+      "to": "Waterdeep",
+      "evidence": "red dotted road connects markers directly",
+      "tile_id": "r001c002"
+    },
+    {
+      "name": "Trade Way",
+      "from": "Waterdeep",
+      "to": "Daggerford",
+      "evidence": "red dotted road directly connects markers",
+      "tile_id": "r001c002"
+    },
+    {
+      "name": "Trade Way",
+      "from": "Daggerford",
+      "to": "Dragonspear Castle",
+      "evidence": "red dotted road connects markers via the Trade Way label",
+      "tile_id": "r001c002"
+    },
+    {
+      "name": "High Road",
+      "from": "Thornhold",
+      "to": "Waterdeep",
+      "evidence": "red dotted coastline road passes adjacent to Thornhold and connects Waterdeep",
+      "tile_id": "r001c002"
+    },
+    {
+      "name": "Winding Water",
+      "from": "Trollclaw Ford",
+      "to": "Boareskyr Bridge",
+      "evidence": "river visibly winds between two named crossings",
+      "tile_id": "r001c002"
+    },
+    {
+      "name": "Unicorn Run",
+      "from": "Unicorn Run",
+      "to": "Delimbiyr River",
+      "evidence": "visible confluence adjacent to Secomber",
+      "tile_id": "r001c002"
+    },
+    {
+      "name": "Winding Water",
+      "to": "Boareskyr Bridge",
+      "evidence": "Both adjacent to connected Winding Water river symbol.",
+      "from": "Trollclaw Ford",
+      "tile_id": "r002c002"
+    },
+    {
+      "name": "River Chionthar",
+      "to": "Elturel",
+      "evidence": "Both marked beside uninterrupted labeled river; Fort Morninglord is near its southern bank.",
+      "from": "Baldur’s Gate",
+      "tile_id": "r002c002"
+    },
+    {
+      "name": "Coast Way",
+      "to": "Candlekeep",
+      "evidence": "Labeled dotted road departs Baldur’s Gate and passes east of Candlekeep (not connected directly to site marker).",
+      "from": "Baldur’s Gate",
+      "tile_id": "r002c002"
+    },
+    {
+      "name": "Trade Way",
+      "to": "Scornubel",
+      "evidence": "Dotted labeled route directly passes both point markers.",
+      "from": "Triel",
+      "tile_id": "r002c003"
+    },
+    {
+      "name": "River Chionthar",
+      "to": "Scornubel",
+      "evidence": "Connected river along both marked locations.",
+      "from": "Elturel",
+      "tile_id": "r002c003"
+    },
+    {
+      "name": "River Chionthar",
+      "to": "Berdusk",
+      "evidence": "Connected southern branch along marked sites.",
+      "from": "Scornubel",
+      "tile_id": "r002c003"
+    },
+    {
+      "name": "River Chionthar",
+      "to": "Iriaebor",
+      "evidence": "Connected river continues east beneath Iriaebor label; no point symbol at Iriaebor.",
+      "from": "Berdusk",
+      "tile_id": "r002c003"
+    },
+    {
+      "name": "High Road",
+      "from": "Luskan",
+      "to": "Neverwinter",
+      "evidence": "Continuous dashed red road drawn from Luskan via the coast to Neverwinter; labelled High Road farther south.",
+      "tile_id": "r000c001"
+    }
+  ],
+  "scope": "Full-frame visual review is not proof every printed label, route, or terrain boundary was identified."
+}

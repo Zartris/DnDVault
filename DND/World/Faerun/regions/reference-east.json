@@ -1,0 +1,606 @@
+{
+  "schema_version": "1.0",
+  "kind": "region",
+  "id": "reference-east",
+  "status": "incomplete",
+  "features": [
+    {
+      "id": "menzoberranzan",
+      "name": "Menzoberranzan",
+      "category": "named-site",
+      "status": "incomplete",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5492,
+          5809
+        ]
+      },
+      "geometry_accuracy": "approximate",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-lowres-map",
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/east.json#/2; low-resolution pixel anchor [1938, 279]; observation confidence high; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-north-east.json#r000c002/observations/18"
+      }
+    },
+    {
+      "id": "one-stone",
+      "name": "One Stone",
+      "category": "named-site",
+      "status": "incomplete",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5690,
+          5836
+        ]
+      },
+      "geometry_accuracy": "approximate",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-lowres-map",
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/east.json#/3; low-resolution pixel anchor [2008, 269]; observation confidence high; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-north-east.json#r000c002/observations/19"
+      }
+    },
+    {
+      "id": "beorunnas-well",
+      "name": "Beorunna's Well",
+      "category": "named-site",
+      "status": "incomplete",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5935.0,
+          6073.0
+        ]
+      },
+      "geometry_accuracy": "approximate",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-lowres-map",
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/east.json#/5; low-resolution pixel anchor [2095, 186]; observation confidence high; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-north-east.json#r000c002/observations/15, observations/full-map/batch-north-east.json#r000c003/observations/1"
+      }
+    },
+    {
+      "id": "citadel-felbarr",
+      "name": "Citadel Felbarr",
+      "category": "fortification",
+      "status": "incomplete",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5982.0,
+          5831.0
+        ]
+      },
+      "geometry_accuracy": "approximate",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-lowres-map",
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/east.json#/6; low-resolution pixel anchor [2111, 271]; observation confidence high; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-north-east.json#r000c002/observations/20, observations/full-map/batch-north-east.json#r000c003/observations/6"
+      }
+    },
+    {
+      "id": "grandfather-tree",
+      "name": "Grandfather Tree",
+      "category": "landmark",
+      "status": "incomplete",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5712,
+          5167
+        ]
+      },
+      "geometry_accuracy": "approximate",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-lowres-map",
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/east.json#/9; low-resolution pixel anchor [2016, 505]; observation confidence high; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-north-east.json#r000c002/observations/42"
+      }
+    },
+    {
+      "id": "karse",
+      "name": "Karse",
+      "category": "named-site",
+      "status": "incomplete",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5865.5,
+          4965.0
+        ]
+      },
+      "geometry_accuracy": "approximate",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-lowres-map",
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/east.json#/10; low-resolution pixel anchor [2070, 577]; observation confidence high; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-north-east.json#r000c002/observations/47, observations/full-map/batch-north-east.json#r000c003/observations/16"
+      }
+    },
+    {
+      "id": "castle-hartwick",
+      "name": "Castle Hartwick",
+      "category": "fortification",
+      "status": "incomplete",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6632,
+          6144
+        ]
+      },
+      "geometry_accuracy": "approximate",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-lowres-map",
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/east.json#/11; low-resolution pixel anchor [2341, 161]; observation confidence high; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-north-east.json#r000c003/observations/2"
+      }
+    },
+    {
+      "id": "citadel-adbar",
+      "name": "Citadel Adbar",
+      "category": "fortification",
+      "status": "incomplete",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6543,
+          5937
+        ]
+      },
+      "geometry_accuracy": "approximate",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-lowres-map",
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/east.json#/12; low-resolution pixel anchor [2309, 234]; observation confidence high; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-north-east.json#r000c003/observations/5"
+      }
+    },
+    {
+      "id": "ascore",
+      "name": "Ascore",
+      "category": "named-site",
+      "status": "incomplete",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6769,
+          5722
+        ]
+      },
+      "geometry_accuracy": "approximate",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-lowres-map",
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/east.json#/13; low-resolution pixel anchor [2389, 310]; observation confidence high; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-north-east.json#r000c003/observations/7"
+      }
+    },
+    {
+      "id": "hellgate-dell",
+      "name": "Hellgate Dell",
+      "category": "named-site",
+      "status": "incomplete",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6375,
+          5327
+        ]
+      },
+      "geometry_accuracy": "approximate",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-lowres-map",
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/east.json#/14; low-resolution pixel anchor [2250, 449]; observation confidence high; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-north-east.json#r000c003/observations/13"
+      }
+    },
+    {
+      "id": "orogoth",
+      "name": "Orogoth",
+      "category": "named-site",
+      "status": "incomplete",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5946.0,
+          3740.0
+        ]
+      },
+      "geometry_accuracy": "approximate",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-lowres-map",
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/east.json#/16; observations/west-medium-additions.json#/observations/11; medium-resolution pixel anchor [5947, 2860]; observation confidence medium; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-north-east.json#r001c002/observations/19, observations/full-map/batch-north-east.json#r001c003/observations/2"
+      }
+    },
+    {
+      "id": "dragonspear-castle",
+      "name": "Dragonspear Castle",
+      "category": "fortification",
+      "status": "incomplete",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5499.0,
+          3371.0
+        ]
+      },
+      "geometry_accuracy": "approximate",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-lowres-map",
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/east.json#/17; observations/west-medium-additions.json#/observations/5; medium-resolution pixel anchor [5499, 3229]; observation confidence high; visual marker estimate"
+      }
+    },
+    {
+      "id": "trollclaw-ford",
+      "name": "Trollclaw Ford",
+      "category": "landmark",
+      "status": "incomplete",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5535.5,
+          2960.5
+        ]
+      },
+      "geometry_accuracy": "approximate",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-lowres-map",
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/east.json#/18; observations/west-medium-additions.json#/observations/9; medium-resolution pixel anchor [5535, 3640]; observation confidence high; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-north-east.json#r001c002/observations/26, observations/full-map/batch-south-east.json#r002c002/observations/5"
+      }
+    },
+    {
+      "id": "boareskyr-bridge",
+      "name": "Boareskyr Bridge",
+      "category": "landmark",
+      "status": "incomplete",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5911.0,
+          3019.0
+        ]
+      },
+      "geometry_accuracy": "approximate",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-lowres-map",
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/east.json#/19; low-resolution pixel anchor [2086, 1264]; observation confidence high; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-north-east.json#r001c002/observations/25, observations/full-map/batch-north-east.json#r001c003/observations/10, observations/full-map/batch-south-east.json#r002c002/observations/6, observations/full-map/batch-south-east.json#r002c003/observations/2"
+      }
+    },
+    {
+      "id": "ssthartissssun",
+      "name": "Ss’thar’tiss’ssun",
+      "category": "named-site",
+      "status": "incomplete",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6450,
+          3339
+        ]
+      },
+      "geometry_accuracy": "approximate",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-lowres-map",
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/east.json#/20; low-resolution pixel anchor [2276, 1151]; observation confidence medium; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-north-east.json#r001c003/observations/8"
+      }
+    },
+    {
+      "id": "evereska",
+      "name": "Evereska",
+      "category": "settlement",
+      "status": "incomplete",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7032,
+          3544
+        ]
+      },
+      "geometry_accuracy": "approximate",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-lowres-map",
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/east.json#/21; low-resolution pixel anchor [2481, 1079]; observation confidence high; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-north-east.json#r001c003/observations/6"
+      }
+    },
+    {
+      "id": "hardbuckler",
+      "name": "Hardbuckler",
+      "category": "settlement",
+      "status": "incomplete",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6548,
+          2778
+        ]
+      },
+      "geometry_accuracy": "approximate",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-lowres-map",
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/east.json#/22; low-resolution pixel anchor [2311, 1348]; observation confidence high; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-south-east.json#r002c003/observations/5"
+      }
+    },
+    {
+      "id": "triel",
+      "name": "Triel",
+      "category": "settlement",
+      "status": "incomplete",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6313,
+          2542
+        ]
+      },
+      "geometry_accuracy": "approximate",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-lowres-map",
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/east.json#/23; low-resolution pixel anchor [2228, 1432]; observation confidence high; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-south-east.json#r002c003/observations/7"
+      }
+    },
+    {
+      "id": "elturel",
+      "name": "Elturel",
+      "category": "settlement",
+      "status": "incomplete",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6069.0,
+          2486.5
+        ]
+      },
+      "geometry_accuracy": "approximate",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-lowres-map",
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/east.json#/24; low-resolution pixel anchor [2142, 1452]; observation confidence high; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-south-east.json#r002c002/observations/12, observations/full-map/batch-south-east.json#r002c003/observations/8"
+      }
+    },
+    {
+      "id": "fort-morninglord",
+      "name": "Fort Morninglord",
+      "category": "fortification",
+      "status": "incomplete",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5957.5,
+          2433.5
+        ]
+      },
+      "geometry_accuracy": "approximate",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-lowres-map",
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/east.json#/25; low-resolution pixel anchor [2102, 1470]; observation confidence high; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-south-east.json#r002c002/observations/13, observations/full-map/batch-south-east.json#r002c003/observations/9"
+      }
+    },
+    {
+      "id": "scornubel",
+      "name": "Scornubel",
+      "category": "settlement",
+      "status": "incomplete",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6485,
+          2418
+        ]
+      },
+      "geometry_accuracy": "approximate",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-lowres-map",
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/east.json#/26; low-resolution pixel anchor [2289, 1476]; observation confidence high; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-south-east.json#r002c003/observations/10"
+      }
+    },
+    {
+      "id": "baldurs-gate",
+      "name": "Baldur’s Gate",
+      "category": "settlement",
+      "status": "incomplete",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5350,
+          2331
+        ]
+      },
+      "geometry_accuracy": "approximate",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-lowres-map",
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/east.json#/27; low-resolution pixel anchor [1888, 1506]; observation confidence high; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-south-east.json#r002c002/observations/11"
+      }
+    },
+    {
+      "id": "darkhold",
+      "name": "Darkhold",
+      "category": "named-site",
+      "status": "incomplete",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6984,
+          2551
+        ]
+      },
+      "geometry_accuracy": "approximate",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-lowres-map",
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/east.json#/28; low-resolution pixel anchor [2465, 1429]; observation confidence high; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-south-east.json#r002c003/observations/14"
+      }
+    },
+    {
+      "id": "myth-drannor",
+      "name": "Myth Drannor",
+      "category": "named-site",
+      "status": "incomplete",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9351.0,
+          3269.5
+        ]
+      },
+      "geometry_accuracy": "approximate",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-lowres-map",
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/east.json#/29; low-resolution pixel anchor [3300, 1176]; observation confidence high; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-north-east.json#r001c004/observations/10, observations/full-map/batch-south-east.json#r002c004/observations/2"
+      }
+    },
+    {
+      "id": "candlekeep",
+      "name": "Candlekeep",
+      "category": "named-site",
+      "status": "incomplete",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5190.0,
+          1837.0
+        ]
+      },
+      "geometry_accuracy": "approximate",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-lowres-map",
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/east.json#/30; low-resolution pixel anchor [1832, 1680]; observation confidence high; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-south-east.json#r002c002/observations/17, observations/full-map/batch-south-east.json#r003c002/observations/0"
+      }
+    },
+    {
+      "id": "berdusk",
+      "name": "Berdusk",
+      "category": "settlement",
+      "status": "incomplete",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6516.0,
+          2052.0
+        ]
+      },
+      "geometry_accuracy": "approximate",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-lowres-map",
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/east.json#/31; low-resolution pixel anchor [2299, 1604]; observation confidence high; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-south-east.json#r002c003/observations/20, observations/full-map/batch-south-east.json#r003c003/observations/0"
+      }
+    }
+  ]
+}

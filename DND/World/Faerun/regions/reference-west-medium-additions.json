@@ -1,0 +1,190 @@
+{
+  "schema_version": "1.0",
+  "kind": "region",
+  "id": "reference-west-medium-additions",
+  "status": "incomplete",
+  "features": [
+    {
+      "id": "misty-forest-area",
+      "name": "Misty Forest",
+      "category": "forest-label",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/west-medium-additions.json#/observations/0; medium-resolution pixel anchor [5191, 2800]; observation confidence high; text-label anchor only, not a geographic point"
+      },
+      "label_anchor": [
+        5191.0,
+        3800.0
+      ]
+    },
+    {
+      "id": "trade-way-area",
+      "name": "Trade Way",
+      "category": "route-label",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/west-medium-additions.json#/observations/1; medium-resolution pixel anchor [5175, 2992]; observation confidence high; text-label anchor only, not a geographic point"
+      },
+      "label_anchor": [
+        5175.0,
+        3608.0
+      ]
+    },
+    {
+      "id": "the-high-moor-area",
+      "name": "The High Moor",
+      "category": "moor-label",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/west-medium-additions.json#/observations/2; medium-resolution pixel anchor [5723, 2971]; observation confidence high; text-label anchor only, not a geographic point"
+      },
+      "label_anchor": [
+        5723.0,
+        3629.0
+      ]
+    },
+    {
+      "id": "orlumbor-area",
+      "name": "Orlumbor",
+      "category": "island-label",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/west-medium-additions.json#/observations/3; medium-resolution pixel anchor [4806, 3225]; observation confidence medium; text-label anchor only, not a geographic point"
+      },
+      "label_anchor": [
+        4806.0,
+        3375.0
+      ]
+    },
+    {
+      "id": "trollbark-forest-area",
+      "name": "Trollbark Forest",
+      "category": "forest-label",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/west-medium-additions.json#/observations/4; medium-resolution pixel anchor [5097, 3217]; observation confidence high; text-label anchor only, not a geographic point"
+      },
+      "label_anchor": [
+        5097.0,
+        3383.0
+      ]
+    },
+    {
+      "id": "warlocks-crypt",
+      "name": "Warlock's Crypt",
+      "category": "named-point",
+      "status": "incomplete",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5078.0,
+          3220.0
+        ]
+      },
+      "geometry_accuracy": "approximate",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/west-medium-additions.json#/observations/6; medium-resolution pixel anchor [5078, 3382]; observation confidence high; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-north-east.json#r001c002/observations/14, observations/full-map/batch-south-east.json#r002c002/observations/0"
+      }
+    },
+    {
+      "id": "winding-water-area",
+      "name": "Winding Water",
+      "category": "river-label",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/west-medium-additions.json#/observations/7; medium-resolution pixel anchor [5123, 3577]; observation confidence high; text-label anchor only, not a geographic point"
+      },
+      "label_anchor": [
+        5123.0,
+        3023.0
+      ]
+    },
+    {
+      "id": "the-trollclaws-area",
+      "name": "The Trollclaws",
+      "category": "region-label",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/west-medium-additions.json#/observations/8; medium-resolution pixel anchor [5522, 3568]; observation confidence high; text-label anchor only, not a geographic point"
+      },
+      "label_anchor": [
+        5522.0,
+        3032.0
+      ]
+    },
+    {
+      "id": "sword-coast-area",
+      "name": "Sword Coast",
+      "category": "region-label",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/west-medium-additions.json#/observations/10; observations/sw-medium-additions.json#/observations/13; medium-resolution pixel anchor [4708, 3667]; observation confidence high; text-label anchor only, not a geographic point"
+      },
+      "label_anchor": [
+        4708.0,
+        2933.0
+      ]
+    }
+  ]
+}

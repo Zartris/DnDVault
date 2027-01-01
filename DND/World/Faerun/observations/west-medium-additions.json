@@ -1,0 +1,154 @@
+{
+  "source": {
+    "file_basename": "faerun-reference-medium.jpg",
+    "width_px": 10200,
+    "height_px": 6600,
+    "sha256": "cf15c443d1f3cf161d9f2fe4f735835c4cf27f153f683ef118215dbfeed20b9c",
+    "coordinate_system": "global image pixels (x right, y down; top-left origin)"
+  },
+  "coverage": {
+    "crop_id": "CW1",
+    "bounds_px": [
+      4450,
+      2650,
+      5950,
+      3850
+    ],
+    "scope": "Selected new legible labels around central-west Sword Coast, southern Daggerford to Trollclaws. Single targeted medium crop; no full-image reading. Daggerford already recorded and omitted. Clipped 'Boares… Bridg…' label omitted."
+  },
+  "method": "Manual visual approximate pixel coordinates; physical point estimates ±3–8 medium pixels. Representative text label centers do not indicate feature geometry, boundaries or physical geographic centers.",
+  "observations": [
+    {
+      "name": "Misty Forest",
+      "kind": "forest_label",
+      "pixel_xy": [
+        5191,
+        2800
+      ],
+      "anchor_kind": "representative_label_center",
+      "confidence": "high",
+      "evidence": "Legible map label; estimated center of label text, not a feature centroid or boundary."
+    },
+    {
+      "name": "Trade Way",
+      "kind": "route_label",
+      "pixel_xy": [
+        5175,
+        2992
+      ],
+      "anchor_kind": "representative_label_center",
+      "confidence": "high",
+      "evidence": "Legible map label; estimated center of label text, not a feature centroid or boundary."
+    },
+    {
+      "name": "The High Moor",
+      "kind": "moor_label",
+      "pixel_xy": [
+        5723,
+        2971
+      ],
+      "anchor_kind": "representative_label_center",
+      "confidence": "high",
+      "evidence": "Legible map label; estimated center of label text, not a feature centroid or boundary."
+    },
+    {
+      "name": "Orlumbor",
+      "kind": "island_label",
+      "pixel_xy": [
+        4806,
+        3225
+      ],
+      "anchor_kind": "representative_label_center",
+      "confidence": "medium",
+      "evidence": "Legible map label; estimated center of label text, not a feature centroid or boundary. No visible discrete marker; island category inferred from the nearby depicted island and remains tentative."
+    },
+    {
+      "name": "Trollbark Forest",
+      "kind": "forest_label",
+      "pixel_xy": [
+        5097,
+        3217
+      ],
+      "anchor_kind": "representative_label_center",
+      "confidence": "high",
+      "evidence": "Legible map label; estimated center of label text, not a feature centroid or boundary."
+    },
+    {
+      "name": "Dragonspear Castle",
+      "kind": "named_point",
+      "pixel_xy": [
+        5499,
+        3229
+      ],
+      "anchor_kind": "physical_symbol_center",
+      "confidence": "high",
+      "evidence": "Clearly legible label and adjacent black circular marker; estimated physical symbol center."
+    },
+    {
+      "name": "Warlock's Crypt",
+      "kind": "named_point",
+      "pixel_xy": [
+        5078,
+        3382
+      ],
+      "anchor_kind": "physical_symbol_center",
+      "confidence": "high",
+      "evidence": "Clearly legible label and adjacent black circular marker; estimated physical symbol center."
+    },
+    {
+      "name": "Winding Water",
+      "kind": "river_label",
+      "pixel_xy": [
+        5123,
+        3577
+      ],
+      "anchor_kind": "representative_label_center",
+      "confidence": "high",
+      "evidence": "Legible map label; estimated center of label text, not a feature centroid or boundary."
+    },
+    {
+      "name": "The Trollclaws",
+      "kind": "region_label",
+      "pixel_xy": [
+        5522,
+        3568
+      ],
+      "anchor_kind": "representative_label_center",
+      "confidence": "high",
+      "evidence": "Legible map label; estimated center of label text, not a feature centroid or boundary."
+    },
+    {
+      "name": "Trollclaw Ford",
+      "kind": "named_point",
+      "pixel_xy": [
+        5535,
+        3640
+      ],
+      "anchor_kind": "physical_symbol_center",
+      "confidence": "high",
+      "evidence": "Clearly legible label and adjacent black circular marker; estimated physical symbol center."
+    },
+    {
+      "name": "Sword Coast",
+      "kind": "region_label",
+      "pixel_xy": [
+        4708,
+        3667
+      ],
+      "anchor_kind": "representative_label_center",
+      "confidence": "high",
+      "evidence": "Legible map label; estimated center of label text, not a feature centroid or boundary."
+    },
+    {
+      "name": "Orogoth",
+      "kind": "named_point",
+      "pixel_xy": [
+        5947,
+        2860
+      ],
+      "anchor_kind": "physical_symbol_center",
+      "confidence": "medium",
+      "evidence": "Clearly legible label and adjacent black circular marker; estimated physical symbol center. Marker partly clipped at eastern crop edge, noted reduced confidence."
+    }
+  ]
+}

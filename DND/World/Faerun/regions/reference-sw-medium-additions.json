@@ -1,0 +1,308 @@
+{
+  "schema_version": "1.0",
+  "kind": "region",
+  "id": "reference-sw-medium-additions",
+  "status": "incomplete",
+  "features": [
+    {
+      "id": "moonshae-isles",
+      "name": "Moonshae Isles",
+      "category": "archipelago",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/sw-medium-additions.json#/observations/0; medium-resolution pixel anchor [3134, 3518]; observation confidence 0.98; text-label anchor only, not a geographic point"
+      },
+      "label_anchor": [
+        3134.0,
+        3082.0
+      ]
+    },
+    {
+      "id": "sea-of-moonshae",
+      "name": "Sea of Moonshae",
+      "category": "sea",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/sw-medium-additions.json#/observations/1; medium-resolution pixel anchor [3130, 3663]; observation confidence 0.98; text-label anchor only, not a geographic point"
+      },
+      "label_anchor": [
+        3130.0,
+        2937.0
+      ]
+    },
+    {
+      "id": "norland-area",
+      "name": "Norland",
+      "category": "island",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/sw-medium-additions.json#/observations/2; medium-resolution pixel anchor [2778, 3788]; observation confidence 0.98; text-label anchor only, not a geographic point"
+      },
+      "label_anchor": [
+        2778.0,
+        2812.0
+      ]
+    },
+    {
+      "id": "omans-isle-area",
+      "name": "Omans Isle",
+      "category": "island",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/sw-medium-additions.json#/observations/3; medium-resolution pixel anchor [3053, 4030]; observation confidence 0.98; text-label anchor only, not a geographic point"
+      },
+      "label_anchor": [
+        3053.0,
+        2570.0
+      ]
+    },
+    {
+      "id": "moray-area",
+      "name": "Moray",
+      "category": "island",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/sw-medium-additions.json#/observations/4; medium-resolution pixel anchor [2794, 4310]; observation confidence 0.98; text-label anchor only, not a geographic point"
+      },
+      "label_anchor": [
+        2794.0,
+        2290.0
+      ]
+    },
+    {
+      "id": "gwynneth-area",
+      "name": "Gwynneth",
+      "category": "island",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/sw-medium-additions.json#/observations/5; medium-resolution pixel anchor [3298, 4193]; observation confidence 0.98; text-label anchor only, not a geographic point"
+      },
+      "label_anchor": [
+        3298.0,
+        2407.0
+      ]
+    },
+    {
+      "id": "myrloch-vale",
+      "name": "Myrloch Vale",
+      "category": "vale",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/sw-medium-additions.json#/observations/6; medium-resolution pixel anchor [3227, 4299]; observation confidence 0.98; text-label anchor only, not a geographic point"
+      },
+      "label_anchor": [
+        3227.0,
+        2301.0
+      ]
+    },
+    {
+      "id": "dernal-forest-area",
+      "name": "Dernal Forest",
+      "category": "forest",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/sw-medium-additions.json#/observations/7; medium-resolution pixel anchor [3495, 3807]; observation confidence 0.98; text-label anchor only, not a geographic point"
+      },
+      "label_anchor": [
+        3495.0,
+        2793.0
+      ]
+    },
+    {
+      "id": "fairheight-range-area",
+      "name": "Fairheight Range",
+      "category": "mountain-range",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/sw-medium-additions.json#/observations/8; medium-resolution pixel anchor [3714, 3632]; observation confidence 0.98; text-label anchor only, not a geographic point"
+      },
+      "label_anchor": [
+        3714.0,
+        2968.0
+      ]
+    },
+    {
+      "id": "mintarn-area",
+      "name": "Mintarn",
+      "category": "island",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/sw-medium-additions.json#/observations/9; medium-resolution pixel anchor [4243, 3496]; observation confidence 0.98; text-label anchor only, not a geographic point"
+      },
+      "label_anchor": [
+        4243.0,
+        3104.0
+      ]
+    },
+    {
+      "id": "alaron-area",
+      "name": "Alaron",
+      "category": "island",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/sw-medium-additions.json#/observations/10; medium-resolution pixel anchor [3626, 3997]; observation confidence 0.98; text-label anchor only, not a geographic point"
+      },
+      "label_anchor": [
+        3626.0,
+        2603.0
+      ]
+    },
+    {
+      "id": "snowdown-area",
+      "name": "Snowdown",
+      "category": "island",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/sw-medium-additions.json#/observations/11; medium-resolution pixel anchor [3732, 4455]; observation confidence 0.98; text-label anchor only, not a geographic point"
+      },
+      "label_anchor": [
+        3732.0,
+        2145.0
+      ]
+    },
+    {
+      "id": "the-nelanther",
+      "name": "The Nelanther",
+      "category": "archipelago",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/sw-medium-additions.json#/observations/12; medium-resolution pixel anchor [4450, 5420]; observation confidence 0.98; text-label anchor only, not a geographic point"
+      },
+      "label_anchor": [
+        4450.0,
+        1180.0
+      ]
+    },
+    {
+      "id": "trollclaw-range-area",
+      "name": "Trollclaw Range",
+      "category": "mountain-range",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/sw-medium-additions.json#/observations/14; medium-resolution pixel anchor [2594, 4143]; observation confidence 0.98; text-label anchor only, not a geographic point"
+      },
+      "label_anchor": [
+        2594.0,
+        2457.0
+      ]
+    },
+    {
+      "id": "sea-of-swords",
+      "name": "Sea of Swords",
+      "category": "sea",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/sw-medium-additions.json#/observations/15; medium-resolution pixel anchor [4555, 4086]; observation confidence 0.98; text-label anchor only, not a geographic point"
+      },
+      "label_anchor": [
+        4555.0,
+        2514.0
+      ]
+    }
+  ]
+}

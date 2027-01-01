@@ -1,0 +1,1350 @@
+{
+  "tiles": [
+    {
+      "tile_id": "r000c002",
+      "reviewed": true,
+      "unresolved": [],
+      "observations": [
+        {
+          "name": "Reghed Glacier",
+          "kind": "glacier",
+          "anchor": "label",
+          "xy": [
+            230,
+            275
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "The Endless Ice Sea",
+          "kind": "water-body",
+          "anchor": "label",
+          "xy": [
+            1190,
+            243
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "The Spine of the World",
+          "kind": "mountain-range",
+          "anchor": "label",
+          "xy": [
+            665,
+            448
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "Kingdom of Many Arrows",
+          "kind": "region",
+          "anchor": "label",
+          "xy": [
+            1510,
+            430
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "Raven Rock",
+          "kind": "named-site",
+          "anchor": "point",
+          "xy": [
+            218,
+            582
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Mirabar",
+          "kind": "settlement",
+          "anchor": "point",
+          "xy": [
+            530,
+            673
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Great Worm Cavern",
+          "kind": "named-site",
+          "anchor": "label",
+          "xy": [
+            1010,
+            580
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "The Lurkwood",
+          "kind": "forest",
+          "anchor": "label",
+          "xy": [
+            1190,
+            682
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "Blackford Road",
+          "kind": "road",
+          "anchor": "label",
+          "xy": [
+            150,
+            803
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "River Mirar",
+          "kind": "river",
+          "anchor": "label",
+          "xy": [
+            446,
+            778
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "Luskan",
+          "kind": "settlement",
+          "anchor": "point",
+          "xy": [
+            43,
+            895
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Blackford Crossing",
+          "kind": "named-site",
+          "anchor": "point",
+          "xy": [
+            108,
+            889
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Morgur's Mound",
+          "kind": "named-site",
+          "anchor": "point",
+          "xy": [
+            428,
+            985
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "River Surbrin",
+          "kind": "river",
+          "anchor": "label",
+          "xy": [
+            1802,
+            520
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "Cold Wood",
+          "kind": "forest",
+          "anchor": "label",
+          "xy": [
+            2238,
+            410
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "Beorunna's Well",
+          "kind": "named-site",
+          "anchor": "point",
+          "xy": [
+            2035,
+            527
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Mithral Hall",
+          "kind": "named-site",
+          "anchor": "point",
+          "xy": [
+            1525,
+            794
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Settlestone",
+          "kind": "settlement",
+          "anchor": "point",
+          "xy": [
+            1511,
+            823
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Menzoberranzan",
+          "kind": "settlement",
+          "anchor": "point",
+          "xy": [
+            1592,
+            791
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "One Stone",
+          "kind": "named-site",
+          "anchor": "point",
+          "xy": [
+            1790,
+            764
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Citadel Felbarr",
+          "kind": "named-site",
+          "anchor": "point",
+          "xy": [
+            2082,
+            769
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Silverymoon",
+          "kind": "settlement",
+          "anchor": "point",
+          "xy": [
+            1763,
+            1023
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Sundabar",
+          "kind": "settlement",
+          "anchor": "point",
+          "xy": [
+            2180,
+            984
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Gauntlgrym",
+          "kind": "named-site",
+          "anchor": "point",
+          "xy": [
+            286,
+            1122
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Mount Hotenow",
+          "kind": "mountain",
+          "anchor": "point",
+          "xy": [
+            249,
+            1143
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Longsaddle",
+          "kind": "settlement",
+          "anchor": "point",
+          "xy": [
+            718,
+            1157
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Neverwinter Wood",
+          "kind": "forest",
+          "anchor": "label",
+          "xy": [
+            438,
+            1275
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "Neverwinter",
+          "kind": "settlement",
+          "anchor": "point",
+          "xy": [
+            164,
+            1358
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Helm's Hold",
+          "kind": "settlement",
+          "anchor": "point",
+          "xy": [
+            274,
+            1417
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "High Road",
+          "kind": "road",
+          "anchor": "label",
+          "xy": [
+            301,
+            1510
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "Flint Rock",
+          "kind": "named-site",
+          "anchor": "point",
+          "xy": [
+            1116,
+            1340
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Triboar",
+          "kind": "settlement",
+          "anchor": "point",
+          "xy": [
+            853,
+            1464
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Yartar",
+          "kind": "settlement",
+          "anchor": "point",
+          "xy": [
+            1062,
+            1484
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Sword Mountains",
+          "kind": "mountain-range",
+          "anchor": "label",
+          "xy": [
+            645,
+            1628
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "Long Road",
+          "kind": "road",
+          "anchor": "label",
+          "xy": [
+            830,
+            1853
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "River Surbrin",
+          "kind": "river",
+          "anchor": "label",
+          "xy": [
+            1004,
+            1346
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "Mere of Dead Men",
+          "kind": "wetland",
+          "anchor": "label",
+          "xy": [
+            215,
+            1860
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "Thornhold",
+          "kind": "named-site",
+          "anchor": "point",
+          "xy": [
+            401,
+            2083
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "The Evermoors",
+          "kind": "wetland",
+          "anchor": "label",
+          "xy": [
+            1425,
+            1161
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "Laughingflow",
+          "kind": "river",
+          "anchor": "label",
+          "xy": [
+            1300,
+            1205
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "River Rauvin",
+          "kind": "river",
+          "anchor": "label",
+          "xy": [
+            2010,
+            1123
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "Stone Stand",
+          "kind": "named-site",
+          "anchor": "point",
+          "xy": [
+            2109,
+            1186
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Grandfather Tree",
+          "kind": "named-site",
+          "anchor": "point",
+          "xy": [
+            1812,
+            1433
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "The High Forest",
+          "kind": "forest",
+          "anchor": "label",
+          "xy": [
+            2055,
+            1477
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "Dessarin River",
+          "kind": "river",
+          "anchor": "label",
+          "xy": [
+            1240,
+            1475
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "Dessarin River",
+          "kind": "river",
+          "anchor": "label",
+          "xy": [
+            975,
+            2031
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "Star Mounts",
+          "kind": "mountain-range",
+          "anchor": "label",
+          "xy": [
+            1775,
+            1666
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "Karse",
+          "kind": "named-site",
+          "anchor": "point",
+          "xy": [
+            1965,
+            1635
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Unicorn Run",
+          "kind": "river",
+          "anchor": "label",
+          "xy": [
+            1805,
+            1966
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "relations": [
+        {
+          "name": "Blackford Road",
+          "from": "Luskan",
+          "to": "Mirabar",
+          "evidence": "red dotted road through Blackford Crossing visibly connects the point markers"
+        },
+        {
+          "name": "Long Road",
+          "from": "Mirabar",
+          "to": "Longsaddle",
+          "evidence": "red dotted road directly connects markers"
+        },
+        {
+          "name": "Long Road",
+          "from": "Longsaddle",
+          "to": "Triboar",
+          "evidence": "red dotted road directly connects markers"
+        },
+        {
+          "name": "High Road",
+          "from": "Luskan",
+          "to": "Neverwinter",
+          "evidence": "red dotted coastline road visibly connects markers"
+        },
+        {
+          "name": "High Road",
+          "from": "Neverwinter",
+          "to": "Thornhold",
+          "evidence": "red dotted coastline road runs past Mere of Dead Men and connects markers"
+        }
+      ]
+    },
+    {
+      "tile_id": "r000c003",
+      "reviewed": true,
+      "unresolved": [],
+      "observations": [
+        {
+          "name": "Cold Wood",
+          "kind": "forest",
+          "anchor": "label",
+          "xy": [
+            285,
+            410
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "Beorunna's Well",
+          "kind": "named-site",
+          "anchor": "point",
+          "xy": [
+            85,
+            527
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Castle Hartwick",
+          "kind": "named-site",
+          "anchor": "point",
+          "xy": [
+            782,
+            456
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Hartsvale",
+          "kind": "region",
+          "anchor": "label",
+          "xy": [
+            1050,
+            445
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "Ice Spires",
+          "kind": "mountain-range",
+          "anchor": "label",
+          "xy": [
+            590,
+            549
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "Citadel Adbar",
+          "kind": "named-site",
+          "anchor": "point",
+          "xy": [
+            693,
+            663
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Citadel Felbarr",
+          "kind": "named-site",
+          "anchor": "point",
+          "xy": [
+            132,
+            769
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Ascore",
+          "kind": "named-site",
+          "anchor": "point",
+          "xy": [
+            919,
+            878
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Sundabar",
+          "kind": "settlement",
+          "anchor": "point",
+          "xy": [
+            230,
+            984
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Arn Forest",
+          "kind": "forest",
+          "anchor": "label",
+          "xy": [
+            864,
+            964
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "Nether Mountains",
+          "kind": "mountain-range",
+          "anchor": "label",
+          "xy": [
+            697,
+            1048
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "The High Ice",
+          "kind": "glacier",
+          "anchor": "label",
+          "xy": [
+            1973,
+            786
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "Stone Stand",
+          "kind": "named-site",
+          "anchor": "point",
+          "xy": [
+            159,
+            1186
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Hellgate Dell",
+          "kind": "named-site",
+          "anchor": "point",
+          "xy": [
+            525,
+            1273
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Delimbiyr River",
+          "kind": "river",
+          "anchor": "label",
+          "xy": [
+            528,
+            1376
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "The Far Forest",
+          "kind": "forest",
+          "anchor": "label",
+          "xy": [
+            730,
+            1370
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "Karse",
+          "kind": "named-site",
+          "anchor": "point",
+          "xy": [
+            16,
+            1635
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "The Frozen Sea",
+          "kind": "region",
+          "anchor": "label",
+          "xy": [
+            1210,
+            1468
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "tile_id": "r000c004",
+      "reviewed": true,
+      "unresolved": [],
+      "observations": [
+        {
+          "name": "The Frozen Forest",
+          "kind": "forest",
+          "anchor": "label",
+          "xy": [
+            1415,
+            1150
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "Turnback Mountains",
+          "kind": "mountain-range",
+          "anchor": "label",
+          "xy": [
+            1090,
+            1613
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "The Tortured Land",
+          "kind": "region",
+          "anchor": "label",
+          "xy": [
+            1420,
+            1963
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "tile_id": "r001c002",
+      "reviewed": true,
+      "unresolved": [],
+      "observations": [
+        {
+          "name": "Mere of Dead Men",
+          "kind": "wetland",
+          "anchor": "label",
+          "xy": [
+            215,
+            210
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "Long Road",
+          "kind": "road",
+          "anchor": "label",
+          "xy": [
+            830,
+            203
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "Dessarin River",
+          "kind": "river",
+          "anchor": "label",
+          "xy": [
+            975,
+            381
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "Thornhold",
+          "kind": "named-site",
+          "anchor": "point",
+          "xy": [
+            401,
+            433
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Sword Mountains",
+          "kind": "mountain-range",
+          "anchor": "label",
+          "xy": [
+            607,
+            489
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "Amphail",
+          "kind": "settlement",
+          "anchor": "point",
+          "xy": [
+            727,
+            566
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Waterdeep",
+          "kind": "settlement",
+          "anchor": "point",
+          "xy": [
+            708,
+            801
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Daggerford",
+          "kind": "settlement",
+          "anchor": "point",
+          "xy": [
+            1036,
+            1022
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Unicorn Run",
+          "kind": "river",
+          "anchor": "label",
+          "xy": [
+            1805,
+            316
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "Southwood",
+          "kind": "forest",
+          "anchor": "label",
+          "xy": [
+            1995,
+            785
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "Secomber",
+          "kind": "settlement",
+          "anchor": "point",
+          "xy": [
+            1453,
+            856
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Delimbiyr River",
+          "kind": "river",
+          "anchor": "label",
+          "xy": [
+            1310,
+            891
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "Skadaurak",
+          "kind": "island",
+          "anchor": "label",
+          "xy": [
+            105,
+            1546
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "Orlumbor",
+          "kind": "island",
+          "anchor": "label",
+          "xy": [
+            905,
+            1574
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "Warlock's Crypt",
+          "kind": "named-site",
+          "anchor": "point",
+          "xy": [
+            1178,
+            1730
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Mintarn",
+          "kind": "island",
+          "anchor": "label",
+          "xy": [
+            345,
+            1847
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "Trollbark Forest",
+          "kind": "forest",
+          "anchor": "label",
+          "xy": [
+            1220,
+            1570
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "Misty Forest",
+          "kind": "forest",
+          "anchor": "label",
+          "xy": [
+            1291,
+            1150
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "Trade Way",
+          "kind": "road",
+          "anchor": "label",
+          "xy": [
+            1278,
+            1331
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "Orogoth",
+          "kind": "named-site",
+          "anchor": "point",
+          "xy": [
+            2046,
+            1210
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "The High Moor",
+          "kind": "moor",
+          "anchor": "label",
+          "xy": [
+            1820,
+            1320
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "Serpent Hills",
+          "kind": "hill-range",
+          "anchor": "label",
+          "xy": [
+            2280,
+            1420
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "Dragonspear Castle",
+          "kind": "named-site",
+          "anchor": "point",
+          "xy": [
+            1599,
+            1579
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Winding Water",
+          "kind": "river",
+          "anchor": "label",
+          "xy": [
+            1200,
+            1923
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "The Trollclaws",
+          "kind": "hill-range",
+          "anchor": "label",
+          "xy": [
+            1630,
+            1916
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "Boareskyr Bridge",
+          "kind": "named-site",
+          "anchor": "point",
+          "xy": [
+            2011,
+            1931
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Trollclaw Ford",
+          "kind": "named-site",
+          "anchor": "point",
+          "xy": [
+            1635,
+            1989
+          ],
+          "confidence": "high"
+        }
+      ],
+      "relations": [
+        {
+          "name": "Long Road",
+          "from": "Amphail",
+          "to": "Waterdeep",
+          "evidence": "red dotted road connects markers directly"
+        },
+        {
+          "name": "Trade Way",
+          "from": "Waterdeep",
+          "to": "Daggerford",
+          "evidence": "red dotted road directly connects markers"
+        },
+        {
+          "name": "Trade Way",
+          "from": "Daggerford",
+          "to": "Dragonspear Castle",
+          "evidence": "red dotted road connects markers via the Trade Way label"
+        },
+        {
+          "name": "High Road",
+          "from": "Thornhold",
+          "to": "Waterdeep",
+          "evidence": "red dotted coastline road passes adjacent to Thornhold and connects Waterdeep"
+        },
+        {
+          "name": "Winding Water",
+          "from": "Trollclaw Ford",
+          "to": "Boareskyr Bridge",
+          "evidence": "river visibly winds between two named crossings"
+        },
+        {
+          "name": "Unicorn Run",
+          "from": "Unicorn Run",
+          "to": "Delimbiyr River",
+          "evidence": "visible confluence adjacent to Secomber"
+        }
+      ]
+    },
+    {
+      "tile_id": "r001c003",
+      "reviewed": true,
+      "unresolved": [],
+      "observations": [
+        {
+          "name": "Greypeak Mountains",
+          "kind": "mountain-range",
+          "anchor": "label",
+          "xy": [
+            584,
+            576
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "The Plain of Standing Stones",
+          "kind": "region",
+          "anchor": "label",
+          "xy": [
+            2014,
+            455
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "Orogoth",
+          "kind": "named-site",
+          "anchor": "point",
+          "xy": [
+            96,
+            1210
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Marsh of Chelimber",
+          "kind": "wetland",
+          "anchor": "label",
+          "xy": [
+            745,
+            1220
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "Greycloak Hills",
+          "kind": "hill-range",
+          "anchor": "label",
+          "xy": [
+            1190,
+            1215
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "Serpent Hills",
+          "kind": "hill-range",
+          "anchor": "label",
+          "xy": [
+            326,
+            1421
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "Evereska",
+          "kind": "settlement",
+          "anchor": "point",
+          "xy": [
+            1182,
+            1406
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Najara",
+          "kind": "region",
+          "anchor": "label",
+          "xy": [
+            455,
+            1673
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "Ss'thar'tiss'ssun",
+          "kind": "named-site",
+          "anchor": "point",
+          "xy": [
+            600,
+            1611
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Forest of Wyrms",
+          "kind": "forest",
+          "anchor": "label",
+          "xy": [
+            365,
+            1884
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "Boareskyr Bridge",
+          "kind": "named-site",
+          "anchor": "point",
+          "xy": [
+            61,
+            1931
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Northdark Wood",
+          "kind": "forest",
+          "anchor": "label",
+          "xy": [
+            795,
+            2060
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "Anauroch",
+          "kind": "desert",
+          "anchor": "label",
+          "xy": [
+            1905,
+            56
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "tile_id": "r001c004",
+      "reviewed": true,
+      "unresolved": [],
+      "observations": [
+        {
+          "name": "The Tortured Land",
+          "kind": "region",
+          "anchor": "label",
+          "xy": [
+            1420,
+            313
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "White Peaks",
+          "kind": "mountain-range",
+          "anchor": "label",
+          "xy": [
+            1200,
+            557
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "Vercy Wood",
+          "kind": "forest",
+          "anchor": "label",
+          "xy": [
+            2050,
+            628
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "The Ride",
+          "kind": "region",
+          "anchor": "label",
+          "xy": [
+            1505,
+            814
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "Thar",
+          "kind": "region",
+          "anchor": "label",
+          "xy": [
+            2040,
+            1034
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "Border Forest",
+          "kind": "forest",
+          "anchor": "label",
+          "xy": [
+            1016,
+            1086
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "Desertsmouth Mountains",
+          "kind": "mountain-range",
+          "anchor": "label",
+          "xy": [
+            524,
+            1802
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "Spiderhaunt Woods",
+          "kind": "forest",
+          "anchor": "label",
+          "xy": [
+            760,
+            1744
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "Zhentil Keep",
+          "kind": "settlement",
+          "anchor": "label",
+          "xy": [
+            1538,
+            1229
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "Hillsfar",
+          "kind": "settlement",
+          "anchor": "label",
+          "xy": [
+            1725,
+            1477
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "Myth Drannor",
+          "kind": "named-site",
+          "anchor": "point",
+          "xy": [
+            1550,
+            1680
+          ],
+          "confidence": "high"
+        },
+        {
+          "name": "Cormanthor",
+          "kind": "forest",
+          "anchor": "label",
+          "xy": [
+            1730,
+            1825
+          ],
+          "confidence": "medium"
+        },
+        {
+          "name": "The Dalelands",
+          "kind": "region",
+          "anchor": "label",
+          "xy": [
+            1200,
+            2080
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "relations": []
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0",
+  "kind": "manifest",
+  "id": "faerun-reference",
+  "status": "incomplete",
+  "coordinate_system": {
+    "type": "reference_plane",
+    "origin": "lower_left",
+    "axes": "+x_right,+y_up",
+    "width": 10200,
+    "height": 6600,
+    "extent_basis": "declared_bounds",
+    "meters_per_unit": 443.223
+  },
+  "sources": [
+    {
+      "id": "reference-map",
+      "url": "https://www.dndbeyond.com/resources/1782-map-of-faerun",
+      "description": "External visual reference; imagery not included."
+    },
+    {
+      "id": "vault-leaflet-markers",
+      "description": "Existing marker records in .obsidian/plugins/obsidian-leaflet-plugin/data.json, map SwordCoastRegionMap; reference image DND/images/Maps/Sword-Coast-Map_MedRes-min.jpg."
+    },
+    {
+      "id": "vault-lowres-map",
+      "description": "Existing vault image DND/images/Maps/Sword-Coast-Map_LowRes.jpg; 3600x2329, SHA256 9f60e95dfe2e4501f8d86757a5ba2cae75b0aa729fd66a0a408f91b870283d8a. Visual observations approximate. Area-label anchors are not geographic point locations."
+    },
+    {
+      "id": "vault-medium-map",
+      "description": "Existing vault image DND/images/Maps/Sword-Coast-Map_MedRes-min.jpg; verified 10200x6600 dimensions, SHA256 cf15c443d1f3cf161d9f2fe4f735835c4cf27f153f683ef118215dbfeed20b9c."
+    },
+    {
+      "id": "map-scale-bar",
+      "description": "Printed medium map scale bar: 0–500 miles over 1815.5 native pixels; estimated 443.223 m/reference unit, practical scale uncertainty ±4 m/unit; see observations/scale-check.json. Cartographic distance accuracy beyond the scale bar is not claimed."
+    }
+  ],
+  "regions": [
+    {
+      "id": "sword-coast",
+      "path": "regions/sword-coast.json",
+      "bbox": [
+        0,
+        0,
+        10200,
+        6600
+      ]
+    },
+    {
+      "id": "reference-northwest",
+      "path": "regions/reference-northwest.json",
+      "bbox": [
+        3544,
+        3928,
+        6080.0,
+        6080
+      ]
+    },
+    {
+      "id": "reference-northwest-islands",
+      "path": "regions/reference-northwest-islands.json",
+      "bbox": [
+        1122,
+        4139,
+        2763,
+        6136
+      ]
+    },
+    {
+      "id": "reference-east",
+      "path": "regions/reference-east.json",
+      "bbox": [
+        5190.0,
+        1837.0,
+        9351.0,
+        6144
+      ]
+    },
+    {
+      "id": "reference-southwest",
+      "path": "regions/reference-southwest.json",
+      "bbox": [
+        2779,
+        2045.0,
+        3672.0,
+        2889.0
+      ]
+    },
+    {
+      "id": "reference-west-medium-additions",
+      "path": "regions/reference-west-medium-additions.json",
+      "bbox": [
+        5078.0,
+        3220.0,
+        5078.0,
+        3220.0
+      ]
+    },
+    {
+      "id": "reference-east-medium-additions",
+      "path": "regions/reference-east-medium-additions.json",
+      "bbox": null
+    },
+    {
+      "id": "reference-sw-medium-additions",
+      "path": "regions/reference-sw-medium-additions.json",
+      "bbox": null
+    },
+    {
+      "id": "reference-full-map",
+      "path": "regions/reference-full-map.json",
+      "bbox": [
+        0,
+        0,
+        10200,
+        6600
+      ]
+    }
+  ],
+  "knowledge_graph_path": "knowledge-graph.json",
+  "terrain_grid_path": "observations/full-map/terrain-grid.json",
+  "coverage_report_path": "observations/full-map/reconciliation.json"
+}

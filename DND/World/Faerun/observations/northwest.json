@@ -1,0 +1,315 @@
+{
+  "source": {
+    "file_basename": "faerun-reference-low.jpg",
+    "width_px": 3600,
+    "height_px": 2329,
+    "sha256": "9f60e95dfe2e4501f8d86757a5ba2cae75b0aa729fd66a0a408f91b870283d8a",
+    "coordinate_system": "global image pixels (x right, y down; top-left origin)"
+  },
+  "coverage": {
+    "primary_crop": {
+      "id": "NW1",
+      "bounds_px": [
+        1150,
+        80,
+        2350,
+        1180
+      ]
+    },
+    "verification_crop": {
+      "id": "PH1",
+      "bounds_px": [
+        1450,
+        520,
+        1610,
+        670
+      ]
+    },
+    "scope": "Selected clearly legible point labels in northern Sword Coast and adjacent inland regions; not an exhaustive map transcription."
+  },
+  "method": "Visual reading at native reference resolution. Each pixel_xy targets the physical point symbol center, not the text baseline. Approximate positional tolerance +/- 5-8 px, not surveyed or guaranteed. No geometry traces, background or invented lore.",
+  "observations": [
+    {
+      "name": "Ironmaster",
+      "kind": "named_point",
+      "pixel_xy": [
+        1250,
+        183
+      ],
+      "confidence": "high",
+      "evidence": "Legible map label and adjacent distinct black point symbol; approximate symbol-center pixel estimate in crop NW1."
+    },
+    {
+      "name": "Fireshear",
+      "kind": "named_point",
+      "pixel_xy": [
+        1256,
+        271
+      ],
+      "confidence": "high",
+      "evidence": "Legible map label and adjacent distinct black point symbol; approximate symbol-center pixel estimate in crop NW1."
+    },
+    {
+      "name": "Raven Rock",
+      "kind": "named_point",
+      "pixel_xy": [
+        1453,
+        206
+      ],
+      "confidence": "high",
+      "evidence": "Legible map label and adjacent distinct black point symbol; approximate symbol-center pixel estimate in crop NW1."
+    },
+    {
+      "name": "Luskan",
+      "kind": "named_point",
+      "pixel_xy": [
+        1391,
+        317
+      ],
+      "confidence": "high",
+      "evidence": "Legible map label and adjacent distinct black point symbol; approximate symbol-center pixel estimate in crop NW1."
+    },
+    {
+      "name": "Blackford Crossing",
+      "kind": "named_point",
+      "pixel_xy": [
+        1415,
+        313
+      ],
+      "confidence": "high",
+      "evidence": "Legible map label and adjacent distinct black point symbol; approximate symbol-center pixel estimate in crop NW1."
+    },
+    {
+      "name": "Mirabar",
+      "kind": "named_point",
+      "pixel_xy": [
+        1564,
+        238
+      ],
+      "confidence": "high",
+      "evidence": "Legible map label and adjacent distinct black point symbol; approximate symbol-center pixel estimate in crop NW1."
+    },
+    {
+      "name": "Morgur's Mound",
+      "kind": "named_point",
+      "pixel_xy": [
+        1527,
+        348
+      ],
+      "confidence": "high",
+      "evidence": "Legible map label and adjacent distinct black point symbol; approximate symbol-center pixel estimate in crop NW1."
+    },
+    {
+      "name": "Gauntlgrym",
+      "kind": "named_point",
+      "pixel_xy": [
+        1476,
+        395
+      ],
+      "confidence": "medium",
+      "evidence": "Legible map label and adjacent distinct black point symbol; approximate symbol-center pixel estimate in crop NW1. Nearby symbols are densely spaced; verify association if finer precision is needed."
+    },
+    {
+      "name": "Mount Hotenow",
+      "kind": "named_point",
+      "pixel_xy": [
+        1465,
+        404
+      ],
+      "confidence": "medium",
+      "evidence": "Legible map label and adjacent distinct black point symbol; approximate symbol-center pixel estimate in crop NW1. Nearby symbols are densely spaced; verify association if finer precision is needed."
+    },
+    {
+      "name": "Neverwinter",
+      "kind": "named_point",
+      "pixel_xy": [
+        1434,
+        478
+      ],
+      "confidence": "high",
+      "evidence": "Legible map label and adjacent distinct black point symbol; approximate symbol-center pixel estimate in crop NW1."
+    },
+    {
+      "name": "Helm's Hold",
+      "kind": "named_point",
+      "pixel_xy": [
+        1472,
+        499
+      ],
+      "confidence": "high",
+      "evidence": "Legible map label and adjacent distinct black point symbol; approximate symbol-center pixel estimate in crop NW1."
+    },
+    {
+      "name": "Longsaddle",
+      "kind": "named_point",
+      "pixel_xy": [
+        1630,
+        408
+      ],
+      "confidence": "high",
+      "evidence": "Legible map label and adjacent distinct black point symbol; approximate symbol-center pixel estimate in crop NW1."
+    },
+    {
+      "name": "Triboar",
+      "kind": "named_point",
+      "pixel_xy": [
+        1677,
+        517
+      ],
+      "confidence": "high",
+      "evidence": "Legible map label and adjacent distinct black point symbol; approximate symbol-center pixel estimate in crop NW1."
+    },
+    {
+      "name": "Yartar",
+      "kind": "named_point",
+      "pixel_xy": [
+        1751,
+        525
+      ],
+      "confidence": "high",
+      "evidence": "Legible map label and adjacent distinct black point symbol; approximate symbol-center pixel estimate in crop NW1."
+    },
+    {
+      "name": "Flint Rock",
+      "kind": "named_point",
+      "pixel_xy": [
+        1770,
+        455
+      ],
+      "confidence": "high",
+      "evidence": "Legible map label and adjacent distinct black point symbol; approximate symbol-center pixel estimate in crop NW1."
+    },
+    {
+      "name": "Thornhold",
+      "kind": "named_point",
+      "pixel_xy": [
+        1518,
+        735
+      ],
+      "confidence": "high",
+      "evidence": "Legible map label and adjacent distinct black point symbol; approximate symbol-center pixel estimate in crop NW1."
+    },
+    {
+      "name": "Amphail",
+      "kind": "named_point",
+      "pixel_xy": [
+        1633,
+        782
+      ],
+      "confidence": "high",
+      "evidence": "Legible map label and adjacent distinct black point symbol; approximate symbol-center pixel estimate in crop NW1."
+    },
+    {
+      "name": "Waterdeep",
+      "kind": "named_point",
+      "pixel_xy": [
+        1626,
+        865
+      ],
+      "confidence": "high",
+      "evidence": "Legible map label and adjacent distinct black point symbol; approximate symbol-center pixel estimate in crop NW1."
+    },
+    {
+      "name": "Daggerford",
+      "kind": "named_point",
+      "pixel_xy": [
+        1741,
+        942
+      ],
+      "confidence": "high",
+      "evidence": "Legible map label and adjacent distinct black point symbol; approximate symbol-center pixel estimate in crop NW1."
+    },
+    {
+      "name": "Secomber",
+      "kind": "named_point",
+      "pixel_xy": [
+        1889,
+        884
+      ],
+      "confidence": "high",
+      "evidence": "Legible map label and adjacent distinct black point symbol; approximate symbol-center pixel estimate in crop NW1."
+    },
+    {
+      "name": "Mithral Hall",
+      "kind": "named_point",
+      "pixel_xy": [
+        1917,
+        281
+      ],
+      "confidence": "medium",
+      "evidence": "Legible map label and adjacent distinct black point symbol; approximate symbol-center pixel estimate in crop NW1. Nearby symbols are densely spaced; verify association if finer precision is needed."
+    },
+    {
+      "name": "Settlestone",
+      "kind": "named_point",
+      "pixel_xy": [
+        1910,
+        290
+      ],
+      "confidence": "medium",
+      "evidence": "Legible map label and adjacent distinct black point symbol; approximate symbol-center pixel estimate in crop NW1. Nearby symbols are densely spaced; verify association if finer precision is needed."
+    },
+    {
+      "name": "Silverymoon",
+      "kind": "named_point",
+      "pixel_xy": [
+        1998,
+        361
+      ],
+      "confidence": "high",
+      "evidence": "Legible map label and adjacent distinct black point symbol; approximate symbol-center pixel estimate in crop NW1."
+    },
+    {
+      "name": "Sundabar",
+      "kind": "named_point",
+      "pixel_xy": [
+        2146,
+        347
+      ],
+      "confidence": "high",
+      "evidence": "Legible map label and adjacent distinct black point symbol; approximate symbol-center pixel estimate in crop NW1."
+    },
+    {
+      "name": "Stone Stand",
+      "kind": "named_point",
+      "pixel_xy": [
+        2120,
+        418
+      ],
+      "confidence": "high",
+      "evidence": "Legible map label and adjacent distinct black point symbol; approximate symbol-center pixel estimate in crop NW1."
+    }
+  ],
+  "existing_anchor_checks": [
+    {
+      "name": "Neverwinter",
+      "kind": "named_point",
+      "pixel_xy": [
+        1434,
+        478
+      ],
+      "confidence": "high",
+      "evidence": "Physical black point marker and legible label in NW1.",
+      "existing_pin_px": [
+        1435.1,
+        479.7
+      ],
+      "delta_px": [
+        -1.1,
+        -1.7
+      ],
+      "distance_px": 2.02
+    },
+    {
+      "name": "Phandalin",
+      "kind": "unverified_existing_pin",
+      "pixel_xy": null,
+      "confidence": "unverified",
+      "evidence": "No Phandalin label or distinct corresponding point symbol visible in NW1 or close crop PH1 near existing expected pin. Existing pin is retained only as external metadata; no image-derived anchor is asserted.",
+      "existing_pin_px": [
+        1530.2,
+        590.1
+      ]
+    }
+  ]
+}

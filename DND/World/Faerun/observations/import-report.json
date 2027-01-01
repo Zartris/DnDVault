@@ -1,0 +1,46 @@
+{
+  "status": "incomplete",
+  "partitions": {
+    "northwest": {
+      "features": 24,
+      "point_geometries": 24
+    },
+    "northwest-islands": {
+      "features": 13,
+      "point_geometries": 6
+    },
+    "east": {
+      "features": 26,
+      "point_geometries": 26
+    },
+    "southwest": {
+      "features": 7,
+      "point_geometries": 7
+    },
+    "west-medium-additions": {
+      "features": 9,
+      "point_geometries": 1
+    },
+    "east-medium-additions": {
+      "features": 19,
+      "point_geometries": 0
+    },
+    "sw-medium-additions": {
+      "features": 15,
+      "point_geometries": 0
+    }
+  },
+  "conflicts": [],
+  "skipped": [
+    {
+      "name": "Neverwinter",
+      "reason": "existing vault marker preserved",
+      "observation": "observations/northwest.json#/observations/9"
+    },
+    {
+      "name": "Phandalin",
+      "reason": "existing vault marker preserved",
+      "observation": "observations/medium-checks.json#/observations/2"
+    }
+  ]
+}

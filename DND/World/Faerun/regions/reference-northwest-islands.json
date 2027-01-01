@@ -1,0 +1,286 @@
+{
+  "schema_version": "1.0",
+  "kind": "region",
+  "id": "reference-northwest-islands",
+  "status": "incomplete",
+  "features": [
+    {
+      "id": "uttersea",
+      "name": "Uttersea",
+      "category": "named-point",
+      "status": "incomplete",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1122,
+          6136
+        ]
+      },
+      "geometry_accuracy": "approximate",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-lowres-map",
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/northwest-islands.json#/observations/0; low-resolution pixel anchor [397, 163]; observation confidence high; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-west.json#r000c000/observations/0"
+      }
+    },
+    {
+      "id": "ruins-of-ascarl",
+      "name": "Ruins of Ascarl",
+      "category": "named-point",
+      "status": "incomplete",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1485,
+          5484
+        ]
+      },
+      "geometry_accuracy": "approximate",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-lowres-map",
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/northwest-islands.json#/observations/1; low-resolution pixel anchor [524, 394]; observation confidence high; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-west.json#r000c000/observations/2"
+      }
+    },
+    {
+      "id": "ulf-of-thuger",
+      "name": "Ulf of Thuger",
+      "category": "named-point",
+      "status": "incomplete",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1462,
+          5388
+        ]
+      },
+      "geometry_accuracy": "approximate",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-lowres-map",
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/northwest-islands.json#/observations/2; low-resolution pixel anchor [517, 427]; observation confidence high; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-west.json#r000c000/observations/5"
+      }
+    },
+    {
+      "id": "vilkstead",
+      "name": "Vilkstead",
+      "category": "named-point",
+      "status": "incomplete",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1677,
+          5306
+        ]
+      },
+      "geometry_accuracy": "approximate",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-lowres-map",
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/northwest-islands.json#/observations/3; low-resolution pixel anchor [593, 455]; observation confidence high; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-west.json#r000c000/observations/7"
+      }
+    },
+    {
+      "id": "gundbarg",
+      "name": "Gundbarg",
+      "category": "named-point",
+      "status": "incomplete",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2763,
+          5272
+        ]
+      },
+      "geometry_accuracy": "approximate",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-lowres-map",
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/northwest-islands.json#/observations/4; low-resolution pixel anchor [975, 471]; observation confidence high; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-west.json#r000c001/observations/13"
+      }
+    },
+    {
+      "id": "ruathym",
+      "name": "Ruathym",
+      "category": "named-point",
+      "status": "incomplete",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2604,
+          4139
+        ]
+      },
+      "geometry_accuracy": "approximate",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-lowres-map",
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/northwest-islands.json#/observations/5; low-resolution pixel anchor [919, 869]; observation confidence high; visual marker estimate; full-frame medium symbol refinement: observations/full-map/batch-west.json#r001c001/observations/3"
+      }
+    },
+    {
+      "id": "tuern-area",
+      "name": "Tuern",
+      "category": "island-label",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-lowres-map"
+        ],
+        "confidence": null,
+        "locator": "observations/northwest-islands.json#/observations/6; low-resolution pixel anchor [391, 195]; observation confidence high; text-label anchor only, not a geographic point"
+      },
+      "label_anchor": [
+        1107.833,
+        6047.402
+      ]
+    },
+    {
+      "id": "trisk-area",
+      "name": "Trisk",
+      "category": "island-label",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-lowres-map"
+        ],
+        "confidence": null,
+        "locator": "observations/northwest-islands.json#/observations/7; low-resolution pixel anchor [494, 406]; observation confidence high; text-label anchor only, not a geographic point"
+      },
+      "label_anchor": [
+        1399.667,
+        5449.463
+      ]
+    },
+    {
+      "id": "utherall-area",
+      "name": "Utherall",
+      "category": "island-label",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-lowres-map"
+        ],
+        "confidence": null,
+        "locator": "observations/northwest-islands.json#/observations/8; low-resolution pixel anchor [542, 465]; observation confidence high; text-label anchor only, not a geographic point"
+      },
+      "label_anchor": [
+        1535.667,
+        5282.267
+      ]
+    },
+    {
+      "id": "the-purple-rocks-area",
+      "name": "The Purple Rocks",
+      "category": "island-group-label",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-lowres-map"
+        ],
+        "confidence": null,
+        "locator": "observations/northwest-islands.json#/observations/9; low-resolution pixel anchor [625, 407]; observation confidence high; text-label anchor only, not a geographic point"
+      },
+      "label_anchor": [
+        1770.833,
+        5446.629
+      ]
+    },
+    {
+      "id": "gundarlun-area",
+      "name": "Gundarlun",
+      "category": "island-label",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-lowres-map"
+        ],
+        "confidence": null,
+        "locator": "observations/northwest-islands.json#/observations/10; low-resolution pixel anchor [951, 506]; observation confidence high; text-label anchor only, not a geographic point"
+      },
+      "label_anchor": [
+        2694.5,
+        5166.08
+      ]
+    },
+    {
+      "id": "ruathym-area",
+      "name": "Ruathym",
+      "category": "island-label",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-lowres-map"
+        ],
+        "confidence": null,
+        "locator": "observations/northwest-islands.json#/observations/11; low-resolution pixel anchor [978, 853]; observation confidence high; text-label anchor only, not a geographic point"
+      },
+      "label_anchor": [
+        2771.0,
+        4182.739
+      ]
+    },
+    {
+      "id": "trackless-sea-area",
+      "name": "Trackless Sea",
+      "category": "water-body-label",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-lowres-map"
+        ],
+        "confidence": null,
+        "locator": "observations/northwest-islands.json#/observations/12; low-resolution pixel anchor [613, 682]; observation confidence high; text-label anchor only, not a geographic point"
+      },
+      "label_anchor": [
+        1736.833,
+        4667.325
+      ]
+    }
+  ]
+}
