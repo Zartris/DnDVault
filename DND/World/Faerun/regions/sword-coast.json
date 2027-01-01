@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "kind": "region",
+  "id": "sword-coast",
+  "status": "incomplete",
+  "features": [
+    {
+      "id": "neverwinter",
+      "name": "Neverwinter",
+      "category": "settlement",
+      "status": "incomplete",
+      "geometry": {"type": "Point", "coordinates": [4066.2175452132415, 5240.578277699168]},
+      "geometry_accuracy": "unknown",
+      "provenance": {"method": "documented", "source_ids": ["vault-leaflet-markers"], "confidence": null, "locator": "SwordCoastRegionMap/ID_49ea49994a4a"}
+    },
+    {
+      "id": "phandalin",
+      "name": "Phandalin",
+      "category": "settlement",
+      "status": "incomplete",
+      "geometry": {"type": "Point", "coordinates": [4335.625228845316, 4927.639332850296]},
+      "geometry_accuracy": "unknown",
+      "provenance": {"method": "documented", "source_ids": ["vault-leaflet-markers"], "confidence": null, "locator": "SwordCoastRegionMap/ID_597aa888387a"}
+    }
+  ]
+}

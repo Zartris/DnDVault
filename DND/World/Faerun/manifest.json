@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "kind": "manifest",
+  "id": "faerun-reference",
+  "status": "incomplete",
+  "coordinate_system": {
+    "type": "reference_plane",
+    "origin": "lower_left",
+    "axes": "+x_right,+y_up",
+    "width": 10200,
+    "height": 6600,
+    "extent_basis": "declared_bounds",
+    "meters_per_unit": null
+  },
+  "sources": [
+    {
+      "id": "reference-map",
+      "url": "https://www.dndbeyond.com/resources/1782-map-of-faerun",
+      "description": "External visual reference; imagery not included."
+    },
+    {
+      "id": "vault-leaflet-markers",
+      "description": "Existing marker records in .obsidian/plugins/obsidian-leaflet-plugin/data.json, map SwordCoastRegionMap; reference image DND/images/Maps/Sword-Coast-Map_MedRes-min.jpg."
+    }
+  ],
+  "regions": [
+    {
+      "id": "sword-coast",
+      "path": "regions/sword-coast.json",
+      "bbox": [
+        0,
+        0,
+        10200,
+        6600
+      ]
+    }
+  ]
+}
