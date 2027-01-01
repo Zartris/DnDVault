@@ -1,5 +1,5 @@
 import unittest
-from query import ROOT, search
+from query import ROOT, search, nearby, geometry_distance
 
 class QueryTests(unittest.TestCase):
     def test_existing_place(self):
@@ -13,6 +13,25 @@ class QueryTests(unittest.TestCase):
 
     def test_unknown(self):
         self.assertEqual(search(ROOT, "no-such-location")["results"], [])
+
+    def test_nearby(self):
+        r = nearby(ROOT, "Neverwinter")
+        self.assertEqual(r["results"][0]["id"], "phandalin")
+        self.assertAlmostEqual(r["results"][0]["distance_reference_units"], 412.93, delta=0.1)
+        self.assertEqual(nearby(ROOT, "Neverwinter", radius=400)["results"], [])
+        self.assertEqual(len(nearby(ROOT, "Neverwinter", radius=500)["results"]),1)
+
+    def test_geometry_distance(self):
+        line={"type":"LineString","coordinates":[[0,0],[4,0]]}
+        self.assertEqual(geometry_distance([2,3],line),3)
+        polygon={"type":"Polygon","coordinates":[[[0,0],[10,0],[10,10],[0,10],[0,0]],[[4,4],[6,4],[6,6],[4,6],[4,4]]]}
+        self.assertEqual(geometry_distance([2,2],polygon),0)
+        self.assertEqual(geometry_distance([5,5],polygon),1)
+        self.assertEqual(geometry_distance([12,5],polygon),2)
+
+    def test_unknown_anchor(self):
+        with self.assertRaises(ValueError):
+            nearby(ROOT,"not-a-place")
 
 if __name__ == "__main__":
     unittest.main()

@@ -32,3 +32,12 @@ The query returns only relevant JSON records, including the coordinate frame and
 ## Generic tile tooling
 
 `tile_pipeline.py` creates overlapping pixel crop plans and merges externally supplied point observations. It also reports potential connections between line endpoints for review. It does not interpret images, infer lore, or automatically connect ambiguous lines. Tile observations are in a top-left pixel frame; the vault reference uses a lower-left planar frame. A calibrated transform must be recorded before converting or merging those observations into canonical geographic data. Refer to the tool's `--help`.
+
+For spatial queries:
+
+```sh
+python query.py --near Neverwinter --radius 500
+python query.py --near-xy 4000 5000 --limit 5
+```
+
+Distances are straight-line distances to the recorded feature geometry, not travel distances. Radius and distance use reference coordinate units; a physical distance conversion must be verified before engine export.
