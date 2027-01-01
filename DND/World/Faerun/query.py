@@ -57,15 +57,23 @@ def geometry_distance(p, geometry):
     if t == "MultiPolygon": return min(polygon_distance(p,poly) for poly in c)
     raise ValueError(f"Unknown geometry type: {t}")
 
-def nearby(root, anchor, radius=None, limit=10, region=None, category=None):
+def nearby(root, anchor, radius=None, limit=10, region=None, category=None, radius_km=None):
+    if radius is not None and radius_km is not None:
+        raise ValueError("Choose either radius or radius_km.")
     if radius is not None and (not math.isfinite(radius) or radius < 0):
         raise ValueError("Radius must be finite and nonnegative.")
     if limit < 1:
         raise ValueError("Limit must be positive.")
     full = search(root)
+    scale=full["coordinate_system"].get("meters_per_unit")
+    if radius_km is not None:
+        if not scale or not math.isfinite(radius_km) or radius_km<0: raise ValueError("Kilometer radius requires approximate scale and nonnegative finite radius.")
+        radius=radius_km*1000/scale
     if isinstance(anchor, str):
         needle = anchor.casefold().strip()
         matches = [f for f in full["results"] if any(needle == s.casefold() for s in [f["id"],f["name"],*f.get("aliases",[])])]
+        exact_id=[f for f in matches if f["id"].casefold()==needle]
+        if exact_id: matches=exact_id
         if len(matches) != 1:
             raise ValueError("Anchor name must match exactly one known place.")
         base = matches[0]
@@ -82,7 +90,9 @@ def nearby(root, anchor, radius=None, limit=10, region=None, category=None):
             continue
         distance = geometry_distance(center,feature["geometry"])
         if distance is not None and (radius is None or distance <= radius):
-            results.append({**feature, "distance_reference_units": distance})
+            result={**feature, "distance_reference_units": distance}
+            if scale: result["distance_km_estimate"]=round(distance*scale/1000,3)
+            results.append(result)
     results.sort(key=lambda f:(f["distance_reference_units"],f["id"]))
     return {**full, "anchor":{"id":anchor_id,"coordinates":center}, "radius_reference_units":radius, "results":results[:limit]}
 
@@ -94,7 +104,9 @@ if __name__ == "__main__":
     anchors = parser.add_mutually_exclusive_group()
     anchors.add_argument("--near", help="Exact name or ID of a known point")
     anchors.add_argument("--near-xy", nargs=2, type=float, metavar=("X","Y"))
-    parser.add_argument("--radius", type=float, help="Radius in reference coordinate units, not verified physical distances")
+    radii=parser.add_mutually_exclusive_group()
+    radii.add_argument("--radius", type=float, help="Radius in reference coordinate units")
+    radii.add_argument("--radius-km", type=float, help="Approximate radius in kilometers using printed map scale")
     parser.add_argument("--limit", type=int, default=10)
     args = parser.parse_args()
     try:
@@ -102,9 +114,9 @@ if __name__ == "__main__":
         if anchor is not None:
             if args.term:
                 parser.error("Use --category to filter nearby results, not a positional term.")
-            result = nearby(ROOT, anchor, args.radius, args.limit, args.region, args.category)
+            result = nearby(ROOT, anchor, args.radius, args.limit, args.region, args.category, args.radius_km)
         else:
-            if args.radius is not None:
+            if args.radius is not None or args.radius_km is not None:
                 parser.error("--radius requires --near or --near-xy.")
             result = search(ROOT, args.term, args.region, args.category)
         print(json.dumps(result, indent=2, ensure_ascii=False))

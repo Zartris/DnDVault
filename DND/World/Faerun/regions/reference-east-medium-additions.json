@@ -1,0 +1,388 @@
+{
+  "schema_version": "1.0",
+  "kind": "region",
+  "id": "reference-east-medium-additions",
+  "status": "incomplete",
+  "features": [
+    {
+      "id": "zhentil-keep",
+      "name": "Zhentil Keep",
+      "category": "settlement",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/east-medium-additions.json#/0; medium-resolution pixel anchor [9338, 2879]; observation confidence high; text-label anchor only, not a geographic point"
+      },
+      "label_anchor": [
+        9338.0,
+        3721.0
+      ]
+    },
+    {
+      "id": "hillsfar",
+      "name": "Hillsfar",
+      "category": "settlement",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/east-medium-additions.json#/1; medium-resolution pixel anchor [9526, 3128]; observation confidence high; text-label anchor only, not a geographic point"
+      },
+      "label_anchor": [
+        9526.0,
+        3472.0
+      ]
+    },
+    {
+      "id": "ordulin",
+      "name": "Ordulin",
+      "category": "settlement",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/east-medium-additions.json#/2; medium-resolution pixel anchor [9531, 4056]; observation confidence high; text-label anchor only, not a geographic point"
+      },
+      "label_anchor": [
+        9531.0,
+        2544.0
+      ]
+    },
+    {
+      "id": "yhaunn",
+      "name": "Yhaunn",
+      "category": "settlement",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/east-medium-additions.json#/3; medium-resolution pixel anchor [9743, 4098]; observation confidence high; text-label anchor only, not a geographic point"
+      },
+      "label_anchor": [
+        9743.0,
+        2502.0
+      ]
+    },
+    {
+      "id": "selgaunt",
+      "name": "Selgaunt",
+      "category": "settlement",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/east-medium-additions.json#/4; medium-resolution pixel anchor [9368, 4468]; observation confidence high; text-label anchor only, not a geographic point"
+      },
+      "label_anchor": [
+        9368.0,
+        2132.0
+      ]
+    },
+    {
+      "id": "mulhessen",
+      "name": "Mulhessen",
+      "category": "settlement",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/east-medium-additions.json#/5; medium-resolution pixel anchor [9026, 4390]; observation confidence high; text-label anchor only, not a geographic point"
+      },
+      "label_anchor": [
+        9026.0,
+        2210.0
+      ]
+    },
+    {
+      "id": "saerloon",
+      "name": "Saerloon",
+      "category": "settlement",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/east-medium-additions.json#/6; medium-resolution pixel anchor [9176, 4570]; observation confidence high; text-label anchor only, not a geographic point"
+      },
+      "label_anchor": [
+        9176.0,
+        2030.0
+      ]
+    },
+    {
+      "id": "arabel",
+      "name": "Arabel",
+      "category": "settlement",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/east-medium-additions.json#/7; medium-resolution pixel anchor [8138, 4044]; observation confidence high; text-label anchor only, not a geographic point"
+      },
+      "label_anchor": [
+        8138.0,
+        2556.0
+      ]
+    },
+    {
+      "id": "marsember",
+      "name": "Marsember",
+      "category": "settlement",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/east-medium-additions.json#/8; medium-resolution pixel anchor [7865, 4457]; observation confidence high; text-label anchor only, not a geographic point"
+      },
+      "label_anchor": [
+        7865.0,
+        2143.0
+      ]
+    },
+    {
+      "id": "elversult",
+      "name": "Elversult",
+      "category": "settlement",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/east-medium-additions.json#/9; medium-resolution pixel anchor [7725, 4831]; observation confidence high; text-label anchor only, not a geographic point"
+      },
+      "label_anchor": [
+        7725.0,
+        1769.0
+      ]
+    },
+    {
+      "id": "westgate",
+      "name": "Westgate",
+      "category": "settlement",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/east-medium-additions.json#/10; medium-resolution pixel anchor [8586, 4702]; observation confidence high; text-label anchor only, not a geographic point"
+      },
+      "label_anchor": [
+        8586.0,
+        1898.0
+      ]
+    },
+    {
+      "id": "ormath",
+      "name": "Ormath",
+      "category": "settlement",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/east-medium-additions.json#/11; medium-resolution pixel anchor [8451, 6084]; observation confidence high; text-label anchor only, not a geographic point"
+      },
+      "label_anchor": [
+        8451.0,
+        516.0
+      ]
+    },
+    {
+      "id": "hlondeth",
+      "name": "Hlondeth",
+      "category": "settlement",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/east-medium-additions.json#/12; medium-resolution pixel anchor [9358, 6195]; observation confidence high; text-label anchor only, not a geographic point"
+      },
+      "label_anchor": [
+        9358.0,
+        405.0
+      ]
+    },
+    {
+      "id": "murann",
+      "name": "Murann",
+      "category": "settlement",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/east-medium-additions.json#/13; medium-resolution pixel anchor [5479, 5888]; observation confidence high; text-label anchor only, not a geographic point"
+      },
+      "label_anchor": [
+        5479.0,
+        712.0
+      ]
+    },
+    {
+      "id": "riatavin",
+      "name": "Riatavin",
+      "category": "settlement",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/east-medium-additions.json#/14; medium-resolution pixel anchor [7043, 6058]; observation confidence high; text-label anchor only, not a geographic point"
+      },
+      "label_anchor": [
+        7043.0,
+        542.0
+      ]
+    },
+    {
+      "id": "iriaebor",
+      "name": "Iriaebor",
+      "category": "settlement",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/east-medium-additions.json#/15; medium-resolution pixel anchor [6910, 4661]; observation confidence high; text-label anchor only, not a geographic point"
+      },
+      "label_anchor": [
+        6910.0,
+        1939.0
+      ]
+    },
+    {
+      "id": "easting",
+      "name": "Easting",
+      "category": "settlement",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/east-medium-additions.json#/16; medium-resolution pixel anchor [7070, 4773]; observation confidence high; text-label anchor only, not a geographic point"
+      },
+      "label_anchor": [
+        7070.0,
+        1827.0
+      ]
+    },
+    {
+      "id": "priapurl",
+      "name": "Priapurl",
+      "category": "settlement",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/east-medium-additions.json#/17; medium-resolution pixel anchor [7409, 4877]; observation confidence high; text-label anchor only, not a geographic point"
+      },
+      "label_anchor": [
+        7409.0,
+        1723.0
+      ]
+    },
+    {
+      "id": "proskur",
+      "name": "Proskur",
+      "category": "settlement",
+      "status": "incomplete",
+      "geometry": null,
+      "geometry_accuracy": "unknown",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-medium-map"
+        ],
+        "confidence": null,
+        "locator": "observations/east-medium-additions.json#/18; medium-resolution pixel anchor [7528, 4596]; observation confidence high; text-label anchor only, not a geographic point"
+      },
+      "label_anchor": [
+        7528.0,
+        2004.0
+      ]
+    }
+  ]
+}

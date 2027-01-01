@@ -298,6 +298,15 @@
         },
         "provenance": {
           "$ref": "#/$defs/provenance"
+        },
+        "note_path": {
+          "type": "string",
+          "description": "Optional path to an authored Markdown note, relative to the vault root, using forward slashes.",
+          "pattern": "^(?![\\s\\S]*[\\x00-\\x1f\\x7f])(?!\\.{1,2}/)(?!.*\\/\\.{1,2}/)(?:[^/:\\\\]+/)*[^/:\\\\]+\\.md$"
+        },
+        "label_anchor": {
+          "$ref": "#/$defs/point",
+          "description": "Printed label reference only; not a geographic point, centroid, or boundary. Excluded from spatial distance calculations."
         }
       }
     },

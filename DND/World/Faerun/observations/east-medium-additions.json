@@ -1,0 +1,268 @@
+[
+  {
+    "name": "Zhentil Keep",
+    "category": "settlement",
+    "pixel_xy": [
+      9338,
+      2879
+    ],
+    "coordinate_frame": "reference-medium",
+    "position_type": "representative_text_anchor",
+    "confidence": "high",
+    "placement_confidence": "unresolved",
+    "evidence": "Label near river mouth and road termination; no distinct dot",
+    "notes": "Coordinate is the approximate printed label center, not a physical settlement position. Do not use for placement without verification."
+  },
+  {
+    "name": "Hillsfar",
+    "category": "settlement",
+    "pixel_xy": [
+      9526,
+      3128
+    ],
+    "coordinate_frame": "reference-medium",
+    "position_type": "representative_text_anchor",
+    "confidence": "high",
+    "placement_confidence": "unresolved",
+    "evidence": "Label beside road and lake; no distinct dot",
+    "notes": "Coordinate is the approximate printed label center, not a physical settlement position. Do not use for placement without verification."
+  },
+  {
+    "name": "Ordulin",
+    "category": "settlement",
+    "pixel_xy": [
+      9531,
+      4056
+    ],
+    "coordinate_frame": "reference-medium",
+    "position_type": "representative_text_anchor",
+    "confidence": "high",
+    "placement_confidence": "unresolved",
+    "evidence": "Label northeast of road junction; no distinct dot",
+    "notes": "Coordinate is the approximate printed label center, not a physical settlement position. Do not use for placement without verification."
+  },
+  {
+    "name": "Yhaunn",
+    "category": "settlement",
+    "pixel_xy": [
+      9743,
+      4098
+    ],
+    "coordinate_frame": "reference-medium",
+    "position_type": "representative_text_anchor",
+    "confidence": "high",
+    "placement_confidence": "unresolved",
+    "evidence": "Label near coastal inlet and road termination; no distinct dot",
+    "notes": "Coordinate is the approximate printed label center, not a physical settlement position. Do not use for placement without verification."
+  },
+  {
+    "name": "Selgaunt",
+    "category": "settlement",
+    "pixel_xy": [
+      9368,
+      4468
+    ],
+    "coordinate_frame": "reference-medium",
+    "position_type": "representative_text_anchor",
+    "confidence": "high",
+    "placement_confidence": "unresolved",
+    "evidence": "Label near coastal road termination; no distinct dot",
+    "notes": "Coordinate is the approximate printed label center, not a physical settlement position. Do not use for placement without verification."
+  },
+  {
+    "name": "Mulhessen",
+    "category": "settlement",
+    "pixel_xy": [
+      9026,
+      4390
+    ],
+    "coordinate_frame": "reference-medium",
+    "position_type": "representative_text_anchor",
+    "confidence": "high",
+    "placement_confidence": "unresolved",
+    "evidence": "Label above road; no distinct dot",
+    "notes": "Coordinate is the approximate printed label center, not a physical settlement position. Do not use for placement without verification."
+  },
+  {
+    "name": "Saerloon",
+    "category": "settlement",
+    "pixel_xy": [
+      9176,
+      4570
+    ],
+    "coordinate_frame": "reference-medium",
+    "position_type": "representative_text_anchor",
+    "confidence": "high",
+    "placement_confidence": "unresolved",
+    "evidence": "Label crosses coast and water; no distinct dot",
+    "notes": "Coordinate is the approximate printed label center, not a physical settlement position. Do not use for placement without verification."
+  },
+  {
+    "name": "Arabel",
+    "category": "settlement",
+    "pixel_xy": [
+      8138,
+      4044
+    ],
+    "coordinate_frame": "reference-medium",
+    "position_type": "representative_text_anchor",
+    "confidence": "high",
+    "placement_confidence": "unresolved",
+    "evidence": "Label northeast of road junction; no distinct dot",
+    "notes": "Coordinate is the approximate printed label center, not a physical settlement position. Do not use for placement without verification."
+  },
+  {
+    "name": "Marsember",
+    "category": "settlement",
+    "pixel_xy": [
+      7865,
+      4457
+    ],
+    "coordinate_frame": "reference-medium",
+    "position_type": "representative_text_anchor",
+    "confidence": "high",
+    "placement_confidence": "unresolved",
+    "evidence": "Label across coast and water beside road termination; no distinct dot",
+    "notes": "Coordinate is the approximate printed label center, not a physical settlement position. Do not use for placement without verification."
+  },
+  {
+    "name": "Elversult",
+    "category": "settlement",
+    "pixel_xy": [
+      7725,
+      4831
+    ],
+    "coordinate_frame": "reference-medium",
+    "position_type": "representative_text_anchor",
+    "confidence": "high",
+    "placement_confidence": "unresolved",
+    "evidence": "Label below road; no distinct dot",
+    "notes": "Coordinate is the approximate printed label center, not a physical settlement position. Do not use for placement without verification."
+  },
+  {
+    "name": "Westgate",
+    "category": "settlement",
+    "pixel_xy": [
+      8586,
+      4702
+    ],
+    "coordinate_frame": "reference-medium",
+    "position_type": "representative_text_anchor",
+    "confidence": "high",
+    "placement_confidence": "unresolved",
+    "evidence": "Label on water near road-end shoreline; no distinct dot",
+    "notes": "Coordinate is the approximate printed label center, not a physical settlement position. Do not use for placement without verification."
+  },
+  {
+    "name": "Ormath",
+    "category": "settlement",
+    "pixel_xy": [
+      8451,
+      6084
+    ],
+    "coordinate_frame": "reference-medium",
+    "position_type": "representative_text_anchor",
+    "confidence": "high",
+    "placement_confidence": "unresolved",
+    "evidence": "Label north of road; no distinct dot",
+    "notes": "Coordinate is the approximate printed label center, not a physical settlement position. Do not use for placement without verification."
+  },
+  {
+    "name": "Hlondeth",
+    "category": "settlement",
+    "pixel_xy": [
+      9358,
+      6195
+    ],
+    "coordinate_frame": "reference-medium",
+    "position_type": "representative_text_anchor",
+    "confidence": "high",
+    "placement_confidence": "unresolved",
+    "evidence": "Label inland above coastal road; no distinct dot",
+    "notes": "Coordinate is the approximate printed label center, not a physical settlement position. Do not use for placement without verification."
+  },
+  {
+    "name": "Murann",
+    "category": "settlement",
+    "pixel_xy": [
+      5479,
+      5888
+    ],
+    "coordinate_frame": "reference-medium",
+    "position_type": "representative_text_anchor",
+    "confidence": "high",
+    "placement_confidence": "unresolved",
+    "evidence": "Label near coastal road termination; no distinct dot",
+    "notes": "Coordinate is the approximate printed label center, not a physical settlement position. Do not use for placement without verification."
+  },
+  {
+    "name": "Riatavin",
+    "category": "settlement",
+    "pixel_xy": [
+      7043,
+      6058
+    ],
+    "coordinate_frame": "reference-medium",
+    "position_type": "representative_text_anchor",
+    "confidence": "high",
+    "placement_confidence": "unresolved",
+    "evidence": "Label above road bend; no distinct dot",
+    "notes": "Coordinate is the approximate printed label center, not a physical settlement position. Do not use for placement without verification."
+  },
+  {
+    "name": "Iriaebor",
+    "category": "settlement",
+    "pixel_xy": [
+      6910,
+      4661
+    ],
+    "coordinate_frame": "reference-medium",
+    "position_type": "representative_text_anchor",
+    "confidence": "high",
+    "placement_confidence": "unresolved",
+    "evidence": "Label north of river near road termination; no distinct dot",
+    "notes": "Coordinate is the approximate printed label center, not a physical settlement position. Do not use for placement without verification."
+  },
+  {
+    "name": "Easting",
+    "category": "settlement",
+    "pixel_xy": [
+      7070,
+      4773
+    ],
+    "coordinate_frame": "reference-medium",
+    "position_type": "representative_text_anchor",
+    "confidence": "high",
+    "placement_confidence": "unresolved",
+    "evidence": "Label below road junction; no distinct dot",
+    "notes": "Coordinate is the approximate printed label center, not a physical settlement position. Do not use for placement without verification."
+  },
+  {
+    "name": "Priapurl",
+    "category": "settlement",
+    "pixel_xy": [
+      7409,
+      4877
+    ],
+    "coordinate_frame": "reference-medium",
+    "position_type": "representative_text_anchor",
+    "confidence": "high",
+    "placement_confidence": "unresolved",
+    "evidence": "Label below road; no distinct dot",
+    "notes": "Coordinate is the approximate printed label center, not a physical settlement position. Do not use for placement without verification."
+  },
+  {
+    "name": "Proskur",
+    "category": "settlement",
+    "pixel_xy": [
+      7528,
+      4596
+    ],
+    "coordinate_frame": "reference-medium",
+    "position_type": "representative_text_anchor",
+    "confidence": "high",
+    "placement_confidence": "unresolved",
+    "evidence": "Label east of road junction; no distinct dot",
+    "notes": "Coordinate is the approximate printed label center, not a physical settlement position. Do not use for placement without verification."
+  }
+]

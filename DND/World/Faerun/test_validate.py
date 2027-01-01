@@ -52,13 +52,13 @@ class DatasetTests(unittest.TestCase):
         }
         self.region["features"][0]["relations"] = [{"type": "near", "target": "b"}]
 
-    def run_validation(self):
+    def run_validation(self, vault_root=None):
         for path, obj in (
             (self.root / "manifest.json", self.manifest),
             (self.root / "regions/test.json", self.region),
         ):
             path.write_text(json.dumps(obj), encoding="utf-8")
-        return validate(self.root)
+        return validate(self.root, vault_root=vault_root)
 
     def assert_invalid(self, phrase):
         errors = self.run_validation()
@@ -111,6 +111,45 @@ class DatasetTests(unittest.TestCase):
         self.manifest["regions"] = []
         self.manifest["status"] = "complete"
         self.assert_invalid("must declare regions")
+
+    def test_vault_relative_note_paths(self):
+        for note_path in ["Locations/Old town.md", "Root note.md", "Ældre noter/By.md"]:
+            with self.subTest(note_path=note_path):
+                self.region["features"][0]["note_path"] = note_path
+                self.assertEqual(self.run_validation(), [])
+
+    def test_unsafe_note_paths(self):
+        for note_path in ["/absolute.md", "../outside.md", "./note.md",
+                          "nested/../outside.md", "nested/./note.md",
+                          "nested//note.md", r"C:\note.md", "C:note.md",
+                          "note.json", "note.md\n", "note.md\x00"]:
+            with self.subTest(note_path=note_path):
+                self.region["features"][0]["note_path"] = note_path
+                self.assert_invalid("note_path")
+
+    def test_vault_root_existing_note(self):
+        vault = self.root / "vault"
+        (vault / "Locations").mkdir(parents=True)
+        (vault / "Locations/Old town.md").write_text("# A note", encoding="utf-8")
+        self.region["features"][0]["note_path"] = "Locations/Old town.md"
+        self.assertEqual(self.run_validation(vault_root=vault), [])
+
+    def test_vault_root_missing_note(self):
+        vault = self.root / "vault"
+        vault.mkdir()
+        self.region["features"][0]["note_path"] = "Locations/Missing.md"
+        errors = self.run_validation(vault_root=vault)
+        self.assertTrue(any("note_path does not identify an existing file" in err for err in errors), errors)
+
+    def test_vault_root_escape_via_symlink(self):
+        vault = self.root / "vault"
+        vault.mkdir()
+        outside = self.root / "outside.md"
+        outside.write_text("outside", encoding="utf-8")
+        (vault / "linked.md").symlink_to(outside)
+        self.region["features"][0]["note_path"] = "linked.md"
+        errors = self.run_validation(vault_root=vault)
+        self.assertTrue(any("note_path escapes vault root" in err for err in errors), errors)
 
     def test_future_unknown_coordinate_extent(self):
         self.manifest["regions"] = []

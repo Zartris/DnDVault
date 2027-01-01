@@ -9,18 +9,46 @@
       "name": "Neverwinter",
       "category": "settlement",
       "status": "incomplete",
-      "geometry": {"type": "Point", "coordinates": [4066.2175452132415, 5240.578277699168]},
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4066.2175452132415,
+          5240.578277699168
+        ]
+      },
       "geometry_accuracy": "unknown",
-      "provenance": {"method": "documented", "source_ids": ["vault-leaflet-markers"], "confidence": null, "locator": "SwordCoastRegionMap/ID_49ea49994a4a"}
+      "provenance": {
+        "method": "documented",
+        "source_ids": [
+          "vault-leaflet-markers"
+        ],
+        "confidence": null,
+        "locator": "SwordCoastRegionMap/ID_49ea49994a4a"
+      },
+      "note_path": "DND/World/Sword-Coast/Towns/Neverwinter.md"
     },
     {
       "id": "phandalin",
       "name": "Phandalin",
       "category": "settlement",
       "status": "incomplete",
-      "geometry": {"type": "Point", "coordinates": [4335.625228845316, 4927.639332850296]},
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4335.625228845316,
+          4927.639332850296
+        ]
+      },
       "geometry_accuracy": "unknown",
-      "provenance": {"method": "documented", "source_ids": ["vault-leaflet-markers"], "confidence": null, "locator": "SwordCoastRegionMap/ID_597aa888387a"}
+      "provenance": {
+        "method": "documented",
+        "source_ids": [
+          "vault-leaflet-markers"
+        ],
+        "confidence": null,
+        "locator": "SwordCoastRegionMap/ID_597aa888387a"
+      },
+      "note_path": "DND/World/Sword-Coast/Towns/Phandalin.md"
     }
   ]
 }

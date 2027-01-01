@@ -1,0 +1,19 @@
+{
+  "source_image": "faerun-reference-low.jpg",
+  "source_dimensions": [3600, 2329],
+  "pixel_frame": "x right, y down, origin top-left; estimates rounded to whole native pixels",
+  "coverage": {
+    "bbox": [0, 1200, 1800, 2329],
+    "method": "six overlapping native-resolution crops, enlarged only for label reading",
+    "notes": "Region largely sea. Included only unambiguous readable labels adjacent to black point symbols; excluded area labels, directional arrows, unlabeled islands and coastline/terrain. No unambiguous dots in bottom row. Confidence is qualitative evidence strength, not calibrated spatial error."
+  },
+  "observations": [
+    {"name":"Rogarsheim","category":"settlement","pixel_xy":[1030,1309],"confidence":0.95,"evidence":"Black dot immediately beneath readable label on Norland."},
+    {"name":"Iron Keep","category":"landmark","pixel_xy":[1107,1388],"confidence":0.92,"evidence":"Black dot beside readable label on Omans Isle.","notes":"Keep/landmark category inferred from name; point icon itself is generic."},
+    {"name":"Caer Moray","category":"settlement","pixel_xy":[1003,1456],"confidence":0.95,"evidence":"Black dot immediately beneath readable label on Moray."},
+    {"name":"Dynnegall","category":"settlement","pixel_xy":[1010,1475],"confidence":0.95,"evidence":"Black dot immediately left of readable label east of Caer Moray."},
+    {"name":"Farview","category":"settlement","pixel_xy":[981,1500],"confidence":0.95,"evidence":"Black dot immediately right of readable label on Moray."},
+    {"name":"Caer Corwell","category":"settlement","pixel_xy":[1154,1598],"confidence":0.95,"evidence":"Black dot immediately beneath readable label on Gwynneth."},
+    {"name":"Caer Westphal","category":"settlement","pixel_xy":[1297,1607],"confidence":0.95,"evidence":"Black dot immediately above-left of readable label on Snowdown."}
+  ]
+}

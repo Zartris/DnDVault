@@ -15,11 +15,16 @@ class QueryTests(unittest.TestCase):
         self.assertEqual(search(ROOT, "no-such-location")["results"], [])
 
     def test_nearby(self):
-        r = nearby(ROOT, "Neverwinter")
+        r = nearby(ROOT, "Neverwinter", region="sword-coast")
         self.assertEqual(r["results"][0]["id"], "phandalin")
         self.assertAlmostEqual(r["results"][0]["distance_reference_units"], 412.93, delta=0.1)
-        self.assertEqual(nearby(ROOT, "Neverwinter", radius=400)["results"], [])
-        self.assertEqual(len(nearby(ROOT, "Neverwinter", radius=500)["results"]),1)
+        self.assertEqual(nearby(ROOT, "Neverwinter", radius=400, region="sword-coast")["results"], [])
+        self.assertEqual(len(nearby(ROOT, "Neverwinter", radius=500, region="sword-coast")["results"]),1)
+
+    def test_km_query(self):
+        r=nearby(ROOT,"Neverwinter",radius_km=200,region="sword-coast")
+        self.assertEqual(r["results"][0]["id"],"phandalin")
+        self.assertAlmostEqual(r["results"][0]["distance_km_estimate"],183.023,delta=0.1)
 
     def test_geometry_distance(self):
         line={"type":"LineString","coordinates":[[0,0],[4,0]]}

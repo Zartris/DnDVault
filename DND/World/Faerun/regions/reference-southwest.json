@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0",
+  "kind": "region",
+  "id": "reference-southwest",
+  "status": "incomplete",
+  "features": [
+    {
+      "id": "rogarsheim",
+      "name": "Rogarsheim",
+      "category": "settlement",
+      "status": "incomplete",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2918.333,
+          2890.511
+        ]
+      },
+      "geometry_accuracy": "approximate",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-lowres-map"
+        ],
+        "confidence": null,
+        "locator": "observations/southwest.json#/observations/0; low-resolution pixel anchor [1030, 1309]; observation confidence 0.95; visual marker estimate"
+      }
+    },
+    {
+      "id": "iron-keep",
+      "name": "Iron Keep",
+      "category": "landmark",
+      "status": "incomplete",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3136.5,
+          2666.638
+        ]
+      },
+      "geometry_accuracy": "approximate",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-lowres-map"
+        ],
+        "confidence": null,
+        "locator": "observations/southwest.json#/observations/1; low-resolution pixel anchor [1107, 1388]; observation confidence 0.92; visual marker estimate"
+      }
+    },
+    {
+      "id": "caer-moray",
+      "name": "Caer Moray",
+      "category": "settlement",
+      "status": "incomplete",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2841.833,
+          2473.937
+        ]
+      },
+      "geometry_accuracy": "approximate",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-lowres-map"
+        ],
+        "confidence": null,
+        "locator": "observations/southwest.json#/observations/2; low-resolution pixel anchor [1003, 1456]; observation confidence 0.95; visual marker estimate"
+      }
+    },
+    {
+      "id": "dynnegall",
+      "name": "Dynnegall",
+      "category": "settlement",
+      "status": "incomplete",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2861.667,
+          2420.094
+        ]
+      },
+      "geometry_accuracy": "approximate",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-lowres-map"
+        ],
+        "confidence": null,
+        "locator": "observations/southwest.json#/observations/3; low-resolution pixel anchor [1010, 1475]; observation confidence 0.95; visual marker estimate"
+      }
+    },
+    {
+      "id": "farview",
+      "name": "Farview",
+      "category": "settlement",
+      "status": "incomplete",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2779.5,
+          2349.249
+        ]
+      },
+      "geometry_accuracy": "approximate",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-lowres-map"
+        ],
+        "confidence": null,
+        "locator": "observations/southwest.json#/observations/4; low-resolution pixel anchor [981, 1500]; observation confidence 0.95; visual marker estimate"
+      }
+    },
+    {
+      "id": "caer-corwell",
+      "name": "Caer Corwell",
+      "category": "settlement",
+      "status": "incomplete",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3269.667,
+          2071.533
+        ]
+      },
+      "geometry_accuracy": "approximate",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-lowres-map"
+        ],
+        "confidence": null,
+        "locator": "observations/southwest.json#/observations/5; low-resolution pixel anchor [1154, 1598]; observation confidence 0.95; visual marker estimate"
+      }
+    },
+    {
+      "id": "caer-westphal",
+      "name": "Caer Westphal",
+      "category": "settlement",
+      "status": "incomplete",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3674.833,
+          2046.028
+        ]
+      },
+      "geometry_accuracy": "approximate",
+      "provenance": {
+        "method": "observed",
+        "source_ids": [
+          "vault-lowres-map"
+        ],
+        "confidence": null,
+        "locator": "observations/southwest.json#/observations/6; low-resolution pixel anchor [1297, 1607]; observation confidence 0.95; visual marker estimate"
+      }
+    }
+  ]
+}

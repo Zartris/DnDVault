@@ -126,9 +126,12 @@ def _bbox_inside(inner, outer):
     return outer[0] <= inner[0] <= inner[2] <= outer[2] and outer[1] <= inner[1] <= inner[3] <= outer[3]
 
 
-def validate(root_dir):
+def validate(root_dir, vault_root=None):
     root = Path(root_dir).resolve()
+    vault = Path(vault_root).resolve() if vault_root is not None else None
     errors = []
+    if vault is not None and not vault.is_dir():
+        return [f"vault root is not a directory: {vault}"]
     try:
         schema = read_json(root / "schema.json")
         manifest = read_json(root / "manifest.json")
@@ -210,6 +213,12 @@ def validate(root_dir):
             if fid in feature_ids:
                 errors.append(f"{here}: duplicate feature ID")
             feature_ids.add(fid)
+            if vault is not None and "note_path" in feature:
+                note_path = (vault / feature["note_path"]).resolve()
+                if vault not in note_path.parents:
+                    errors.append(f"{here}: note_path escapes vault root")
+                elif not note_path.is_file():
+                    errors.append(f"{here}: note_path does not identify an existing file")
             if region["status"] == "complete" and feature["status"] != "complete":
                 errors.append(f"{here}: complete region contains incomplete feature")
             provenance = feature["provenance"]
@@ -223,6 +232,9 @@ def validate(root_dir):
             for relation in feature.get("relations", []):
                 relations.append((here, relation["target"]))
             geometry = feature["geometry"]
+            if "label_anchor" in feature:
+                lx,ly=feature["label_anchor"]
+                bbox_ok([lx,ly,lx,ly],here+" label_anchor")
             declared = feature.get("bbox")
             if declared is not None:
                 bbox_ok(declared, here)
@@ -254,12 +266,15 @@ def validate(root_dir):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("root", nargs="?", type=Path, default=Path(__file__).parent)
+    parser.add_argument("--vault-root", type=Path, help="Optionally check that linked notes exist within this vault")
     args = parser.parse_args()
-    errors = validate(args.root)
+    errors = validate(args.root, vault_root=args.vault_root)
     if errors:
         print("\n".join(errors), file=sys.stderr)
         return 1
     print("Valid dataset structure; completeness and geographic accuracy are not certified.")
+    if args.vault_root is None:
+        print("Linked note paths checked for syntax only (supply --vault-root to verify existence).")
     return 0
 
 
